@@ -18,12 +18,12 @@ sources:
   - title: "The Smallest War Cycle Keeping k Players Active Has k(3k-1)/2 Cards"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/k-player-war-smallest-cycle-and-period"
+    id: "https://doi.org/10.5281/zenodo.24721386"
     type: paper
-    location: "https://mathdiscoveries.org/results/k-player-war-smallest-cycle-and-period"
+    location: "https://doi.org/10.5281/zenodo.24721386"
     relationship: formalizes
     author_endorsement: participated
-    note: "Companion paper. Main results: 9 of 9 in pure-core Lean 4 (100%); all 13 numbered results: 13 of 13 in pure-core Lean 4 (100%). The paper's increasing-putback minimum and Barnes-function comparison are written proofs outside this package. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+    note: "Companion paper. Main results: 9 of 9 in pure-core Lean 4 (100%); all 13 numbered results: 13 of 13 in pure-core Lean 4 (100%). The paper's increasing-putback minimum and Barnes-function comparison are written proofs outside this package. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/k-player-war-smallest-cycle-and-period."
   - title: "Cycles in War"
     authors:
       - "Michael Z. Spivey"
