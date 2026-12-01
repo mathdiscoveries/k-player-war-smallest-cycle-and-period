@@ -1,0 +1,25 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "KPlayerWarSmallestCycleAndPeriod.pentagonal_lower_bound",
+    "KPlayerWarSmallestCycleAndPeriod.rotating_on_all_active_cycle",
+    "KPlayerWarSmallestCycleAndPeriod.rotating_pile_lengths",
+    "KPlayerWarSmallestCycleAndPeriod.rotating_minimal_period",
+    "KPlayerWarSmallestCycleAndPeriod.lcm_upTo_eq_lcm_upper_half",
+    "KPlayerWarSmallestCycleAndPeriod.minimum_deck_size",
+    "KPlayerWarSmallestCycleAndPeriod.threshold_cycle_is_rotating",
+    "KPlayerWarSmallestCycleAndPeriod.threshold_cycle_minimal_period",
+    "KPlayerWarSmallestCycleAndPeriod.threshold_cycle_count",
+    "KPlayerWarSmallestCycleAndPeriod.pigeonhole_sorted_sizes",
+    "KPlayerWarSmallestCycleAndPeriod.pigeonhole_deck_size",
+    "KPlayerWarSmallestCycleAndPeriod.five_card_cycle_without_all_active",
+    "KPlayerWarSmallestCycleAndPeriod.three_player_five_card_example"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

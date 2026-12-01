@@ -1,0 +1,2516 @@
+{
+  "status": "PASS",
+  "mode": "comment_only_certified",
+  "verify_file": "KPlayerWarSmallestCycleAndPeriod/Verify.lean",
+  "print_axioms_statements": 13,
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge.lean",
+      "line": 280,
+      "kind": "nat_truncating_sub",
+      "declaration": "KPlayerWarSmallestCycleAndPeriod.five_card_cycle_without_all_active",
+      "snippet": "s.countP (fun q => q.isEmpty) = k - 2 ∧",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 195,
+      "kind": "nat_truncating_sub",
+      "declaration": "KPlayerWarSmallestCycleAndPeriod.lcm_upTo_eq_lcm_upper_half",
+      "snippet": "lcmUpTo (2 * k - 1) = (List.range' k k).foldl Nat.lcm 1",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 90,
+      "kind": "division_operator",
+      "declaration": "KPlayerWarSmallestCycleAndPeriod.pentagonal",
+      "snippet": "k * (3 * k - 1) / 2",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 90,
+      "kind": "nat_truncating_sub",
+      "declaration": "KPlayerWarSmallestCycleAndPeriod.pentagonal",
+      "snippet": "k * (3 * k - 1) / 2",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 271,
+      "kind": "division_operator",
+      "declaration": "KPlayerWarSmallestCycleAndPeriod.pigeonhole_deck_size",
+      "snippet": "k * (k + 1) / 2 ≤ n",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 270,
+      "kind": "nat_truncating_sub",
+      "declaration": "KPlayerWarSmallestCycleAndPeriod.pigeonhole_deck_size",
+      "snippet": "(hk : 2 ≤ k) (hs : IsWarState k n s) (ha : AllActive (warIter (k - 1) s)) :",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 263,
+      "kind": "nat_truncating_sub",
+      "declaration": "KPlayerWarSmallestCycleAndPeriod.pigeonhole_sorted_sizes",
+      "snippet": "(hk : 2 ≤ k) (hs : IsWarState k n s) (ha : AllActive (warIter (k - 1) s)) :",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 188,
+      "kind": "nat_truncating_sub",
+      "declaration": "KPlayerWarSmallestCycleAndPeriod.rotating_minimal_period",
+      "snippet": "warIter (lcmUpTo (2 * k - 1)) s = s ∧",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 243,
+      "kind": "division_operator",
+      "declaration": "KPlayerWarSmallestCycleAndPeriod.threshold_cycle_count",
+      "snippet": "N = rotatingCount k / lcmUpTo (2 * k - 1)) ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 241,
+      "kind": "nat_truncating_sub",
+      "declaration": "KPlayerWarSmallestCycleAndPeriod.threshold_cycle_count",
+      "snippet": "lcmUpTo (2 * k - 1) ∣ rotatingCount k ∧",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 223,
+      "kind": "nat_truncating_sub",
+      "declaration": "KPlayerWarSmallestCycleAndPeriod.threshold_cycle_minimal_period",
+      "snippet": "warIter (lcmUpTo (2 * k - 1)) s = s ∧",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 13,
+    "exact_lean_claims": 13,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 13,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "g11_summary": "13 of 13 claims exact in Lean",
+    "auditors_count": 1,
+    "errors": []
+  },
+  "target": "KPlayerWarSmallestCycleAndPeriod",
+  "spec_file": "Challenge.lean",
+  "blind_spec_file": null,
+  "sanity_file": "KPlayerWarSmallestCycleAndPeriod/Sanity.lean",
+  "source_doc": "/Users/tyler/repos/mathdisc/.wts/cpf-k-player-war-smallest-cycle-and-period/findings/k-player-war-smallest-cycle-and-period/evidence/theoretician/report.md",
+  "source_files": 14,
+  "sources_sha256": "ec8155f88a3d93380b47a249428d1395e5f3b5f7ae5dd4e74a5ab396965cbf56",
+  "per_file_sha256": {
+    "KPlayerWarSmallestCycleAndPeriod.lean": "721c8bb02254fee0c2bc4bcf21ee2bc1744597b3e30d42e8b6927f80a93a165b",
+    "KPlayerWarSmallestCycleAndPeriod/Basic.lean": "a5af297ced6b9cdbae9d691dc1bc4e00e0773be1d0d0fed3e321520c48c9f8bc",
+    "KPlayerWarSmallestCycleAndPeriod/Core.lean": "1567bf8e2fc6a84eae41a19acdece24c85ec44ddd3b0d87c7bfe618102aa5513",
+    "KPlayerWarSmallestCycleAndPeriod/Counting.lean": "d990f5a3917ce91951ad00f4749f7976c127739f59691ae2c76f4ad2635f4807",
+    "KPlayerWarSmallestCycleAndPeriod/CycleCount.lean": "b20ac922f073d40362fe4479172a89051390493612ba03e4291d872861a2d48e",
+    "KPlayerWarSmallestCycleAndPeriod/Lower.lean": "66949442c67f8d1d1e87a34431f5125b3b168a522fafaf0d5089f76f30871fbd",
+    "KPlayerWarSmallestCycleAndPeriod/Pigeonhole.lean": "ee3fb3d951e95f4eddf3fcb006dba080e279ea9019856119771cb15d1e42160c",
+    "KPlayerWarSmallestCycleAndPeriod/Places.lean": "eb6aa8cfc7ea2a511ae03785ad070c5ddbadf0301117d132bce9defa5266e046",
+    "KPlayerWarSmallestCycleAndPeriod/RotCount.lean": "924ec3088ed6fde53e46cbb3441e2b7c33858dbc11ea2880151c23f9c55683e8",
+    "KPlayerWarSmallestCycleAndPeriod/Rotating.lean": "c8c3157507f562d984c902c656fd8d7bf86f48e6b84484e6f78479629e0419c9",
+    "KPlayerWarSmallestCycleAndPeriod/Sanity.lean": "470dc3f2e333bd38c8e9c6c03ffac5424b7d704be41ba39b137a538f2d28aed1",
+    "KPlayerWarSmallestCycleAndPeriod/Small.lean": "f8c3f9ea8fe63137a428c71a7a9af165f1d610804f2149e1afc5231093edfde8",
+    "KPlayerWarSmallestCycleAndPeriod/Threshold.lean": "6f6021266b591cdc3c3e0531138e355e4c02a92c63d0caf75b9fd561ab5b0720",
+    "KPlayerWarSmallestCycleAndPeriod/Verify.lean": "8641c56f97b0947d674a54d51c310cda2444e00f01feb83e1ec6e4933dde3547"
+  },
+  "per_file_code_signatures": {
+    "KPlayerWarSmallestCycleAndPeriod.lean": {
+      "code_sha256": "0517dd29b202aca0ca6eb3c641349039a110671a0dd6977d67b4614d5d1d1513",
+      "code_lines": 12,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "KPlayerWarSmallestCycleAndPeriod/Basic.lean": {
+      "code_sha256": "e110b87210ee26c9ba3e8100c7f6311792aa22f5584a5d4edd56c15194d5a83c",
+      "code_lines": 54,
+      "doc_slots": [
+        [
+          1,
+          false,
+          "mod_doc"
+        ],
+        [
+          3,
+          false,
+          "decl_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "KPlayerWarSmallestCycleAndPeriod/Core.lean": {
+      "code_sha256": "1632d8c7f5655fce90c7e5835bf1f22670406cb9d804c577a990843a6f3dc482",
+      "code_lines": 381,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          25,
+          false,
+          "mod_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "mod_doc"
+        ],
+        [
+          79,
+          false,
+          "decl_doc"
+        ],
+        [
+          94,
+          false,
+          "mod_doc"
+        ],
+        [
+          150,
+          false,
+          "mod_doc"
+        ],
+        [
+          150,
+          false,
+          "decl_doc"
+        ],
+        [
+          174,
+          false,
+          "mod_doc"
+        ],
+        [
+          196,
+          false,
+          "mod_doc"
+        ],
+        [
+          275,
+          false,
+          "mod_doc"
+        ],
+        [
+          327,
+          false,
+          "mod_doc"
+        ],
+        [
+          327,
+          false,
+          "decl_doc"
+        ],
+        [
+          341,
+          false,
+          "decl_doc"
+        ],
+        [
+          354,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "KPlayerWarSmallestCycleAndPeriod/Counting.lean": {
+      "code_sha256": "cff6d34ee574547680d466a365c1314a4def4871cc1f0d384f3947d73b8425c5",
+      "code_lines": 491,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "mod_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          61,
+          false,
+          "decl_doc"
+        ],
+        [
+          86,
+          false,
+          "mod_doc"
+        ],
+        [
+          94,
+          false,
+          "mod_doc"
+        ],
+        [
+          94,
+          false,
+          "decl_doc"
+        ],
+        [
+          96,
+          false,
+          "decl_doc"
+        ],
+        [
+          100,
+          false,
+          "decl_doc"
+        ],
+        [
+          137,
+          false,
+          "decl_doc"
+        ],
+        [
+          270,
+          false,
+          "mod_doc"
+        ],
+        [
+          270,
+          false,
+          "decl_doc"
+        ],
+        [
+          272,
+          false,
+          "decl_doc"
+        ],
+        [
+          331,
+          false,
+          "mod_doc"
+        ],
+        [
+          331,
+          false,
+          "decl_doc"
+        ],
+        [
+          362,
+          false,
+          "mod_doc"
+        ],
+        [
+          362,
+          false,
+          "decl_doc"
+        ],
+        [
+          433,
+          false,
+          "decl_doc"
+        ],
+        [
+          483,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "KPlayerWarSmallestCycleAndPeriod/CycleCount.lean": {
+      "code_sha256": "122f9fb8bd408d8b3eefa2b163d1ec7bce34efb45f454360ddf414167422c1c8",
+      "code_lines": 450,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "mod_doc"
+        ],
+        [
+          86,
+          false,
+          "mod_doc"
+        ],
+        [
+          102,
+          false,
+          "mod_doc"
+        ],
+        [
+          128,
+          false,
+          "mod_doc"
+        ],
+        [
+          181,
+          false,
+          "mod_doc"
+        ],
+        [
+          280,
+          false,
+          "mod_doc"
+        ],
+        [
+          280,
+          false,
+          "decl_doc"
+        ],
+        [
+          316,
+          false,
+          "mod_doc"
+        ],
+        [
+          363,
+          false,
+          "mod_doc"
+        ],
+        [
+          394,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "KPlayerWarSmallestCycleAndPeriod/Lower.lean": {
+      "code_sha256": "7ea47ed42c8212f4d96fbf234bd23e674f001dae51f25247ace2c9ad02a21a88",
+      "code_lines": 627,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "mod_doc"
+        ],
+        [
+          94,
+          false,
+          "mod_doc"
+        ],
+        [
+          111,
+          false,
+          "mod_doc"
+        ],
+        [
+          111,
+          false,
+          "decl_doc"
+        ],
+        [
+          112,
+          false,
+          "decl_doc"
+        ],
+        [
+          216,
+          false,
+          "mod_doc"
+        ],
+        [
+          380,
+          false,
+          "mod_doc"
+        ],
+        [
+          547,
+          false,
+          "mod_doc"
+        ],
+        [
+          577,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "KPlayerWarSmallestCycleAndPeriod/Pigeonhole.lean": {
+      "code_sha256": "cbaf987c988fdccecb070d94e53a81357991d73b4085ad40e68770cf7d637802",
+      "code_lines": 222,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          19,
+          false,
+          "mod_doc"
+        ],
+        [
+          85,
+          false,
+          "decl_doc"
+        ],
+        [
+          99,
+          false,
+          "mod_doc"
+        ],
+        [
+          125,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "KPlayerWarSmallestCycleAndPeriod/Places.lean": {
+      "code_sha256": "b4945d8dbe9d4400d2810a4eac64cbedbf334152dccff8d55f6540912bd55ef1",
+      "code_lines": 166,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "decl_doc"
+        ],
+        [
+          79,
+          false,
+          "decl_doc"
+        ],
+        [
+          130,
+          false,
+          "decl_doc"
+        ],
+        [
+          136,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "KPlayerWarSmallestCycleAndPeriod/RotCount.lean": {
+      "code_sha256": "687a5848d6db002b43f06743f479c8ff31344af1326ba4c0a868b86c8716134f",
+      "code_lines": 310,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "decl_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          55,
+          false,
+          "decl_doc"
+        ],
+        [
+          84,
+          false,
+          "mod_doc"
+        ],
+        [
+          84,
+          false,
+          "decl_doc"
+        ],
+        [
+          129,
+          false,
+          "mod_doc"
+        ],
+        [
+          143,
+          false,
+          "mod_doc"
+        ],
+        [
+          213,
+          false,
+          "mod_doc"
+        ],
+        [
+          248,
+          false,
+          "decl_doc"
+        ],
+        [
+          281,
+          false,
+          "decl_doc"
+        ],
+        [
+          287,
+          false,
+          "mod_doc"
+        ],
+        [
+          304,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "KPlayerWarSmallestCycleAndPeriod/Rotating.lean": {
+      "code_sha256": "32fbc120998a1e181da36e3b3f5a85b62bdaf7cc2e390099c097451b72c402ce",
+      "code_lines": 843,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          92,
+          false,
+          "mod_doc"
+        ],
+        [
+          92,
+          false,
+          "decl_doc"
+        ],
+        [
+          144,
+          false,
+          "mod_doc"
+        ],
+        [
+          201,
+          false,
+          "mod_doc"
+        ],
+        [
+          201,
+          false,
+          "decl_doc"
+        ],
+        [
+          203,
+          false,
+          "decl_doc"
+        ],
+        [
+          428,
+          false,
+          "mod_doc"
+        ],
+        [
+          440,
+          false,
+          "mod_doc"
+        ],
+        [
+          645,
+          false,
+          "mod_doc"
+        ],
+        [
+          645,
+          false,
+          "decl_doc"
+        ],
+        [
+          667,
+          false,
+          "decl_doc"
+        ],
+        [
+          669,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "KPlayerWarSmallestCycleAndPeriod/Sanity.lean": {
+      "code_sha256": "1eab16967c272fc572b05a58a447ce36a67691556dda8d318035aa21815a098d",
+      "code_lines": 267,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          19,
+          false,
+          "mod_doc"
+        ],
+        [
+          63,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "KPlayerWarSmallestCycleAndPeriod/Small.lean": {
+      "code_sha256": "15b2d730d93a454cb4113ded4cb85b748f766266abd7b72eda336bb604cf2f8f",
+      "code_lines": 237,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          72,
+          false,
+          "mod_doc"
+        ],
+        [
+          146,
+          false,
+          "mod_doc"
+        ],
+        [
+          167,
+          false,
+          "mod_doc"
+        ],
+        [
+          198,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "KPlayerWarSmallestCycleAndPeriod/Threshold.lean": {
+      "code_sha256": "6116f58508dbf2b0b70005530b1fc808a51c3e52524b060f8d4f9dd9c0147a98",
+      "code_lines": 638,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "decl_doc"
+        ],
+        [
+          122,
+          false,
+          "mod_doc"
+        ],
+        [
+          275,
+          false,
+          "mod_doc"
+        ],
+        [
+          320,
+          false,
+          "decl_doc"
+        ],
+        [
+          612,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "KPlayerWarSmallestCycleAndPeriod/Verify.lean": {
+      "code_sha256": "698c1409cdb912e707c9d2f1e8bc761b4e4162acf4f92be351750353527d3c8e",
+      "code_lines": 15,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "bba5bf67ce7cd51f8bf4450509066fff4c8f9815518eaf96e2ba2b0956e252d2",
+    "lakefile.toml": "b6e5a2ef40b19517a88d9f38af3c2b40643eebb3523f423b1cf4f3fa2e0f6120"
+  },
+  "allow_native_decide": false,
+  "fidelity_mode": true,
+  "audit": {
+    "ok": true,
+    "file": "audit.md"
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "KPlayerWarSmallestCycleAndPeriodSanity.r2_isWarState",
+      "KPlayerWarSmallestCycleAndPeriodSanity.r2_allActive",
+      "KPlayerWarSmallestCycleAndPeriodSanity.r2_isRotating",
+      "KPlayerWarSmallestCycleAndPeriodSanity.r2_period_six",
+      "KPlayerWarSmallestCycleAndPeriodSanity.r2_allActive_after_one",
+      "KPlayerWarSmallestCycleAndPeriodSanity.pentagonal_lower_bound_nonvacuous",
+      "KPlayerWarSmallestCycleAndPeriodSanity.rotating_on_all_active_cycle_nonvacuous",
+      "KPlayerWarSmallestCycleAndPeriodSanity.rotating_pile_lengths_nonvacuous",
+      "KPlayerWarSmallestCycleAndPeriodSanity.rotating_minimal_period_nonvacuous",
+      "KPlayerWarSmallestCycleAndPeriodSanity.lcm_upTo_eq_lcm_upper_half_nonvacuous",
+      "KPlayerWarSmallestCycleAndPeriodSanity.minimum_deck_size_nonvacuous",
+      "KPlayerWarSmallestCycleAndPeriodSanity.threshold_cycle_is_rotating_nonvacuous",
+      "KPlayerWarSmallestCycleAndPeriodSanity.threshold_cycle_minimal_period_nonvacuous",
+      "KPlayerWarSmallestCycleAndPeriodSanity.pigeonhole_sorted_sizes_nonvacuous",
+      "KPlayerWarSmallestCycleAndPeriodSanity.pigeonhole_deck_size_nonvacuous",
+      "KPlayerWarSmallestCycleAndPeriodSanity.five_card_cycle_without_all_active_nonvacuous",
+      "KPlayerWarSmallestCycleAndPeriodSanity.shownCards_skips_empty",
+      "KPlayerWarSmallestCycleAndPeriodSanity.shownCards_not_whole_piles",
+      "KPlayerWarSmallestCycleAndPeriodSanity.topCard_is_max",
+      "KPlayerWarSmallestCycleAndPeriodSanity.topCard_not_first",
+      "KPlayerWarSmallestCycleAndPeriodSanity.trickOf_decreasing",
+      "KPlayerWarSmallestCycleAndPeriodSanity.trickOf_not_increasing",
+      "KPlayerWarSmallestCycleAndPeriodSanity.trickOf_not_seat_order",
+      "KPlayerWarSmallestCycleAndPeriodSanity.warStep_r2",
+      "KPlayerWarSmallestCycleAndPeriodSanity.warStep_three_players",
+      "KPlayerWarSmallestCycleAndPeriodSanity.warStep_one_active_fixed",
+      "KPlayerWarSmallestCycleAndPeriodSanity.warStep_not_wrong_winner",
+      "KPlayerWarSmallestCycleAndPeriodSanity.warStep_not_increasing_trick",
+      "KPlayerWarSmallestCycleAndPeriodSanity.warStep_one_active_not_rotated",
+      "KPlayerWarSmallestCycleAndPeriodSanity.warIter_zero",
+      "KPlayerWarSmallestCycleAndPeriodSanity.warIter_three_player_example",
+      "KPlayerWarSmallestCycleAndPeriodSanity.warIter_r2_not_period_three",
+      "KPlayerWarSmallestCycleAndPeriodSanity.warIter_r2_not_period_two",
+      "KPlayerWarSmallestCycleAndPeriodSanity.r3_period_sixty",
+      "KPlayerWarSmallestCycleAndPeriodSanity.r3_not_period_thirty",
+      "KPlayerWarSmallestCycleAndPeriodSanity.r3_not_period_twenty",
+      "KPlayerWarSmallestCycleAndPeriodSanity.r3_not_period_twelve",
+      "KPlayerWarSmallestCycleAndPeriodSanity.isWarState_three_player",
+      "KPlayerWarSmallestCycleAndPeriodSanity.not_isWarState_duplicate",
+      "KPlayerWarSmallestCycleAndPeriodSanity.not_isWarState_wrong_seat_count",
+      "KPlayerWarSmallestCycleAndPeriodSanity.not_isWarState_zero_card",
+      "KPlayerWarSmallestCycleAndPeriodSanity.allActive_three_player",
+      "KPlayerWarSmallestCycleAndPeriodSanity.not_allActive_two_active",
+      "KPlayerWarSmallestCycleAndPeriodSanity.pentagonal_values",
+      "KPlayerWarSmallestCycleAndPeriodSanity.pentagonal_not_triangular",
+      "KPlayerWarSmallestCycleAndPeriodSanity.lcmUpTo_values",
+      "KPlayerWarSmallestCycleAndPeriodSanity.lcmUpTo_not_factorial",
+      "KPlayerWarSmallestCycleAndPeriodSanity.placeSeq_values",
+      "KPlayerWarSmallestCycleAndPeriodSanity.placeSeq_not_full_prefix",
+      "KPlayerWarSmallestCycleAndPeriodSanity.placeLabels_two",
+      "KPlayerWarSmallestCycleAndPeriodSanity.placeLabels_slot_counts",
+      "KPlayerWarSmallestCycleAndPeriodSanity.placeLabels_not_all_seat_zero",
+      "KPlayerWarSmallestCycleAndPeriodSanity.labeledSlots_r2",
+      "KPlayerWarSmallestCycleAndPeriodSanity.labeledSlots_not_swapped",
+      "KPlayerWarSmallestCycleAndPeriodSanity.r3_isRotating",
+      "KPlayerWarSmallestCycleAndPeriodSanity.not_isRotating_place_order_broken",
+      "KPlayerWarSmallestCycleAndPeriodSanity.not_isRotating_seats_swapped",
+      "KPlayerWarSmallestCycleAndPeriodSanity.not_isRotating_cards_swapped",
+      "KPlayerWarSmallestCycleAndPeriodSanity.factorial_values",
+      "KPlayerWarSmallestCycleAndPeriodSanity.factorial_not_triangular",
+      "KPlayerWarSmallestCycleAndPeriodSanity.rotatingCount_values",
+      "KPlayerWarSmallestCycleAndPeriodSanity.rotatingCount_not_top_factor",
+      "KPlayerWarSmallestCycleAndPeriodSanity.r2_isThresholdCycleState",
+      "KPlayerWarSmallestCycleAndPeriodSanity.r3_isThresholdCycleState",
+      "KPlayerWarSmallestCycleAndPeriodSanity.r2_seats_swapped_isThresholdCycleState",
+      "KPlayerWarSmallestCycleAndPeriodSanity.not_isThresholdCycleState_inactive_seat",
+      "KPlayerWarSmallestCycleAndPeriodSanity.not_isThresholdCycleState_wrong_seat_count",
+      "KPlayerWarSmallestCycleAndPeriodSanity.not_isThresholdCycleState_transient",
+      "KPlayerWarSmallestCycleAndPeriodSanity.terminal_fixed",
+      "KPlayerWarSmallestCycleAndPeriodSanity.sameCycle_r2_one_turn",
+      "KPlayerWarSmallestCycleAndPeriodSanity.sameCycle_to_terminal",
+      "KPlayerWarSmallestCycleAndPeriodSanity.not_sameCycle_from_terminal",
+      "KPlayerWarSmallestCycleAndPeriodSanity.not_sameCycle_seats_swapped",
+      "KPlayerWarSmallestCycleAndPeriodSanity.sameCycleUpToSeats_r2_swapped",
+      "KPlayerWarSmallestCycleAndPeriodSanity.sameCycleUpToSeats_terminal_swapped",
+      "KPlayerWarSmallestCycleAndPeriodSanity.not_sameCycleUpToSeats_pile_reordered",
+      "KPlayerWarSmallestCycleAndPeriodSanity.isClassCount_mod_three",
+      "KPlayerWarSmallestCycleAndPeriodSanity.not_isClassCount_mod_three_two",
+      "KPlayerWarSmallestCycleAndPeriodSanity.not_isClassCount_mod_three_redundant",
+      "KPlayerWarSmallestCycleAndPeriodSanity.one_active_fixed_point_recurs",
+      "KPlayerWarSmallestCycleAndPeriodSanity.one_active_fixed_point_not_two_active"
+    ],
+    "nonvacuous_witnesses": 11,
+    "positive_tests": 35,
+    "negative_tests": 35,
+    "errors": []
+  },
+  "blind_spec": null,
+  "declarations_verified": 13,
+  "axioms_stdout_sha256": "b959ac7a9fc0f9177e01499feeb3bd6cbaacfa770b083f3b7d13e68fd705e955",
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "KPlayerWarSmallestCycleAndPeriod.pentagonal_lower_bound": "∀ (k n : Nat) (s : List (List Nat)) (p : Nat),   instLENat.le 2 k →     KPlayerWarSmallestCycleAndPeriod.IsWarState k n s →       KPlayerWarSmallestCycleAndPeriod.AllActive s →         instLTNat.lt 0 p →           Eq (KPlayerWarSmallestCycleAndPeriod.warIter p s) s →             instLENat.le (KPlayerWarSmallestCycleAndPeriod.pentagonal k) n",
+      "KPlayerWarSmallestCycleAndPeriod.rotating_on_all_active_cycle": "∀ (k : Nat) (s : List (List Nat)),   instLENat.le 2 k →     KPlayerWarSmallestCycleAndPeriod.IsRotating k s →       And (KPlayerWarSmallestCycleAndPeriod.IsWarState k (KPlayerWarSmallestCycleAndPeriod.pentagonal k) s)         (And (KPlayerWarSmallestCycleAndPeriod.AllActive s)           (Exists fun p => And (instLTNat.lt 0 p) (Eq (KPlayerWarSmallestCycleAndPeriod.warIter p s) s)))",
+      "KPlayerWarSmallestCycleAndPeriod.rotating_pile_lengths": "∀ (k : Nat) (s : List (List Nat)),   instLENat.le 2 k →     KPlayerWarSmallestCycleAndPeriod.IsRotating k s →       ∀ (t : Nat) (q : List Nat),         List.instMembership.mem (KPlayerWarSmallestCycleAndPeriod.warIter t s) q →           And (instLENat.le k q.length) (instLTNat.lt q.length (instHMul.hMul 2 k))",
+      "KPlayerWarSmallestCycleAndPeriod.rotating_minimal_period": "∀ (k : Nat) (s : List (List Nat)),   instLENat.le 2 k →     KPlayerWarSmallestCycleAndPeriod.IsRotating k s →       And         (Eq           (KPlayerWarSmallestCycleAndPeriod.warIter             (KPlayerWarSmallestCycleAndPeriod.lcmUpTo (instHSub.hSub (instHMul.hMul 2 k) 1)) s)           s)         (∀ (p : Nat),           instLTNat.lt 0 p →             Eq (KPlayerWarSmallestCycleAndPeriod.warIter p s) s →               instLENat.le (KPlayerWarSmallestCycleAndPeriod.lcmUpTo (instHSub.hSub (instHMul.hMul 2 k) 1)) p)",
+      "KPlayerWarSmallestCycleAndPeriod.lcm_upTo_eq_lcm_upper_half": "∀ (k : Nat),   instLENat.le 2 k →     Eq (KPlayerWarSmallestCycleAndPeriod.lcmUpTo (instHSub.hSub (instHMul.hMul 2 k) 1))       (List.foldl Nat.lcm 1 (List.range' k k))",
+      "KPlayerWarSmallestCycleAndPeriod.minimum_deck_size": "∀ (k : Nat),   instLENat.le 2 k →     And       (Exists fun s =>         And (KPlayerWarSmallestCycleAndPeriod.IsWarState k (KPlayerWarSmallestCycleAndPeriod.pentagonal k) s)           (And (KPlayerWarSmallestCycleAndPeriod.AllActive s)             (Exists fun p => And (instLTNat.lt 0 p) (Eq (KPlayerWarSmallestCycleAndPeriod.warIter p s) s))))       (∀ (n : Nat) (s : List (List Nat)),         KPlayerWarSmallestCycleAndPeriod.IsWarState k n s →           KPlayerWarSmallestCycleAndPeriod.AllActive s →             ∀ (p : Nat),               instLTNat.lt 0 p →                 Eq (KPlayerWarSmallestCycleAndPeriod.warIter p s) s →                   instLENat.le (KPlayerWarSmallestCycleAndPeriod.pentagonal k) n)",
+      "KPlayerWarSmallestCycleAndPeriod.threshold_cycle_is_rotating": "∀ (k : Nat) (s : List (List Nat)) (p : Nat),   instLENat.le 2 k →     KPlayerWarSmallestCycleAndPeriod.IsWarState k (KPlayerWarSmallestCycleAndPeriod.pentagonal k) s →       KPlayerWarSmallestCycleAndPeriod.AllActive s →         instLTNat.lt 0 p →           Eq (KPlayerWarSmallestCycleAndPeriod.warIter p s) s →             Exists fun s' => And (s'.Perm s) (KPlayerWarSmallestCycleAndPeriod.IsRotating k s')",
+      "KPlayerWarSmallestCycleAndPeriod.threshold_cycle_minimal_period": "∀ (k : Nat) (s : List (List Nat)) (p : Nat),   instLENat.le 2 k →     KPlayerWarSmallestCycleAndPeriod.IsWarState k (KPlayerWarSmallestCycleAndPeriod.pentagonal k) s →       KPlayerWarSmallestCycleAndPeriod.AllActive s →         instLTNat.lt 0 p →           Eq (KPlayerWarSmallestCycleAndPeriod.warIter p s) s →             And               (Eq                 (KPlayerWarSmallestCycleAndPeriod.warIter                   (KPlayerWarSmallestCycleAndPeriod.lcmUpTo (instHSub.hSub (instHMul.hMul 2 k) 1)) s)                 s)               (∀ (q : Nat),                 instLTNat.lt 0 q →                   Eq (KPlayerWarSmallestCycleAndPeriod.warIter q s) s →                     instLENat.le (KPlayerWarSmallestCycleAndPeriod.lcmUpTo (instHSub.hSub (instHMul.hMul 2 k) 1)) q)",
+      "KPlayerWarSmallestCycleAndPeriod.threshold_cycle_count": "And   (∀ (k : Nat),     instLENat.le 2 k →       And         (Nat.instDvd.dvd (KPlayerWarSmallestCycleAndPeriod.lcmUpTo (instHSub.hSub (instHMul.hMul 2 k) 1))           (KPlayerWarSmallestCycleAndPeriod.rotatingCount k))         (And           (∀ (N : Nat),             Iff               (KPlayerWarSmallestCycleAndPeriod.IsClassCount KPlayerWarSmallestCycleAndPeriod.SameCycleUpToSeats                 (KPlayerWarSmallestCycleAndPeriod.IsThresholdCycleState k) N)               (Eq N                 (instHDiv.hDiv (KPlayerWarSmallestCycleAndPeriod.rotatingCount k)                   (KPlayerWarSmallestCycleAndPeriod.lcmUpTo (instHSub.hSub (instHMul.hMul 2 k) 1)))))           (∀ (N : Nat),             Iff               (KPlayerWarSmallestCycleAndPeriod.IsClassCount KPlayerWarSmallestCycleAndPeriod.SameCycle                 (KPlayerWarSmallestCycleAndPeriod.IsThresholdCycleState k) N)               (Eq N                 (instHMul.hMul (KPlayerWarSmallestCycleAndPeriod.factorial k)                   (instHDiv.hDiv (KPlayerWarSmallestCycleAndPeriod.rotatingCount k)                     (KPlayerWarSmallestCycleAndPeriod.lcmUpTo (instHSub.hSub (instHMul.hMul 2 k) 1))))))))   (And     (And       (∀ (N : Nat),         Iff           (KPlayerWarSmallestCycleAndPeriod.IsClassCount KPlayerWarSmallestCycleAndPeriod.SameCycleUpToSeats             (KPlayerWarSmallestCycleAndPeriod.IsThresholdCycleState 2) N)           (Eq N 2))       (And         (∀ (N : Nat),           Iff             (KPlayerWarSmallestCycleAndPeriod.IsClassCount KPlayerWarSmallestCycleAndPeriod.SameCycle               (KPlayerWarSmallestCycleAndPeriod.IsThresholdCycleState 2) N)             (Eq N 4))         (∀ (s : List (List Nat)),           KPlayerWarSmallestCycleAndPeriod.IsThresholdCycleState 2 s →             And (Eq (KPlayerWarSmallestCycleAndPeriod.warIter 6 s) s)               (∀ (q : Nat),                 instLTNat.lt 0 q → Eq (KPlayerWarSmallestCycleAndPeriod.warIter q s) s → instLENat.le 6 q))))     (And       (∀ (N : Nat),         Iff           (KPlayerWarSmallestCycleAndPeriod.IsClassCount KPlayerWarSmallestCycleAndPeriod.SameCycleUpToSeats             (KPlayerWarSmallestCycleAndPeriod.IsThresholdCycleState 3) N)           (Eq N 288))       (And         (∀ (N : Nat),           Iff             (KPlayerWarSmallestCycleAndPeriod.IsClassCount KPlayerWarSmallestCycleAndPeriod.SameCycle               (KPlayerWarSmallestCycleAndPeriod.IsThresholdCycleState 3) N)             (Eq N 1728))         (∀ (s : List (List Nat)),           KPlayerWarSmallestCycleAndPeriod.IsThresholdCycleState 3 s →             And (Eq (KPlayerWarSmallestCycleAndPeriod.warIter 60 s) s)               (∀ (q : Nat),                 instLTNat.lt 0 q → Eq (KPlayerWarSmallestCycleAndPeriod.warIter q s) s → instLENat.le 60 q)))))",
+      "KPlayerWarSmallestCycleAndPeriod.pigeonhole_sorted_sizes": "∀ (k n : Nat) (s : List (List Nat)),   instLENat.le 2 k →     KPlayerWarSmallestCycleAndPeriod.IsWarState k n s →       KPlayerWarSmallestCycleAndPeriod.AllActive (KPlayerWarSmallestCycleAndPeriod.warIter (instHSub.hSub k 1) s) →         ∀ (j : Nat),           instLENat.le 1 j →             instLTNat.lt (List.countP (fun q => (q.length.decLt j).decide (instLTNat.lt q.length j)) s) j",
+      "KPlayerWarSmallestCycleAndPeriod.pigeonhole_deck_size": "∀ (k n : Nat) (s : List (List Nat)),   instLENat.le 2 k →     KPlayerWarSmallestCycleAndPeriod.IsWarState k n s →       KPlayerWarSmallestCycleAndPeriod.AllActive (KPlayerWarSmallestCycleAndPeriod.warIter (instHSub.hSub k 1) s) →         instLENat.le (instHDiv.hDiv (instHMul.hMul k (instHAdd.hAdd k 1)) 2) n",
+      "KPlayerWarSmallestCycleAndPeriod.five_card_cycle_without_all_active": "∀ (k : Nat),   instLENat.le 3 k →     Exists fun s =>       And (KPlayerWarSmallestCycleAndPeriod.IsWarState k 5 s)         (And (Eq (List.countP (fun q => q.isEmpty) s) (instHSub.hSub k 2))           (And             (∀ (t : Nat),               Eq (KPlayerWarSmallestCycleAndPeriod.shownCards (KPlayerWarSmallestCycleAndPeriod.warIter t s)).length 2)             (And (Eq (KPlayerWarSmallestCycleAndPeriod.warIter 6 s) s)               (∀ (p : Nat),                 instLTNat.lt 0 p → instLTNat.lt p 6 → Ne (KPlayerWarSmallestCycleAndPeriod.warIter p s) s))))",
+      "KPlayerWarSmallestCycleAndPeriod.three_player_five_card_example": "And   (KPlayerWarSmallestCycleAndPeriod.AllActive     (List.cons (List.cons 1 List.nil)       (List.cons (List.cons 2 (List.cons 3 (List.cons 4 List.nil))) (List.cons (List.cons 5 List.nil) List.nil))))   (And     (Eq       (KPlayerWarSmallestCycleAndPeriod.warIter 1         (List.cons (List.cons 1 List.nil)           (List.cons (List.cons 2 (List.cons 3 (List.cons 4 List.nil))) (List.cons (List.cons 5 List.nil) List.nil))))       (List.cons List.nil         (List.cons (List.cons 3 (List.cons 4 List.nil))           (List.cons (List.cons 5 (List.cons 2 (List.cons 1 List.nil))) List.nil))))     (And       (Eq         (KPlayerWarSmallestCycleAndPeriod.warIter 3           (List.cons (List.cons 1 List.nil)             (List.cons (List.cons 2 (List.cons 3 (List.cons 4 List.nil))) (List.cons (List.cons 5 List.nil) List.nil))))         (List.cons List.nil           (List.cons (List.cons 4 (List.cons 2 List.nil))             (List.cons (List.cons 1 (List.cons 5 (List.cons 3 List.nil))) List.nil))))       (And         (Eq           (KPlayerWarSmallestCycleAndPeriod.warIter 6             (List.cons List.nil               (List.cons (List.cons 4 (List.cons 2 List.nil))                 (List.cons (List.cons 1 (List.cons 5 (List.cons 3 List.nil))) List.nil))))           (List.cons List.nil             (List.cons (List.cons 4 (List.cons 2 List.nil))               (List.cons (List.cons 1 (List.cons 5 (List.cons 3 List.nil))) List.nil))))         (∀ (p : Nat),           instLTNat.lt 0 p →             instLTNat.lt p 6 →               Ne                 (KPlayerWarSmallestCycleAndPeriod.warIter p                   (List.cons List.nil                     (List.cons (List.cons 4 (List.cons 2 List.nil))                       (List.cons (List.cons 1 (List.cons 5 (List.cons 3 List.nil))) List.nil))))                 (List.cons List.nil                   (List.cons (List.cons 4 (List.cons 2 List.nil))                     (List.cons (List.cons 1 (List.cons 5 (List.cons 3 List.nil))) List.nil)))))))"
+    },
+    "trusted_definition_surface": [
+      "KPlayerWarSmallestCycleAndPeriod.AllActive (KPlayerWarSmallestCycleAndPeriod.Basic)",
+      "KPlayerWarSmallestCycleAndPeriod.IsClassCount (KPlayerWarSmallestCycleAndPeriod.Basic)",
+      "KPlayerWarSmallestCycleAndPeriod.IsRotating (KPlayerWarSmallestCycleAndPeriod.Basic)",
+      "KPlayerWarSmallestCycleAndPeriod.IsThresholdCycleState (KPlayerWarSmallestCycleAndPeriod.Basic)",
+      "KPlayerWarSmallestCycleAndPeriod.IsWarState (KPlayerWarSmallestCycleAndPeriod.Basic)",
+      "KPlayerWarSmallestCycleAndPeriod.SameCycle (KPlayerWarSmallestCycleAndPeriod.Basic)",
+      "KPlayerWarSmallestCycleAndPeriod.SameCycleUpToSeats (KPlayerWarSmallestCycleAndPeriod.Basic)",
+      "KPlayerWarSmallestCycleAndPeriod.factorial (KPlayerWarSmallestCycleAndPeriod.Basic)",
+      "KPlayerWarSmallestCycleAndPeriod.factorial._f (KPlayerWarSmallestCycleAndPeriod.Basic)",
+      "KPlayerWarSmallestCycleAndPeriod.factorial.match_1 (KPlayerWarSmallestCycleAndPeriod.Basic)",
+      "KPlayerWarSmallestCycleAndPeriod.labeledSlots (KPlayerWarSmallestCycleAndPeriod.Basic)",
+      "KPlayerWarSmallestCycleAndPeriod.lcmUpTo (KPlayerWarSmallestCycleAndPeriod.Basic)",
+      "KPlayerWarSmallestCycleAndPeriod.pentagonal (KPlayerWarSmallestCycleAndPeriod.Basic)",
+      "KPlayerWarSmallestCycleAndPeriod.placeLabels (KPlayerWarSmallestCycleAndPeriod.Basic)",
+      "KPlayerWarSmallestCycleAndPeriod.placeSeq (KPlayerWarSmallestCycleAndPeriod.Basic)",
+      "KPlayerWarSmallestCycleAndPeriod.rotatingCount (KPlayerWarSmallestCycleAndPeriod.Basic)",
+      "KPlayerWarSmallestCycleAndPeriod.shownCards (KPlayerWarSmallestCycleAndPeriod.Basic)",
+      "KPlayerWarSmallestCycleAndPeriod.topCard (KPlayerWarSmallestCycleAndPeriod.Basic)",
+      "KPlayerWarSmallestCycleAndPeriod.trickOf (KPlayerWarSmallestCycleAndPeriod.Basic)",
+      "KPlayerWarSmallestCycleAndPeriod.warIter (KPlayerWarSmallestCycleAndPeriod.Basic)",
+      "KPlayerWarSmallestCycleAndPeriod.warIter._f (KPlayerWarSmallestCycleAndPeriod.Basic)",
+      "KPlayerWarSmallestCycleAndPeriod.warIter.match_1 (KPlayerWarSmallestCycleAndPeriod.Basic)",
+      "KPlayerWarSmallestCycleAndPeriod.warStep (KPlayerWarSmallestCycleAndPeriod.Basic)",
+      "KPlayerWarSmallestCycleAndPeriod.warStep.match_1 (KPlayerWarSmallestCycleAndPeriod.Basic)"
+    ],
+    "custom_definition_count": 24,
+    "spec_comparator_checked": 37,
+    "spec_mismatches": [],
+    "stderr_tail": ""
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "KPlayerWarSmallestCycleAndPeriod.pentagonal_lower_bound": "∀ (k n : Nat) (s : List (List Nat)) (p : Nat), 2 ≤ k → KPlayerWarSmallestCycleAndPeriod.IsWarState k n s → KPlayerWarSmallestCycleAndPeriod.AllActive s → 0 < p → KPlayerWarSmallestCycleAndPeriod.warIter p s = s → KPlayerWarSmallestCycleAndPeriod.pentagonal k ≤ n",
+      "KPlayerWarSmallestCycleAndPeriod.rotating_on_all_active_cycle": "∀ (k : Nat) (s : List (List Nat)), 2 ≤ k → KPlayerWarSmallestCycleAndPeriod.IsRotating k s → KPlayerWarSmallestCycleAndPeriod.IsWarState k (KPlayerWarSmallestCycleAndPeriod.pentagonal k) s ∧ KPlayerWarSmallestCycleAndPeriod.AllActive s ∧ ∃ (p : Nat), 0 < p ∧ KPlayerWarSmallestCycleAndPeriod.warIter p s = s",
+      "KPlayerWarSmallestCycleAndPeriod.rotating_pile_lengths": "∀ (k : Nat) (s : List (List Nat)), 2 ≤ k → KPlayerWarSmallestCycleAndPeriod.IsRotating k s → ∀ (t : Nat) (q : List Nat), q ∈ KPlayerWarSmallestCycleAndPeriod.warIter t s → k ≤ q.length ∧ q.length < 2 * k",
+      "KPlayerWarSmallestCycleAndPeriod.rotating_minimal_period": "∀ (k : Nat) (s : List (List Nat)), 2 ≤ k → KPlayerWarSmallestCycleAndPeriod.IsRotating k s → KPlayerWarSmallestCycleAndPeriod.warIter (KPlayerWarSmallestCycleAndPeriod.lcmUpTo (2 * k - 1)) s = s ∧ ∀ (p : Nat), 0 < p → KPlayerWarSmallestCycleAndPeriod.warIter p s = s → KPlayerWarSmallestCycleAndPeriod.lcmUpTo (2 * k - 1) ≤ p",
+      "KPlayerWarSmallestCycleAndPeriod.lcm_upTo_eq_lcm_upper_half": "∀ (k : Nat), 2 ≤ k → KPlayerWarSmallestCycleAndPeriod.lcmUpTo (2 * k - 1) = List.foldl Nat.lcm 1 (List.range' k k)",
+      "KPlayerWarSmallestCycleAndPeriod.minimum_deck_size": "∀ (k : Nat), 2 ≤ k → (∃ (s : List (List Nat)), KPlayerWarSmallestCycleAndPeriod.IsWarState k (KPlayerWarSmallestCycleAndPeriod.pentagonal k) s ∧ KPlayerWarSmallestCycleAndPeriod.AllActive s ∧ ∃ (p : Nat), 0 < p ∧ KPlayerWarSmallestCycleAndPeriod.warIter p s = s) ∧ ∀ (n : Nat) (s : List (List Nat)), KPlayerWarSmallestCycleAndPeriod.IsWarState k n s → KPlayerWarSmallestCycleAndPeriod.AllActive s → ∀ (p : Nat), 0 < p → KPlayerWarSmallestCycleAndPeriod.warIter p s = s → KPlayerWarSmallestCycleAndPeriod.pentagonal k ≤ n",
+      "KPlayerWarSmallestCycleAndPeriod.threshold_cycle_is_rotating": "∀ (k : Nat) (s : List (List Nat)) (p : Nat), 2 ≤ k → KPlayerWarSmallestCycleAndPeriod.IsWarState k (KPlayerWarSmallestCycleAndPeriod.pentagonal k) s → KPlayerWarSmallestCycleAndPeriod.AllActive s → 0 < p → KPlayerWarSmallestCycleAndPeriod.warIter p s = s → ∃ (s' : List (List Nat)), s'.Perm s ∧ KPlayerWarSmallestCycleAndPeriod.IsRotating k s'",
+      "KPlayerWarSmallestCycleAndPeriod.threshold_cycle_minimal_period": "∀ (k : Nat) (s : List (List Nat)) (p : Nat), 2 ≤ k → KPlayerWarSmallestCycleAndPeriod.IsWarState k (KPlayerWarSmallestCycleAndPeriod.pentagonal k) s → KPlayerWarSmallestCycleAndPeriod.AllActive s → 0 < p → KPlayerWarSmallestCycleAndPeriod.warIter p s = s → KPlayerWarSmallestCycleAndPeriod.warIter (KPlayerWarSmallestCycleAndPeriod.lcmUpTo (2 * k - 1)) s = s ∧ ∀ (q : Nat), 0 < q → KPlayerWarSmallestCycleAndPeriod.warIter q s = s → KPlayerWarSmallestCycleAndPeriod.lcmUpTo (2 * k - 1) ≤ q",
+      "KPlayerWarSmallestCycleAndPeriod.threshold_cycle_count": "(∀ (k : Nat), 2 ≤ k → KPlayerWarSmallestCycleAndPeriod.lcmUpTo (2 * k - 1) ∣ KPlayerWarSmallestCycleAndPeriod.rotatingCount k ∧ (∀ (N : Nat), KPlayerWarSmallestCycleAndPeriod.IsClassCount KPlayerWarSmallestCycleAndPeriod.SameCycleUpToSeats (KPlayerWarSmallestCycleAndPeriod.IsThresholdCycleState k) N ↔ N = KPlayerWarSmallestCycleAndPeriod.rotatingCount k / KPlayerWarSmallestCycleAndPeriod.lcmUpTo (2 * k - 1)) ∧ ∀ (N : Nat), KPlayerWarSmallestCycleAndPeriod.IsClassCount KPlayerWarSmallestCycleAndPeriod.SameCycle (KPlayerWarSmallestCycleAndPeriod.IsThresholdCycleState k) N ↔ N = KPlayerWarSmallestCycleAndPeriod.factorial k * (KPlayerWarSmallestCycleAndPeriod.rotatingCount k / KPlayerWarSmallestCycleAndPeriod.lcmUpTo (2 * k - 1))) ∧ ((∀ (N : Nat), KPlayerWarSmallestCycleAndPeriod.IsClassCount KPlayerWarSmallestCycleAndPeriod.SameCycleUpToSeats (KPlayerWarSmallestCycleAndPeriod.IsThresholdCycleState 2) N ↔ N = 2) ∧ (∀ (N : Nat), KPlayerWarSmallestCycleAndPeriod.IsClassCount KPlayerWarSmallestCycleAndPeriod.SameCycle (KPlayerWarSmallestCycleAndPeriod.IsThresholdCycleState 2) N ↔ N = 4) ∧ ∀ (s : List (List Nat)), KPlayerWarSmallestCycleAndPeriod.IsThresholdCycleState 2 s → KPlayerWarSmallestCycleAndPeriod.warIter 6 s = s ∧ ∀ (q : Nat), 0 < q → KPlayerWarSmallestCycleAndPeriod.warIter q s = s → 6 ≤ q) ∧ (∀ (N : Nat), KPlayerWarSmallestCycleAndPeriod.IsClassCount KPlayerWarSmallestCycleAndPeriod.SameCycleUpToSeats (KPlayerWarSmallestCycleAndPeriod.IsThresholdCycleState 3) N ↔ N = 288) ∧ (∀ (N : Nat), KPlayerWarSmallestCycleAndPeriod.IsClassCount KPlayerWarSmallestCycleAndPeriod.SameCycle (KPlayerWarSmallestCycleAndPeriod.IsThresholdCycleState 3) N ↔ N = 1728) ∧ ∀ (s : List (List Nat)), KPlayerWarSmallestCycleAndPeriod.IsThresholdCycleState 3 s → KPlayerWarSmallestCycleAndPeriod.warIter 60 s = s ∧ ∀ (q : Nat), 0 < q → KPlayerWarSmallestCycleAndPeriod.warIter q s = s → 60 ≤ q",
+      "KPlayerWarSmallestCycleAndPeriod.pigeonhole_sorted_sizes": "∀ (k n : Nat) (s : List (List Nat)), 2 ≤ k → KPlayerWarSmallestCycleAndPeriod.IsWarState k n s → KPlayerWarSmallestCycleAndPeriod.AllActive (KPlayerWarSmallestCycleAndPeriod.warIter (k - 1) s) → ∀ (j : Nat), 1 ≤ j → List.countP (fun (q : List Nat) => decide (q.length < j)) s < j",
+      "KPlayerWarSmallestCycleAndPeriod.pigeonhole_deck_size": "∀ (k n : Nat) (s : List (List Nat)), 2 ≤ k → KPlayerWarSmallestCycleAndPeriod.IsWarState k n s → KPlayerWarSmallestCycleAndPeriod.AllActive (KPlayerWarSmallestCycleAndPeriod.warIter (k - 1) s) → k * (k + 1) / 2 ≤ n",
+      "KPlayerWarSmallestCycleAndPeriod.five_card_cycle_without_all_active": "∀ (k : Nat), 3 ≤ k → ∃ (s : List (List Nat)), KPlayerWarSmallestCycleAndPeriod.IsWarState k 5 s ∧ List.countP (fun (q : List Nat) => q.isEmpty) s = k - 2 ∧ (∀ (t : Nat), (KPlayerWarSmallestCycleAndPeriod.shownCards (KPlayerWarSmallestCycleAndPeriod.warIter t s)).length = 2) ∧ KPlayerWarSmallestCycleAndPeriod.warIter 6 s = s ∧ ∀ (p : Nat), 0 < p → p < 6 → KPlayerWarSmallestCycleAndPeriod.warIter p s ≠ s",
+      "KPlayerWarSmallestCycleAndPeriod.three_player_five_card_example": "KPlayerWarSmallestCycleAndPeriod.AllActive [[1], [2, 3, 4], [5]] ∧ KPlayerWarSmallestCycleAndPeriod.warIter 1 [[1], [2, 3, 4], [5]] = [[], [3, 4], [5, 2, 1]] ∧ KPlayerWarSmallestCycleAndPeriod.warIter 3 [[1], [2, 3, 4], [5]] = [[], [4, 2], [1, 5, 3]] ∧ KPlayerWarSmallestCycleAndPeriod.warIter 6 [[], [4, 2], [1, 5, 3]] = [[], [4, 2], [1, 5, 3]] ∧ ∀ (p : Nat), 0 < p → p < 6 → KPlayerWarSmallestCycleAndPeriod.warIter p [[], [4, 2], [1, 5, 3]] ≠ [[], [4, 2], [1, 5, 3]]"
+    },
+    "statement_sha256": {
+      "KPlayerWarSmallestCycleAndPeriod.pentagonal_lower_bound": "2047e25892499316a29b98b3f1042ea5ea4f480d5ce1938213dddddabf627b7a",
+      "KPlayerWarSmallestCycleAndPeriod.rotating_on_all_active_cycle": "4dfdb96c4ac5f7bcaeac04ebfadf785301c05b5d1f1d35e1edf70291c5e42d3f",
+      "KPlayerWarSmallestCycleAndPeriod.rotating_pile_lengths": "4660bfb400e56ee53ee47dbb5ab4b5f6f3ae44feae90a491b3a3e3e17a55fca1",
+      "KPlayerWarSmallestCycleAndPeriod.rotating_minimal_period": "386b5592c2ef83320b1eb48194c2f6edc07cdc7f95d02b9d0d5fdcd175ea5c70",
+      "KPlayerWarSmallestCycleAndPeriod.lcm_upTo_eq_lcm_upper_half": "55c6335e179f70a24dc74691493b51447368a67ecd90ac2854a83c5331473af9",
+      "KPlayerWarSmallestCycleAndPeriod.minimum_deck_size": "72335199d13d2c2a60cb7232084ecc037e456a51dc26738daf1e0d9bd5cb5e44",
+      "KPlayerWarSmallestCycleAndPeriod.threshold_cycle_is_rotating": "6a3cbe58e82d749d8431c8cf156c91fbe9d5c7a2e4371d6f3d258d0b6c208819",
+      "KPlayerWarSmallestCycleAndPeriod.threshold_cycle_minimal_period": "2f2fd596024377d29098aff4f01ac4d9b3079693dcdfc7c0b301af7374f509da",
+      "KPlayerWarSmallestCycleAndPeriod.threshold_cycle_count": "892760faa845ed6d4d1a35deaef5ebd19baa59b90d5e6dd4842fe28023c5be65",
+      "KPlayerWarSmallestCycleAndPeriod.pigeonhole_sorted_sizes": "4a42b862d76581c2237deb9b822e6d7c984e52ebda886da5d7ed60d72802a7aa",
+      "KPlayerWarSmallestCycleAndPeriod.pigeonhole_deck_size": "fbde512d51db63f10e4cccfe66f2b42cb234c615c20368825ae0b2e38d4d2330",
+      "KPlayerWarSmallestCycleAndPeriod.five_card_cycle_without_all_active": "eaf44722cd99587f6427365a3daa5f7a3afe7ad56d6d4ca0f1aec2764241d89a",
+      "KPlayerWarSmallestCycleAndPeriod.three_player_five_card_example": "935034653e4c7eb9d9ffb1ff2c1d5a82f519f692f095f51a268dd94cca1d816f"
+    },
+    "binders": {
+      "KPlayerWarSmallestCycleAndPeriod.pentagonal_lower_bound": 9,
+      "KPlayerWarSmallestCycleAndPeriod.rotating_on_all_active_cycle": 4,
+      "KPlayerWarSmallestCycleAndPeriod.rotating_pile_lengths": 7,
+      "KPlayerWarSmallestCycleAndPeriod.rotating_minimal_period": 4,
+      "KPlayerWarSmallestCycleAndPeriod.lcm_upTo_eq_lcm_upper_half": 2,
+      "KPlayerWarSmallestCycleAndPeriod.minimum_deck_size": 2,
+      "KPlayerWarSmallestCycleAndPeriod.threshold_cycle_is_rotating": 8,
+      "KPlayerWarSmallestCycleAndPeriod.threshold_cycle_minimal_period": 8,
+      "KPlayerWarSmallestCycleAndPeriod.threshold_cycle_count": 0,
+      "KPlayerWarSmallestCycleAndPeriod.pigeonhole_sorted_sizes": 8,
+      "KPlayerWarSmallestCycleAndPeriod.pigeonhole_deck_size": 6,
+      "KPlayerWarSmallestCycleAndPeriod.five_card_cycle_without_all_active": 2,
+      "KPlayerWarSmallestCycleAndPeriod.three_player_five_card_example": 0
+    },
+    "nonvacuity": {
+      "KPlayerWarSmallestCycleAndPeriod.pentagonal_lower_bound": "∃ (k : Nat), ∃ (n : Nat), ∃ (s : List (List Nat)), ∃ (p : Nat), ∃ (hk : 2 ≤ k), ∃ (hs : KPlayerWarSmallestCycleAndPeriod.IsWarState k n s), ∃ (ha : KPlayerWarSmallestCycleAndPeriod.AllActive s), ∃ (hp : 0 < p), ∃ (hcyc : KPlayerWarSmallestCycleAndPeriod.warIter p s = s), True",
+      "KPlayerWarSmallestCycleAndPeriod.rotating_on_all_active_cycle": "∃ (k : Nat), ∃ (s : List (List Nat)), ∃ (hk : 2 ≤ k), ∃ (hr : KPlayerWarSmallestCycleAndPeriod.IsRotating k s), True",
+      "KPlayerWarSmallestCycleAndPeriod.rotating_pile_lengths": "∃ (k : Nat), ∃ (s : List (List Nat)), ∃ (hk : 2 ≤ k), ∃ (hr : KPlayerWarSmallestCycleAndPeriod.IsRotating k s), ∃ (t : Nat), ∃ (q : List Nat), ∃ (a : q ∈ KPlayerWarSmallestCycleAndPeriod.warIter t s), True",
+      "KPlayerWarSmallestCycleAndPeriod.rotating_minimal_period": "∃ (k : Nat), ∃ (s : List (List Nat)), ∃ (hk : 2 ≤ k), ∃ (hr : KPlayerWarSmallestCycleAndPeriod.IsRotating k s), True",
+      "KPlayerWarSmallestCycleAndPeriod.lcm_upTo_eq_lcm_upper_half": "∃ (k : Nat), ∃ (hk : 2 ≤ k), True",
+      "KPlayerWarSmallestCycleAndPeriod.minimum_deck_size": "∃ (k : Nat), ∃ (hk : 2 ≤ k), True",
+      "KPlayerWarSmallestCycleAndPeriod.threshold_cycle_is_rotating": "∃ (k : Nat), ∃ (s : List (List Nat)), ∃ (p : Nat), ∃ (hk : 2 ≤ k), ∃ (hs : KPlayerWarSmallestCycleAndPeriod.IsWarState k (KPlayerWarSmallestCycleAndPeriod.pentagonal k) s), ∃ (ha : KPlayerWarSmallestCycleAndPeriod.AllActive s), ∃ (hp : 0 < p), ∃ (hcyc : KPlayerWarSmallestCycleAndPeriod.warIter p s = s), True",
+      "KPlayerWarSmallestCycleAndPeriod.threshold_cycle_minimal_period": "∃ (k : Nat), ∃ (s : List (List Nat)), ∃ (p : Nat), ∃ (hk : 2 ≤ k), ∃ (hs : KPlayerWarSmallestCycleAndPeriod.IsWarState k (KPlayerWarSmallestCycleAndPeriod.pentagonal k) s), ∃ (ha : KPlayerWarSmallestCycleAndPeriod.AllActive s), ∃ (hp : 0 < p), ∃ (hcyc : KPlayerWarSmallestCycleAndPeriod.warIter p s = s), True",
+      "KPlayerWarSmallestCycleAndPeriod.threshold_cycle_count": "True",
+      "KPlayerWarSmallestCycleAndPeriod.pigeonhole_sorted_sizes": "∃ (k : Nat), ∃ (n : Nat), ∃ (s : List (List Nat)), ∃ (hk : 2 ≤ k), ∃ (hs : KPlayerWarSmallestCycleAndPeriod.IsWarState k n s), ∃ (ha : KPlayerWarSmallestCycleAndPeriod.AllActive (KPlayerWarSmallestCycleAndPeriod.warIter (k - 1) s)), ∃ (j : Nat), ∃ (a : 1 ≤ j), True",
+      "KPlayerWarSmallestCycleAndPeriod.pigeonhole_deck_size": "∃ (k : Nat), ∃ (n : Nat), ∃ (s : List (List Nat)), ∃ (hk : 2 ≤ k), ∃ (hs : KPlayerWarSmallestCycleAndPeriod.IsWarState k n s), ∃ (ha : KPlayerWarSmallestCycleAndPeriod.AllActive (KPlayerWarSmallestCycleAndPeriod.warIter (k - 1) s)), True",
+      "KPlayerWarSmallestCycleAndPeriod.five_card_cycle_without_all_active": "∃ (k : Nat), ∃ (hk : 3 ≤ k), True",
+      "KPlayerWarSmallestCycleAndPeriod.three_player_five_card_example": "True"
+    },
+    "witnesses": {
+      "KPlayerWarSmallestCycleAndPeriod.five_card_cycle_without_all_active": [
+        "KPlayerWarSmallestCycleAndPeriodSanity.five_card_cycle_without_all_active_nonvacuous"
+      ],
+      "KPlayerWarSmallestCycleAndPeriod.lcm_upTo_eq_lcm_upper_half": [
+        "KPlayerWarSmallestCycleAndPeriodSanity.lcm_upTo_eq_lcm_upper_half_nonvacuous",
+        "KPlayerWarSmallestCycleAndPeriodSanity.minimum_deck_size_nonvacuous"
+      ],
+      "KPlayerWarSmallestCycleAndPeriod.minimum_deck_size": [
+        "KPlayerWarSmallestCycleAndPeriodSanity.lcm_upTo_eq_lcm_upper_half_nonvacuous",
+        "KPlayerWarSmallestCycleAndPeriodSanity.minimum_deck_size_nonvacuous"
+      ],
+      "KPlayerWarSmallestCycleAndPeriod.pentagonal_lower_bound": [
+        "KPlayerWarSmallestCycleAndPeriodSanity.pentagonal_lower_bound_nonvacuous"
+      ],
+      "KPlayerWarSmallestCycleAndPeriod.pigeonhole_deck_size": [
+        "KPlayerWarSmallestCycleAndPeriodSanity.pigeonhole_deck_size_nonvacuous"
+      ],
+      "KPlayerWarSmallestCycleAndPeriod.pigeonhole_sorted_sizes": [
+        "KPlayerWarSmallestCycleAndPeriodSanity.pigeonhole_sorted_sizes_nonvacuous"
+      ],
+      "KPlayerWarSmallestCycleAndPeriod.rotating_minimal_period": [
+        "KPlayerWarSmallestCycleAndPeriodSanity.rotating_minimal_period_nonvacuous",
+        "KPlayerWarSmallestCycleAndPeriodSanity.rotating_on_all_active_cycle_nonvacuous"
+      ],
+      "KPlayerWarSmallestCycleAndPeriod.rotating_on_all_active_cycle": [
+        "KPlayerWarSmallestCycleAndPeriodSanity.rotating_minimal_period_nonvacuous",
+        "KPlayerWarSmallestCycleAndPeriodSanity.rotating_on_all_active_cycle_nonvacuous"
+      ],
+      "KPlayerWarSmallestCycleAndPeriod.rotating_pile_lengths": [
+        "KPlayerWarSmallestCycleAndPeriodSanity.rotating_pile_lengths_nonvacuous"
+      ],
+      "KPlayerWarSmallestCycleAndPeriod.three_player_five_card_example": [],
+      "KPlayerWarSmallestCycleAndPeriod.threshold_cycle_count": [],
+      "KPlayerWarSmallestCycleAndPeriod.threshold_cycle_is_rotating": [
+        "KPlayerWarSmallestCycleAndPeriodSanity.threshold_cycle_is_rotating_nonvacuous",
+        "KPlayerWarSmallestCycleAndPeriodSanity.threshold_cycle_minimal_period_nonvacuous"
+      ],
+      "KPlayerWarSmallestCycleAndPeriod.threshold_cycle_minimal_period": [
+        "KPlayerWarSmallestCycleAndPeriodSanity.threshold_cycle_is_rotating_nonvacuous",
+        "KPlayerWarSmallestCycleAndPeriodSanity.threshold_cycle_minimal_period_nonvacuous"
+      ]
+    },
+    "surface": [
+      "KPlayerWarSmallestCycleAndPeriod.pentagonal",
+      "KPlayerWarSmallestCycleAndPeriod.warIter",
+      "KPlayerWarSmallestCycleAndPeriod.warStep",
+      "KPlayerWarSmallestCycleAndPeriod.trickOf",
+      "KPlayerWarSmallestCycleAndPeriod.shownCards",
+      "KPlayerWarSmallestCycleAndPeriod.topCard",
+      "KPlayerWarSmallestCycleAndPeriod.AllActive",
+      "KPlayerWarSmallestCycleAndPeriod.IsWarState",
+      "KPlayerWarSmallestCycleAndPeriod.IsRotating",
+      "KPlayerWarSmallestCycleAndPeriod.labeledSlots",
+      "KPlayerWarSmallestCycleAndPeriod.placeLabels",
+      "KPlayerWarSmallestCycleAndPeriod.placeSeq",
+      "KPlayerWarSmallestCycleAndPeriod.lcmUpTo",
+      "KPlayerWarSmallestCycleAndPeriod.factorial",
+      "KPlayerWarSmallestCycleAndPeriod.SameCycle",
+      "KPlayerWarSmallestCycleAndPeriod.IsThresholdCycleState",
+      "KPlayerWarSmallestCycleAndPeriod.SameCycleUpToSeats",
+      "KPlayerWarSmallestCycleAndPeriod.IsClassCount",
+      "KPlayerWarSmallestCycleAndPeriod.rotatingCount"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "KPlayerWarSmallestCycleAndPeriod.five_card_cycle_without_all_active",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "KPlayerWarSmallestCycleAndPeriod.lcm_upTo_eq_lcm_upper_half",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "KPlayerWarSmallestCycleAndPeriod.pentagonal",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "KPlayerWarSmallestCycleAndPeriod.pentagonal",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "KPlayerWarSmallestCycleAndPeriod.pigeonhole_deck_size",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "KPlayerWarSmallestCycleAndPeriod.pigeonhole_deck_size",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "KPlayerWarSmallestCycleAndPeriod.pigeonhole_sorted_sizes",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "KPlayerWarSmallestCycleAndPeriod.rotating_minimal_period",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "KPlayerWarSmallestCycleAndPeriod.threshold_cycle_count",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "KPlayerWarSmallestCycleAndPeriod.threshold_cycle_count",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "KPlayerWarSmallestCycleAndPeriod.threshold_cycle_minimal_period",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.IsWarState"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.not_isWarState_duplicate",
+        "statement": "¬KPlayerWarSmallestCycleAndPeriod.IsWarState 2 5 [[5, 3], [2, 4, 4]]"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.rotatingCount",
+          "KPlayerWarSmallestCycleAndPeriod.factorial"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.rotatingCount_not_top_factor",
+        "statement": "KPlayerWarSmallestCycleAndPeriod.rotatingCount 3 ≠ KPlayerWarSmallestCycleAndPeriod.factorial 5"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.five_card_cycle_without_all_active_nonvacuous",
+        "statement": "∃ (k : Nat), ∃ (hk : 3 ≤ k), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.pentagonal"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.pentagonal_not_triangular",
+        "statement": "KPlayerWarSmallestCycleAndPeriod.pentagonal 3 ≠ 6"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.IsRotating"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.r3_isRotating",
+        "statement": "KPlayerWarSmallestCycleAndPeriod.IsRotating 3 [[12, 9, 5], [8, 4, 11, 7, 3], [2, 10, 6, 1]]"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.AllActive"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.allActive_three_player",
+        "statement": "KPlayerWarSmallestCycleAndPeriod.AllActive [[1], [2, 3, 4], [5]]"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.AllActive"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.r2_allActive",
+        "statement": "KPlayerWarSmallestCycleAndPeriod.AllActive [[5, 3], [2, 4, 1]]"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.placeLabels"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.placeLabels_not_all_seat_zero",
+        "statement": "KPlayerWarSmallestCycleAndPeriod.placeLabels 2 ≠ [[0, 1], [0, 1]]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.IsRotating"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.rotating_on_all_active_cycle_nonvacuous",
+        "statement": "∃ (k : Nat), ∃ (s : List (List Nat)), ∃ (hk : 2 ≤ k), ∃ (hr : KPlayerWarSmallestCycleAndPeriod.IsRotating k s), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.IsClassCount"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.not_isClassCount_mod_three_two",
+        "statement": "¬KPlayerWarSmallestCycleAndPeriod.IsClassCount (fun (a b : Nat) => a % 3 = b % 3) (fun (n : Nat) => n < 6) 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.warIter"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.r3_not_period_thirty",
+        "statement": "KPlayerWarSmallestCycleAndPeriod.warIter 30 [[12, 9, 5], [8, 4, 11, 7, 3], [2, 10, 6, 1]] ≠ [[12, 9, 5], [8, 4, 11, 7, 3], [2, 10, 6, 1]]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.SameCycle"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.sameCycle_to_terminal",
+        "statement": "KPlayerWarSmallestCycleAndPeriod.SameCycle [[1], [2, 3, 4, 5]] [[], [3, 4, 5, 2, 1]]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.IsWarState"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.not_isWarState_wrong_seat_count",
+        "statement": "¬KPlayerWarSmallestCycleAndPeriod.IsWarState 3 5 [[5, 3], [2, 4, 1]]"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.labeledSlots"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.labeledSlots_r2",
+        "statement": "KPlayerWarSmallestCycleAndPeriod.labeledSlots 2 [[5, 3], [2, 4, 1]] = [(5, 0), (3, 1), (2, 1), (4, 0), (1, 1)]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.shownCards",
+          "KPlayerWarSmallestCycleAndPeriod.warIter"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.one_active_fixed_point_not_two_active",
+        "statement": "¬∀ (t : Nat), (KPlayerWarSmallestCycleAndPeriod.shownCards (KPlayerWarSmallestCycleAndPeriod.warIter t [[1, 2, 3, 4, 5], [], []])).length = 2"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.placeSeq"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.placeSeq_not_full_prefix",
+        "statement": "KPlayerWarSmallestCycleAndPeriod.placeSeq 3 1 ≠ [0, 1, 2, 0, 1, 2]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.IsRotating"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.not_isRotating_place_order_broken",
+        "statement": "¬KPlayerWarSmallestCycleAndPeriod.IsRotating 3 [[12, 9, 5], [8, 4, 11, 7, 3], [2, 10, 1, 6]]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.IsThresholdCycleState"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.not_isThresholdCycleState_inactive_seat",
+        "statement": "¬KPlayerWarSmallestCycleAndPeriod.IsThresholdCycleState 2 [[5, 3, 2, 4, 1], []]"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.shownCards"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.shownCards_skips_empty",
+        "statement": "KPlayerWarSmallestCycleAndPeriod.shownCards [[], [2], [3, 1]] = [2, 3]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.trickOf"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.trickOf_decreasing",
+        "statement": "KPlayerWarSmallestCycleAndPeriod.trickOf [[1], [4, 2], [3]] = [4, 3, 1]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.IsRotating"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.rotating_minimal_period_nonvacuous",
+        "statement": "∃ (k : Nat), ∃ (s : List (List Nat)), ∃ (hk : 2 ≤ k), ∃ (hr : KPlayerWarSmallestCycleAndPeriod.IsRotating k s), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.IsClassCount"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.isClassCount_mod_three",
+        "statement": "KPlayerWarSmallestCycleAndPeriod.IsClassCount (fun (a b : Nat) => a % 3 = b % 3) (fun (n : Nat) => n < 6) 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.IsWarState",
+          "KPlayerWarSmallestCycleAndPeriod.warIter"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.one_active_fixed_point_recurs",
+        "statement": "KPlayerWarSmallestCycleAndPeriod.IsWarState 3 5 [[1, 2, 3, 4, 5], [], []] ∧ KPlayerWarSmallestCycleAndPeriod.warIter 1 [[1, 2, 3, 4, 5], [], []] = [[1, 2, 3, 4, 5], [], []]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.SameCycleUpToSeats"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.not_sameCycleUpToSeats_pile_reordered",
+        "statement": "¬KPlayerWarSmallestCycleAndPeriod.SameCycleUpToSeats [[], [3, 4, 5, 2, 1]] [[], [1, 2, 3, 4, 5]]"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.topCard"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.topCard_is_max",
+        "statement": "KPlayerWarSmallestCycleAndPeriod.topCard [[1], [4, 2], [3]] = 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.warIter"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.warIter_zero",
+        "statement": "KPlayerWarSmallestCycleAndPeriod.warIter 0 [[5, 3], [2, 4, 1]] = [[5, 3], [2, 4, 1]]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.trickOf"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.trickOf_not_seat_order",
+        "statement": "KPlayerWarSmallestCycleAndPeriod.trickOf [[1], [4, 2], [3]] ≠ [1, 4, 3]"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.lcmUpTo"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.lcmUpTo_values",
+        "statement": "KPlayerWarSmallestCycleAndPeriod.lcmUpTo 3 = 6 ∧ KPlayerWarSmallestCycleAndPeriod.lcmUpTo 5 = 60 ∧ KPlayerWarSmallestCycleAndPeriod.lcmUpTo 7 = 420 ∧ KPlayerWarSmallestCycleAndPeriod.lcmUpTo 13 = 360360"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.trickOf"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.trickOf_not_increasing",
+        "statement": "KPlayerWarSmallestCycleAndPeriod.trickOf [[1], [4, 2], [3]] ≠ [1, 3, 4]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.IsThresholdCycleState"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.r3_isThresholdCycleState",
+        "statement": "KPlayerWarSmallestCycleAndPeriod.IsThresholdCycleState 3 [[12, 9, 5], [8, 4, 11, 7, 3], [2, 10, 6, 1]]"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.labeledSlots"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.labeledSlots_not_swapped",
+        "statement": "KPlayerWarSmallestCycleAndPeriod.labeledSlots 2 [[5, 3], [2, 4, 1]] ≠ [(5, 0), (3, 1), (2, 0), (4, 1), (1, 1)]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.IsWarState",
+          "KPlayerWarSmallestCycleAndPeriod.AllActive",
+          "KPlayerWarSmallestCycleAndPeriod.warIter"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.pentagonal_lower_bound_nonvacuous",
+        "statement": "∃ (k : Nat), ∃ (n : Nat), ∃ (s : List (List Nat)), ∃ (p : Nat), ∃ (hk : 2 ≤ k), ∃ (hs : KPlayerWarSmallestCycleAndPeriod.IsWarState k n s), ∃ (ha : KPlayerWarSmallestCycleAndPeriod.AllActive s), ∃ (hp : 0 < p), ∃ (hcyc : KPlayerWarSmallestCycleAndPeriod.warIter p s = s), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.IsWarState",
+          "KPlayerWarSmallestCycleAndPeriod.pentagonal",
+          "KPlayerWarSmallestCycleAndPeriod.AllActive",
+          "KPlayerWarSmallestCycleAndPeriod.warIter"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.threshold_cycle_minimal_period_nonvacuous",
+        "statement": "∃ (k : Nat), ∃ (s : List (List Nat)), ∃ (p : Nat), ∃ (hk : 2 ≤ k), ∃ (hs : KPlayerWarSmallestCycleAndPeriod.IsWarState k (KPlayerWarSmallestCycleAndPeriod.pentagonal k) s), ∃ (ha : KPlayerWarSmallestCycleAndPeriod.AllActive s), ∃ (hp : 0 < p), ∃ (hcyc : KPlayerWarSmallestCycleAndPeriod.warIter p s = s), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.placeLabels"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.placeLabels_two",
+        "statement": "KPlayerWarSmallestCycleAndPeriod.placeLabels 2 = [[0, 1], [1, 0, 1]]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.IsRotating"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.not_isRotating_seats_swapped",
+        "statement": "¬KPlayerWarSmallestCycleAndPeriod.IsRotating 2 [[2, 4, 1], [5, 3]]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.IsWarState"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.r2_isWarState",
+        "statement": "KPlayerWarSmallestCycleAndPeriod.IsWarState 2 5 [[5, 3], [2, 4, 1]]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.warIter"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.r3_not_period_twenty",
+        "statement": "KPlayerWarSmallestCycleAndPeriod.warIter 20 [[12, 9, 5], [8, 4, 11, 7, 3], [2, 10, 6, 1]] ≠ [[12, 9, 5], [8, 4, 11, 7, 3], [2, 10, 6, 1]]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.IsRotating"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.r2_isRotating",
+        "statement": "KPlayerWarSmallestCycleAndPeriod.IsRotating 2 [[5, 3], [2, 4, 1]]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.SameCycle"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.not_sameCycle_seats_swapped",
+        "statement": "¬KPlayerWarSmallestCycleAndPeriod.SameCycle [[], [3, 4, 5, 2, 1]] [[3, 4, 5, 2, 1], []]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.warIter"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.warIter_three_player_example",
+        "statement": "KPlayerWarSmallestCycleAndPeriod.warIter 3 [[1], [2, 3, 4], [5]] = [[], [4, 2], [1, 5, 3]]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.IsThresholdCycleState"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.r2_isThresholdCycleState",
+        "statement": "KPlayerWarSmallestCycleAndPeriod.IsThresholdCycleState 2 [[5, 3], [2, 4, 1]]"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.minimum_deck_size_nonvacuous",
+        "statement": "∃ (k : Nat), ∃ (hk : 2 ≤ k), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.IsClassCount"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.not_isClassCount_mod_three_redundant",
+        "statement": "¬KPlayerWarSmallestCycleAndPeriod.IsClassCount (fun (a b : Nat) => a % 3 = b % 3) (fun (n : Nat) => n < 6) 4"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.shownCards"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.shownCards_not_whole_piles",
+        "statement": "KPlayerWarSmallestCycleAndPeriod.shownCards [[], [2], [3, 1]] ≠ [2, 3, 1]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.SameCycle"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.sameCycle_r2_one_turn",
+        "statement": "KPlayerWarSmallestCycleAndPeriod.SameCycle [[5, 3], [2, 4, 1]] [[3, 5, 2], [4, 1]]"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.placeSeq"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.placeSeq_values",
+        "statement": "KPlayerWarSmallestCycleAndPeriod.placeSeq 3 0 = [0, 1, 2] ∧ KPlayerWarSmallestCycleAndPeriod.placeSeq 3 1 = [1, 2, 0, 1, 2] ∧ KPlayerWarSmallestCycleAndPeriod.placeSeq 3 2 = [2, 0, 1, 2]"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.placeLabels"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.placeLabels_slot_counts",
+        "statement": "(KPlayerWarSmallestCycleAndPeriod.placeLabels 2).flatten.length = 5 ∧ (KPlayerWarSmallestCycleAndPeriod.placeLabels 3).flatten.length = 12 ∧ (KPlayerWarSmallestCycleAndPeriod.placeLabels 4).flatten.length = 22"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.warStep"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.warStep_not_increasing_trick",
+        "statement": "KPlayerWarSmallestCycleAndPeriod.warStep [[5, 3], [2, 4, 1]] ≠ [[3, 2, 5], [4, 1]]"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.factorial"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.factorial_not_triangular",
+        "statement": "KPlayerWarSmallestCycleAndPeriod.factorial 4 ≠ 10"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.warIter"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.terminal_fixed",
+        "statement": "∀ (t : Nat), KPlayerWarSmallestCycleAndPeriod.warIter t [[], [3, 4, 5, 2, 1]] = [[], [3, 4, 5, 2, 1]]"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.pentagonal"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.pentagonal_values",
+        "statement": "KPlayerWarSmallestCycleAndPeriod.pentagonal 2 = 5 ∧ KPlayerWarSmallestCycleAndPeriod.pentagonal 3 = 12 ∧ KPlayerWarSmallestCycleAndPeriod.pentagonal 4 = 22 ∧ KPlayerWarSmallestCycleAndPeriod.pentagonal 5 = 35 ∧ KPlayerWarSmallestCycleAndPeriod.pentagonal 6 = 51"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.IsThresholdCycleState"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.not_isThresholdCycleState_wrong_seat_count",
+        "statement": "¬KPlayerWarSmallestCycleAndPeriod.IsThresholdCycleState 3 [[5, 3], [2, 4, 1]]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.SameCycleUpToSeats"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.sameCycleUpToSeats_terminal_swapped",
+        "statement": "KPlayerWarSmallestCycleAndPeriod.SameCycleUpToSeats [[], [3, 4, 5, 2, 1]] [[3, 4, 5, 2, 1], []]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.warIter"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.r3_period_sixty",
+        "statement": "KPlayerWarSmallestCycleAndPeriod.warIter 60 [[12, 9, 5], [8, 4, 11, 7, 3], [2, 10, 6, 1]] = [[12, 9, 5], [8, 4, 11, 7, 3], [2, 10, 6, 1]]"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.factorial"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.factorial_values",
+        "statement": "KPlayerWarSmallestCycleAndPeriod.factorial 0 = 1 ∧ KPlayerWarSmallestCycleAndPeriod.factorial 3 = 6 ∧ KPlayerWarSmallestCycleAndPeriod.factorial 5 = 120"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.topCard"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.topCard_not_first",
+        "statement": "KPlayerWarSmallestCycleAndPeriod.topCard [[1], [4, 2], [3]] ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.IsThresholdCycleState"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.r2_seats_swapped_isThresholdCycleState",
+        "statement": "KPlayerWarSmallestCycleAndPeriod.IsThresholdCycleState 2 [[2, 4, 1], [5, 3]]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.IsThresholdCycleState"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.not_isThresholdCycleState_transient",
+        "statement": "¬KPlayerWarSmallestCycleAndPeriod.IsThresholdCycleState 2 [[1], [2, 3, 4, 5]]"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.lcmUpTo"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.lcmUpTo_not_factorial",
+        "statement": "KPlayerWarSmallestCycleAndPeriod.lcmUpTo 5 ≠ 120"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.IsRotating",
+          "KPlayerWarSmallestCycleAndPeriod.warIter"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.rotating_pile_lengths_nonvacuous",
+        "statement": "∃ (k : Nat), ∃ (s : List (List Nat)), ∃ (hk : 2 ≤ k), ∃ (hr : KPlayerWarSmallestCycleAndPeriod.IsRotating k s), ∃ (t : Nat), ∃ (q : List Nat), ∃ (a : q ∈ KPlayerWarSmallestCycleAndPeriod.warIter t s), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.IsWarState",
+          "KPlayerWarSmallestCycleAndPeriod.AllActive",
+          "KPlayerWarSmallestCycleAndPeriod.warIter"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.pigeonhole_sorted_sizes_nonvacuous",
+        "statement": "∃ (k : Nat), ∃ (n : Nat), ∃ (s : List (List Nat)), ∃ (hk : 2 ≤ k), ∃ (hs : KPlayerWarSmallestCycleAndPeriod.IsWarState k n s), ∃ (ha : KPlayerWarSmallestCycleAndPeriod.AllActive (KPlayerWarSmallestCycleAndPeriod.warIter (k - 1) s)), ∃ (j : Nat), ∃ (a : 1 ≤ j), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.SameCycleUpToSeats"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.sameCycleUpToSeats_r2_swapped",
+        "statement": "KPlayerWarSmallestCycleAndPeriod.SameCycleUpToSeats [[5, 3], [2, 4, 1]] [[2, 4, 1], [5, 3]]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.SameCycle"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.not_sameCycle_from_terminal",
+        "statement": "¬KPlayerWarSmallestCycleAndPeriod.SameCycle [[], [3, 4, 5, 2, 1]] [[1], [2, 3, 4, 5]]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.IsRotating"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.not_isRotating_cards_swapped",
+        "statement": "¬KPlayerWarSmallestCycleAndPeriod.IsRotating 2 [[3, 5], [2, 4, 1]]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.warIter"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.warIter_r2_not_period_three",
+        "statement": "KPlayerWarSmallestCycleAndPeriod.warIter 3 [[5, 3], [2, 4, 1]] ≠ [[5, 3], [2, 4, 1]]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.warStep"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.warStep_r2",
+        "statement": "KPlayerWarSmallestCycleAndPeriod.warStep [[5, 3], [2, 4, 1]] = [[3, 5, 2], [4, 1]]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.warIter"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.r3_not_period_twelve",
+        "statement": "KPlayerWarSmallestCycleAndPeriod.warIter 12 [[12, 9, 5], [8, 4, 11, 7, 3], [2, 10, 6, 1]] ≠ [[12, 9, 5], [8, 4, 11, 7, 3], [2, 10, 6, 1]]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.IsWarState"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.not_isWarState_zero_card",
+        "statement": "¬KPlayerWarSmallestCycleAndPeriod.IsWarState 2 5 [[0, 3], [2, 4, 1]]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.IsWarState",
+          "KPlayerWarSmallestCycleAndPeriod.AllActive",
+          "KPlayerWarSmallestCycleAndPeriod.warIter"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.pigeonhole_deck_size_nonvacuous",
+        "statement": "∃ (k : Nat), ∃ (n : Nat), ∃ (s : List (List Nat)), ∃ (hk : 2 ≤ k), ∃ (hs : KPlayerWarSmallestCycleAndPeriod.IsWarState k n s), ∃ (ha : KPlayerWarSmallestCycleAndPeriod.AllActive (KPlayerWarSmallestCycleAndPeriod.warIter (k - 1) s)), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.warStep"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.warStep_three_players",
+        "statement": "KPlayerWarSmallestCycleAndPeriod.warStep [[1], [2, 3, 4], [5]] = [[], [3, 4], [5, 2, 1]]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.warStep"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.warStep_one_active_fixed",
+        "statement": "KPlayerWarSmallestCycleAndPeriod.warStep [[], [2, 1]] = [[], [2, 1]]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.warIter"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.warIter_r2_not_period_two",
+        "statement": "KPlayerWarSmallestCycleAndPeriod.warIter 2 [[5, 3], [2, 4, 1]] ≠ [[5, 3], [2, 4, 1]]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.warStep"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.warStep_not_wrong_winner",
+        "statement": "KPlayerWarSmallestCycleAndPeriod.warStep [[5, 3], [2, 4, 1]] ≠ [[3], [4, 1, 5, 2]]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.IsWarState"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.isWarState_three_player",
+        "statement": "KPlayerWarSmallestCycleAndPeriod.IsWarState 3 5 [[1], [2, 3, 4], [5]]"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.rotatingCount"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.rotatingCount_values",
+        "statement": "KPlayerWarSmallestCycleAndPeriod.rotatingCount 2 = 12 ∧ KPlayerWarSmallestCycleAndPeriod.rotatingCount 3 = 17280"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.AllActive"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriod.AllActive.eq_1",
+        "statement": "∀ (s : List (List Nat)), KPlayerWarSmallestCycleAndPeriod.AllActive s = ∀ (p : List Nat), p ∈ s → p ≠ []"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.warIter"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.r2_period_six",
+        "statement": "KPlayerWarSmallestCycleAndPeriod.warIter 6 [[5, 3], [2, 4, 1]] = [[5, 3], [2, 4, 1]]"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.lcm_upTo_eq_lcm_upper_half_nonvacuous",
+        "statement": "∃ (k : Nat), ∃ (hk : 2 ≤ k), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.warStep"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.warStep_one_active_not_rotated",
+        "statement": "KPlayerWarSmallestCycleAndPeriod.warStep [[], [2, 1]] ≠ [[], [1, 2]]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.AllActive",
+          "KPlayerWarSmallestCycleAndPeriod.warIter"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.r2_allActive_after_one",
+        "statement": "KPlayerWarSmallestCycleAndPeriod.AllActive (KPlayerWarSmallestCycleAndPeriod.warIter (2 - 1) [[5, 3], [2, 4, 1]])"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.AllActive"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.not_allActive_two_active",
+        "statement": "¬KPlayerWarSmallestCycleAndPeriod.AllActive [[], [4, 2], [1, 5, 3]]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KPlayerWarSmallestCycleAndPeriod.IsWarState",
+          "KPlayerWarSmallestCycleAndPeriod.pentagonal",
+          "KPlayerWarSmallestCycleAndPeriod.AllActive",
+          "KPlayerWarSmallestCycleAndPeriod.warIter"
+        ],
+        "name": "KPlayerWarSmallestCycleAndPeriodSanity.threshold_cycle_is_rotating_nonvacuous",
+        "statement": "∃ (k : Nat), ∃ (s : List (List Nat)), ∃ (p : Nat), ∃ (hk : 2 ≤ k), ∃ (hs : KPlayerWarSmallestCycleAndPeriod.IsWarState k (KPlayerWarSmallestCycleAndPeriod.pentagonal k) s), ∃ (ha : KPlayerWarSmallestCycleAndPeriod.AllActive s), ∃ (hp : 0 < p), ∃ (hcyc : KPlayerWarSmallestCycleAndPeriod.warIter p s = s), True"
+      }
+    ],
+    "bridges": [],
+    "packet_sha256": "b4691d6e873db59b7e16fad43ea9389a4c12df5f189b7cec7836e2c50137c5cd"
+  },
+  "fidelity_evidence_sha256": "fb90b634d3c7fde23a7e26ab2ac02a2d8f8e8d8a3d0e81e5a5b60c618a76f8cd",
+  "inputs_sha256": {
+    "KPlayerWarSmallestCycleAndPeriod.lean": "721c8bb02254fee0c2bc4bcf21ee2bc1744597b3e30d42e8b6927f80a93a165b",
+    "KPlayerWarSmallestCycleAndPeriod/Basic.lean": "a5af297ced6b9cdbae9d691dc1bc4e00e0773be1d0d0fed3e321520c48c9f8bc",
+    "KPlayerWarSmallestCycleAndPeriod/Core.lean": "1567bf8e2fc6a84eae41a19acdece24c85ec44ddd3b0d87c7bfe618102aa5513",
+    "KPlayerWarSmallestCycleAndPeriod/Counting.lean": "d990f5a3917ce91951ad00f4749f7976c127739f59691ae2c76f4ad2635f4807",
+    "KPlayerWarSmallestCycleAndPeriod/CycleCount.lean": "b20ac922f073d40362fe4479172a89051390493612ba03e4291d872861a2d48e",
+    "KPlayerWarSmallestCycleAndPeriod/Lower.lean": "66949442c67f8d1d1e87a34431f5125b3b168a522fafaf0d5089f76f30871fbd",
+    "KPlayerWarSmallestCycleAndPeriod/Pigeonhole.lean": "ee3fb3d951e95f4eddf3fcb006dba080e279ea9019856119771cb15d1e42160c",
+    "KPlayerWarSmallestCycleAndPeriod/Places.lean": "eb6aa8cfc7ea2a511ae03785ad070c5ddbadf0301117d132bce9defa5266e046",
+    "KPlayerWarSmallestCycleAndPeriod/RotCount.lean": "924ec3088ed6fde53e46cbb3441e2b7c33858dbc11ea2880151c23f9c55683e8",
+    "KPlayerWarSmallestCycleAndPeriod/Rotating.lean": "c8c3157507f562d984c902c656fd8d7bf86f48e6b84484e6f78479629e0419c9",
+    "KPlayerWarSmallestCycleAndPeriod/Small.lean": "f8c3f9ea8fe63137a428c71a7a9af165f1d610804f2149e1afc5231093edfde8",
+    "KPlayerWarSmallestCycleAndPeriod/Threshold.lean": "6f6021266b591cdc3c3e0531138e355e4c02a92c63d0caf75b9fd561ab5b0720",
+    "KPlayerWarSmallestCycleAndPeriod/Verify.lean": "8641c56f97b0947d674a54d51c310cda2444e00f01feb83e1ec6e4933dde3547",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "bba5bf67ce7cd51f8bf4450509066fff4c8f9815518eaf96e2ba2b0956e252d2"
+  },
+  "comment_only_certified_from": {
+    "base_mode": "full_kernel_build",
+    "base_sources_sha256": "1c98b11d3395801bba054a435420c6932ceff6839dd264559c6e091c62fc3eab",
+    "prev_sources_sha256": "1c98b11d3395801bba054a435420c6932ceff6839dd264559c6e091c62fc3eab",
+    "base_git_ref": null,
+    "changed_files": [
+      "KPlayerWarSmallestCycleAndPeriod/Basic.lean",
+      "KPlayerWarSmallestCycleAndPeriod/Core.lean",
+      "KPlayerWarSmallestCycleAndPeriod/Counting.lean",
+      "KPlayerWarSmallestCycleAndPeriod/CycleCount.lean",
+      "KPlayerWarSmallestCycleAndPeriod/Lower.lean",
+      "KPlayerWarSmallestCycleAndPeriod/Pigeonhole.lean",
+      "KPlayerWarSmallestCycleAndPeriod/RotCount.lean",
+      "KPlayerWarSmallestCycleAndPeriod/Rotating.lean",
+      "KPlayerWarSmallestCycleAndPeriod/Sanity.lean",
+      "KPlayerWarSmallestCycleAndPeriod/Threshold.lean",
+      "KPlayerWarSmallestCycleAndPeriod/Verify.lean"
+    ]
+  }
+}

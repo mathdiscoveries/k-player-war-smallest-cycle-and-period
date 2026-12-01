@@ -1,0 +1,45 @@
+# The Smallest War Cycle Keeping k Players Active Has k(3k-1)/2 Cards
+
+Pure core Lean 4 (`v4.35.0`, zero Mathlib imports) formalization packaged for the Palomar Registry.
+
+- **Author / Maintainer:** Tyler B. Hughes
+- **Companion page:** https://mathdiscoveries.org/results/k-player-war-smallest-cycle-and-period
+- **Repository:** https://github.com/mathdiscoveries/k-player-war-smallest-cycle-and-period
+- **License:** Apache-2.0
+
+## Scope and Coverage
+
+This package formalizes the deterministic k-player War all-active cycling threshold `C(k) = k(3k-1)/2`, the rotating family `R_k`, the exact minimal labeled period `P(k) = lcm(1, ..., 2k-1)`, the complete threshold classification up to seat permutation, and the exact unlabeled and labeled threshold cycle counts `U(k)` and `L(k)` in pure core Lean 4 (zero Mathlib imports, zero `sorry`, zero `native_decide`, standard axioms `{propext, Classical.choice, Quot.sound}` only).
+
+- **Main results:** 9 of 9 in pure-core Lean 4 (100%).
+- **Abstract claims:** 9 of 9 in pure-core Lean 4 (100%).
+- **All 13 numbered companion-paper results (9 main + 4 auxiliary):** 13 of 13 compared at exact statement fidelity in pure-core Lean 4 (100%).
+- **Outside this package:** The companion paper's increasing-putback minimum ($k(k+1)/2$) and Barnes-function comparison are separate written proofs outside the decreasing-putback Lean formalization.
+
+### Compared Theorems (`comparator.json` / `Challenge.lean` / `Solution.lean`)
+
+1. `pentagonal_lower_bound` (Thm. 1, exact)
+2. `rotating_on_all_active_cycle` (Thm. 2, exact)
+3. `rotating_pile_lengths` (Prop. 3, exact)
+4. `minimum_deck_size` (Cor. 4, exact)
+5. `rotating_minimal_period` (Thm. 5, exact)
+6. `lcm_upTo_eq_lcm_upper_half` (Prop. 6, exact)
+7. `threshold_cycle_is_rotating` (Thm. 7, exact)
+8. `threshold_cycle_minimal_period` (Cor. 8, exact)
+9. `threshold_cycle_count` (Thm. 9, exact)
+10. `pigeonhole_sorted_sizes` (Prop. 10, exact)
+11. `pigeonhole_deck_size` (Cor. 11, exact)
+12. `five_card_cycle_without_all_active` (Prop. 12, exact)
+13. `three_player_five_card_example` (Prop. 13, exact)
+
+## Build and Verification
+
+```bash
+lake build
+lake build KPlayerWarSmallestCycleAndPeriod.Verify KPlayerWarSmallestCycleAndPeriod.Sanity
+lake comparator --inadvisably-no-sandbox --config comparator.json
+```
+
+## Provenance and Review Status
+
+Generated and checked by AI systems. No human mathematician has yet refereed the proof. Independent mechanical Lean checking and automated editorial review are performed through the Palomar submission pipeline.

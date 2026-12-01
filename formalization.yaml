@@ -1,0 +1,114 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "The Smallest War Cycle Keeping k Players Active Has k(3k-1)/2 Cards"
+  description: "In deterministic k-player War on the ranks {1,...,n}, every non-empty pile shows its top card, and the highest card collects the shown cards under its pile in decreasing order. For every k >= 2, a cycle on which all k players keep cards requires n >= C(k) = k(3k-1)/2, a pentagonal number; Spivey proved the case k = 2. At n = C(k) an explicit rotating family R_k attains the bound, its piles always hold between k and 2k-1 cards, and each of its states has minimal labeled period P(k) = lcm(1,...,2k-1) = lcm(k,...,2k-1). Conversely, every state on an all-active cycle at n = C(k) belongs to R_k after a seat permutation, so there are exactly U(k) = k! (k+1)!...(2k-1)!/P(k) cycles up to seat permutation and k! U(k) labeled cycles, all of period P(k). Every one of the 9 of 9 main results and 4 secondary results is proved in pure-core Lean 4 under standard axioms. Companion result page: https://mathdiscoveries.org/results/k-player-war-smallest-cycle-and-period"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.CO", "math.DS"]
+  msc2020: ["05A05", "37B15", "91A46"]
+
+sources:
+  - title: "The Smallest War Cycle Keeping k Players Active Has k(3k-1)/2 Cards"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/k-player-war-smallest-cycle-and-period"
+    type: paper
+    location: "https://mathdiscoveries.org/results/k-player-war-smallest-cycle-and-period"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Companion paper. Main results: 9 of 9 in pure-core Lean 4 (100%); all 13 numbered results: 13 of 13 in pure-core Lean 4 (100%). The paper's increasing-putback minimum and Barnes-function comparison are written proofs outside this package. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "Cycles in War"
+    authors:
+      - "Michael Z. Spivey"
+    id: "doi:10.1515/INTEG.2010.102"
+    type: paper
+    location: "https://doi.org/10.1515/INTEG.2010.102"
+    relationship: adapts
+    note: "Integers 10 (2010), #G02, 747-764 (read in full). Theorem 3 proves that two-player War cannot cycle with four or fewer cards and that the smallest deck size that can cycle is five, i.e. C(2) = 5; pentagonal_lower_bound (Theorem 1) and minimum_deck_size (Corollary 4) independently prove this k = 2 case, and rotating_on_all_active_cycle (Theorem 2) and rotating_pile_lengths (Proposition 3) cover its k = 2 instance. Lemma 2 (each player holds a category-A card in any cycling distribution) is the two-player protected-card lemma; the k-player protected-maximum-card argument adapts it to k >= 2 players. Section 4 remarks, without proof, that cycling distributions of this kind exist for more than two players; rotating_on_all_active_cycle (Theorem 2) proves one such family for every k >= 2. Jointly with Spivey Theorem 6 and Okwor (2026, Theorems 5.1-5.2), Spivey's results recover the k = 2 instances of threshold_cycle_is_rotating (Theorem 7), threshold_cycle_minimal_period (Corollary 8), and threshold_cycle_count (Theorem 9)."
+  - title: "Endless Games of War: Counting the Deals That Never End"
+    authors:
+      - "Daniel Okwor"
+    id: "doi:10.5281/zenodo.23397151"
+    type: paper
+    location: "https://doi.org/10.5281/zenodo.23397151"
+    relationship: independently-proves
+    note: "Zenodo preprint v4 (2026; read in full). Proves two-player odd-n cycle lengths (Theorem 5.1) and exact odd-n cycle counts (Theorem 5.2, including U(2) = 2 at k = 2, n = 5); rotating_minimal_period, threshold_cycle_is_rotating, threshold_cycle_minimal_period, and threshold_cycle_count independently prove the k = 2, n = 5 special case."
+  - title: "On Finiteness in the Card Game of War"
+    authors:
+      - "Evgeny Lakshtanov"
+      - "Vera Roshchina"
+    id: "doi:10.4169/amer.math.monthly.119.04.318"
+    type: paper
+    location: "https://doi.org/10.4169/amer.math.monthly.119.04.318"
+    relationship: background
+    note: "Amer. Math. Monthly 119 (2012), no. 4, 318-323 (arXiv:1007.1371v3 read in full). Studies finiteness of two-player War under randomized putback order."
+
+related_formalizations: []
+
+status:
+  scope: "Pure core Lean 4.35.0 (zero Mathlib imports, zero sorry, zero native_decide, standard axioms {propext, Quot.sound, Classical.choice} only). Main results: 9 of 9 in Lean (100%); abstract claims: 9 of 9 in Lean (100%); all 13 numbered companion-paper results (9 main + 4 auxiliary): 13 of 13 compared at exact statement fidelity in Lean. The paper's increasing-putback minimum and Barnes-function comparison are separate written proofs outside this package."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models:
+        - "claude-opus-5-5"
+        - "gpt-6.2-astra"
+      framework: "Ourotrix statement-first pure-core Lean 4 pipeline (AI systems)"
+      tool_setup: "Statements fixed before their proofs and checked against the companion paper, independent cross-family back-translation and blind statement-fidelity audit (gpt-6.2-astra), pure-core Lean 4.35 kernel verification, and local Comparator check."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "local machine"
+      prompting_notes: "Statement-first pure-core Lean 4 formalization with zero Mathlib dependencies."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "None: all 13 of 13 compared theorems (9 of 9 main results and 4 of 4 auxiliary propositions) match the companion paper at exact statement fidelity under blind cross-family back-translation and audit."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI review systems"
+  notes: "Checked via KPlayerWarSmallestCycleAndPeriod/Verify.lean and KPlayerWarSmallestCycleAndPeriod/Sanity.lean (11 non-vacuity witnesses, 35 positive and 35 negative definition tests; zero sorry, zero native_decide, standard axioms only), with blind cross-family gpt-6.2-astra back-translation and statement-fidelity audit (PASS, 0 blocking reds). Independent mechanical kernel verification is recorded in Palomar's verification report upon submission. No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "KPlayerWarSmallestCycleAndPeriod"
+  theorems:
+    - name: "pentagonal_lower_bound"
+      informal: "Thm. 1: Any all-active cycle of War_k(n) (k >= 2) requires n >= k(3k-1)/2"
+    - name: "rotating_on_all_active_cycle"
+      informal: "Thm. 2: Every rotating state s in R_k (k >= 2) lies on an all-active cycle of War_k(k(3k-1)/2)"
+    - name: "rotating_pile_lengths"
+      informal: "Prop. 3: Every pile along the orbit of s in R_k (k >= 2) has length k <= |q| < 2k"
+    - name: "rotating_minimal_period"
+      informal: "Thm. 5: Every s in R_k (k >= 2) has minimal labeled period lcm(1, ..., 2k-1)"
+    - name: "lcm_upTo_eq_lcm_upper_half"
+      informal: "Prop. 6: lcm(1, ..., 2k-1) = lcm(k, ..., 2k-1) for all k >= 2"
+    - name: "minimum_deck_size"
+      informal: "Cor. 4: Minimum cycling deck size is C(k) = k(3k-1)/2 for all k >= 2"
+    - name: "threshold_cycle_is_rotating"
+      informal: "Thm. 7: Every state on an all-active cycle at n = k(3k-1)/2 (k >= 2) belongs to R_k after a seat permutation chosen for that state"
+    - name: "threshold_cycle_minimal_period"
+      informal: "Cor. 8: Every all-active cycle at n = k(3k-1)/2 (k >= 2) has minimal labeled period lcm(1, ..., 2k-1)"
+    - name: "threshold_cycle_count"
+      informal: "Thm. 9: Exact unlabeled U(k) = prod_{j=0}^{k-1}(k+j)! / lcm(1, ..., 2k-1) and labeled L(k) = k! U(k) threshold cycle counts for all k >= 2, with k = 2 (U(2)=2, L(2)=4, period 6) and k = 3 (U(3)=288, L(3)=1728, period 60)"
+    - name: "pigeonhole_sorted_sizes"
+      informal: "Prop. 10: All-active T^{k-1}(s) implies fewer than j piles have length < j for every j >= 1"
+    - name: "pigeonhole_deck_size"
+      informal: "Cor. 11: All-active T^{k-1}(s) implies n >= k(k+1)/2"
+    - name: "five_card_cycle_without_all_active"
+      informal: "Prop. 12: For every k >= 3, War_k(5) has a state with k-2 empty seats, exactly 2 active seats at every turn, and minimal labeled period 6"
+    - name: "three_player_five_card_example"
+      informal: "Prop. 13: ((1),(2,3,4),(5)) in War_3(5) eliminates seat 0 on turn 1 and enters a 2-active minimal-period-6 cycle at turn 3"

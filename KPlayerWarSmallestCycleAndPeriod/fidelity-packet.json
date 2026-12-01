@@ -1,0 +1,290 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "KPlayerWarSmallestCycleAndPeriod.AllActive",
+      "type": "List (List Nat) → Prop",
+      "value": "fun (s : List (List Nat)) => ∀ (p : List Nat), p ∈ s → p ≠ []"
+    },
+    {
+      "kind": "def",
+      "name": "KPlayerWarSmallestCycleAndPeriod.IsClassCount",
+      "type": "{α : Type} → (α → α → Prop) → (α → Prop) → Nat → Prop",
+      "value": "fun {α : Type} (R : α → α → Prop) (P : α → Prop) (N : Nat) =>\n  ∃ (reps : List α),\n    reps.length = N ∧\n      (∀ (r : α), r ∈ reps → P r) ∧\n        List.Pairwise (fun (a b : α) => ¬R a b) reps ∧ ∀ (x : α), P x → ∃ (r : α), r ∈ reps ∧ R r x"
+    },
+    {
+      "kind": "def",
+      "name": "KPlayerWarSmallestCycleAndPeriod.IsRotating",
+      "type": "Nat → List (List Nat) → Prop",
+      "value": "fun (k : Nat) (s : List (List Nat)) =>\n  List.map List.length s = List.map List.length (KPlayerWarSmallestCycleAndPeriod.placeLabels k) ∧\n    s.flatten.Perm (List.range' 1 (KPlayerWarSmallestCycleAndPeriod.placeLabels k).flatten.length) ∧\n      ∀ (a : Nat × Nat),\n        a ∈ KPlayerWarSmallestCycleAndPeriod.labeledSlots k s →\n          ∀ (b : Nat × Nat), b ∈ KPlayerWarSmallestCycleAndPeriod.labeledSlots k s → b.snd = a.snd + 1 → b.fst < a.fst"
+    },
+    {
+      "kind": "def",
+      "name": "KPlayerWarSmallestCycleAndPeriod.IsThresholdCycleState",
+      "type": "Nat → List (List Nat) → Prop",
+      "value": "fun (k : Nat) (s : List (List Nat)) =>\n  KPlayerWarSmallestCycleAndPeriod.IsWarState k (KPlayerWarSmallestCycleAndPeriod.pentagonal k) s ∧\n    KPlayerWarSmallestCycleAndPeriod.AllActive s ∧ ∃ (p : Nat), 0 < p ∧ KPlayerWarSmallestCycleAndPeriod.warIter p s = s"
+    },
+    {
+      "kind": "def",
+      "name": "KPlayerWarSmallestCycleAndPeriod.IsWarState",
+      "type": "Nat → Nat → List (List Nat) → Prop",
+      "value": "fun (k n : Nat) (s : List (List Nat)) => s.length = k ∧ s.flatten.Perm (List.range' 1 n)"
+    },
+    {
+      "kind": "def",
+      "name": "KPlayerWarSmallestCycleAndPeriod.SameCycle",
+      "type": "List (List Nat) → List (List Nat) → Prop",
+      "value": "fun (s s' : List (List Nat)) => ∃ (t : Nat), KPlayerWarSmallestCycleAndPeriod.warIter t s = s'"
+    },
+    {
+      "kind": "def",
+      "name": "KPlayerWarSmallestCycleAndPeriod.SameCycleUpToSeats",
+      "type": "List (List Nat) → List (List Nat) → Prop",
+      "value": "fun (s s' : List (List Nat)) => ∃ (t : Nat), (KPlayerWarSmallestCycleAndPeriod.warIter t s).Perm s'"
+    },
+    {
+      "equations": [
+        {
+          "name": "KPlayerWarSmallestCycleAndPeriod.factorial.eq_1",
+          "statement": "KPlayerWarSmallestCycleAndPeriod.factorial 0 = 1"
+        },
+        {
+          "name": "KPlayerWarSmallestCycleAndPeriod.factorial.eq_2",
+          "statement": "∀ (n : Nat), KPlayerWarSmallestCycleAndPeriod.factorial n.succ = (n + 1) * KPlayerWarSmallestCycleAndPeriod.factorial n"
+        }
+      ],
+      "kind": "def",
+      "name": "KPlayerWarSmallestCycleAndPeriod.factorial",
+      "type": "Nat → Nat",
+      "value": "fun (x : Nat) => Nat.brecOn x KPlayerWarSmallestCycleAndPeriod.factorial._f"
+    },
+    {
+      "kind": "def",
+      "name": "KPlayerWarSmallestCycleAndPeriod.labeledSlots",
+      "type": "Nat → List (List Nat) → List (Nat × Nat)",
+      "value": "fun (k : Nat) (s : List (List Nat)) =>\n  List.flatMap (fun (q : List Nat × List Nat) => q.fst.zip q.snd)\n    (s.zip (KPlayerWarSmallestCycleAndPeriod.placeLabels k))"
+    },
+    {
+      "kind": "def",
+      "name": "KPlayerWarSmallestCycleAndPeriod.lcmUpTo",
+      "type": "Nat → Nat",
+      "value": "fun (m : Nat) => List.foldl Nat.lcm 1 (List.range' 1 m)"
+    },
+    {
+      "kind": "def",
+      "name": "KPlayerWarSmallestCycleAndPeriod.pentagonal",
+      "type": "Nat → Nat",
+      "value": "fun (k : Nat) => k * (3 * k - 1) / 2"
+    },
+    {
+      "kind": "def",
+      "name": "KPlayerWarSmallestCycleAndPeriod.placeLabels",
+      "type": "Nat → List (List Nat)",
+      "value": "fun (k : Nat) => List.map (KPlayerWarSmallestCycleAndPeriod.placeSeq k) (List.range k)"
+    },
+    {
+      "kind": "def",
+      "name": "KPlayerWarSmallestCycleAndPeriod.placeSeq",
+      "type": "Nat → Nat → List Nat",
+      "value": "fun (k i : Nat) =>\n  if i = 0 then List.range k else List.filter (fun (j : Nat) => decide (i ≤ j)) (List.range k) ++ List.range k"
+    },
+    {
+      "kind": "def",
+      "name": "KPlayerWarSmallestCycleAndPeriod.rotatingCount",
+      "type": "Nat → Nat",
+      "value": "fun (k : Nat) =>\n  List.foldl (fun (a b : Nat) => a * b) 1\n    (List.map (fun (j : Nat) => KPlayerWarSmallestCycleAndPeriod.factorial (k + j)) (List.range k))"
+    },
+    {
+      "kind": "def",
+      "name": "KPlayerWarSmallestCycleAndPeriod.shownCards",
+      "type": "List (List Nat) → List Nat",
+      "value": "fun (s : List (List Nat)) => List.filterMap List.head? s"
+    },
+    {
+      "kind": "def",
+      "name": "KPlayerWarSmallestCycleAndPeriod.topCard",
+      "type": "List (List Nat) → Nat",
+      "value": "fun (s : List (List Nat)) => List.foldl max 0 (KPlayerWarSmallestCycleAndPeriod.shownCards s)"
+    },
+    {
+      "kind": "def",
+      "name": "KPlayerWarSmallestCycleAndPeriod.trickOf",
+      "type": "List (List Nat) → List Nat",
+      "value": "fun (s : List (List Nat)) => (KPlayerWarSmallestCycleAndPeriod.shownCards s).mergeSort fun (a b : Nat) => decide (b ≤ a)"
+    },
+    {
+      "equations": [
+        {
+          "name": "KPlayerWarSmallestCycleAndPeriod.warIter.eq_1",
+          "statement": "∀ (x : List (List Nat)), KPlayerWarSmallestCycleAndPeriod.warIter 0 x = x"
+        },
+        {
+          "name": "KPlayerWarSmallestCycleAndPeriod.warIter.eq_2",
+          "statement": "∀ (x : List (List Nat)) (t : Nat), KPlayerWarSmallestCycleAndPeriod.warIter t.succ x = KPlayerWarSmallestCycleAndPeriod.warIter t (KPlayerWarSmallestCycleAndPeriod.warStep x)"
+        }
+      ],
+      "kind": "def",
+      "name": "KPlayerWarSmallestCycleAndPeriod.warIter",
+      "type": "Nat → List (List Nat) → List (List Nat)",
+      "value": "fun (x : Nat) (x_1 : List (List Nat)) =>\n  Nat.brecOn (motive := fun (x : Nat) => List (List Nat) → List (List Nat)) x\n    KPlayerWarSmallestCycleAndPeriod.warIter._f x_1"
+    },
+    {
+      "kind": "def",
+      "name": "KPlayerWarSmallestCycleAndPeriod.warStep",
+      "type": "List (List Nat) → List (List Nat)",
+      "value": "fun (s : List (List Nat)) =>\n  if (KPlayerWarSmallestCycleAndPeriod.shownCards s).length ≤ 1 then s\n  else\n    List.map\n      (fun (p : List Nat) =>\n        match p with\n        | [] => []\n        | c :: rest =>\n          if c = KPlayerWarSmallestCycleAndPeriod.topCard s then rest ++ KPlayerWarSmallestCycleAndPeriod.trickOf s\n          else rest)\n      s"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "KPlayerWarSmallestCycleAndPeriod.five_card_cycle_without_all_active",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "KPlayerWarSmallestCycleAndPeriod.lcm_upTo_eq_lcm_upper_half",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "KPlayerWarSmallestCycleAndPeriod.pentagonal",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "KPlayerWarSmallestCycleAndPeriod.pentagonal",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "KPlayerWarSmallestCycleAndPeriod.pigeonhole_deck_size",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "KPlayerWarSmallestCycleAndPeriod.pigeonhole_deck_size",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "KPlayerWarSmallestCycleAndPeriod.pigeonhole_sorted_sizes",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "KPlayerWarSmallestCycleAndPeriod.rotating_minimal_period",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "KPlayerWarSmallestCycleAndPeriod.threshold_cycle_count",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "KPlayerWarSmallestCycleAndPeriod.threshold_cycle_count",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "KPlayerWarSmallestCycleAndPeriod.threshold_cycle_minimal_period",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    }
+  ],
+  "kind": "ourotrix-fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "KPlayerWarSmallestCycleAndPeriod.five_card_cycle_without_all_active",
+      "statement": "∀ (k : Nat), 3 ≤ k → ∃ (s : List (List Nat)), KPlayerWarSmallestCycleAndPeriod.IsWarState k 5 s ∧ List.countP (fun (q : List Nat) => q.isEmpty) s = k - 2 ∧ (∀ (t : Nat), (KPlayerWarSmallestCycleAndPeriod.shownCards (KPlayerWarSmallestCycleAndPeriod.warIter t s)).length = 2) ∧ KPlayerWarSmallestCycleAndPeriod.warIter 6 s = s ∧ ∀ (p : Nat), 0 < p → p < 6 → KPlayerWarSmallestCycleAndPeriod.warIter p s ≠ s",
+      "statement_sha256": "eaf44722cd99587f6427365a3daa5f7a3afe7ad56d6d4ca0f1aec2764241d89a"
+    },
+    {
+      "name": "KPlayerWarSmallestCycleAndPeriod.lcm_upTo_eq_lcm_upper_half",
+      "statement": "∀ (k : Nat), 2 ≤ k → KPlayerWarSmallestCycleAndPeriod.lcmUpTo (2 * k - 1) = List.foldl Nat.lcm 1 (List.range' k k)",
+      "statement_sha256": "55c6335e179f70a24dc74691493b51447368a67ecd90ac2854a83c5331473af9"
+    },
+    {
+      "name": "KPlayerWarSmallestCycleAndPeriod.minimum_deck_size",
+      "statement": "∀ (k : Nat), 2 ≤ k → (∃ (s : List (List Nat)), KPlayerWarSmallestCycleAndPeriod.IsWarState k (KPlayerWarSmallestCycleAndPeriod.pentagonal k) s ∧ KPlayerWarSmallestCycleAndPeriod.AllActive s ∧ ∃ (p : Nat), 0 < p ∧ KPlayerWarSmallestCycleAndPeriod.warIter p s = s) ∧ ∀ (n : Nat) (s : List (List Nat)), KPlayerWarSmallestCycleAndPeriod.IsWarState k n s → KPlayerWarSmallestCycleAndPeriod.AllActive s → ∀ (p : Nat), 0 < p → KPlayerWarSmallestCycleAndPeriod.warIter p s = s → KPlayerWarSmallestCycleAndPeriod.pentagonal k ≤ n",
+      "statement_sha256": "72335199d13d2c2a60cb7232084ecc037e456a51dc26738daf1e0d9bd5cb5e44"
+    },
+    {
+      "name": "KPlayerWarSmallestCycleAndPeriod.pentagonal_lower_bound",
+      "statement": "∀ (k n : Nat) (s : List (List Nat)) (p : Nat), 2 ≤ k → KPlayerWarSmallestCycleAndPeriod.IsWarState k n s → KPlayerWarSmallestCycleAndPeriod.AllActive s → 0 < p → KPlayerWarSmallestCycleAndPeriod.warIter p s = s → KPlayerWarSmallestCycleAndPeriod.pentagonal k ≤ n",
+      "statement_sha256": "2047e25892499316a29b98b3f1042ea5ea4f480d5ce1938213dddddabf627b7a"
+    },
+    {
+      "name": "KPlayerWarSmallestCycleAndPeriod.pigeonhole_deck_size",
+      "statement": "∀ (k n : Nat) (s : List (List Nat)), 2 ≤ k → KPlayerWarSmallestCycleAndPeriod.IsWarState k n s → KPlayerWarSmallestCycleAndPeriod.AllActive (KPlayerWarSmallestCycleAndPeriod.warIter (k - 1) s) → k * (k + 1) / 2 ≤ n",
+      "statement_sha256": "fbde512d51db63f10e4cccfe66f2b42cb234c615c20368825ae0b2e38d4d2330"
+    },
+    {
+      "name": "KPlayerWarSmallestCycleAndPeriod.pigeonhole_sorted_sizes",
+      "statement": "∀ (k n : Nat) (s : List (List Nat)), 2 ≤ k → KPlayerWarSmallestCycleAndPeriod.IsWarState k n s → KPlayerWarSmallestCycleAndPeriod.AllActive (KPlayerWarSmallestCycleAndPeriod.warIter (k - 1) s) → ∀ (j : Nat), 1 ≤ j → List.countP (fun (q : List Nat) => decide (q.length < j)) s < j",
+      "statement_sha256": "4a42b862d76581c2237deb9b822e6d7c984e52ebda886da5d7ed60d72802a7aa"
+    },
+    {
+      "name": "KPlayerWarSmallestCycleAndPeriod.rotating_minimal_period",
+      "statement": "∀ (k : Nat) (s : List (List Nat)), 2 ≤ k → KPlayerWarSmallestCycleAndPeriod.IsRotating k s → KPlayerWarSmallestCycleAndPeriod.warIter (KPlayerWarSmallestCycleAndPeriod.lcmUpTo (2 * k - 1)) s = s ∧ ∀ (p : Nat), 0 < p → KPlayerWarSmallestCycleAndPeriod.warIter p s = s → KPlayerWarSmallestCycleAndPeriod.lcmUpTo (2 * k - 1) ≤ p",
+      "statement_sha256": "386b5592c2ef83320b1eb48194c2f6edc07cdc7f95d02b9d0d5fdcd175ea5c70"
+    },
+    {
+      "name": "KPlayerWarSmallestCycleAndPeriod.rotating_on_all_active_cycle",
+      "statement": "∀ (k : Nat) (s : List (List Nat)), 2 ≤ k → KPlayerWarSmallestCycleAndPeriod.IsRotating k s → KPlayerWarSmallestCycleAndPeriod.IsWarState k (KPlayerWarSmallestCycleAndPeriod.pentagonal k) s ∧ KPlayerWarSmallestCycleAndPeriod.AllActive s ∧ ∃ (p : Nat), 0 < p ∧ KPlayerWarSmallestCycleAndPeriod.warIter p s = s",
+      "statement_sha256": "4dfdb96c4ac5f7bcaeac04ebfadf785301c05b5d1f1d35e1edf70291c5e42d3f"
+    },
+    {
+      "name": "KPlayerWarSmallestCycleAndPeriod.rotating_pile_lengths",
+      "statement": "∀ (k : Nat) (s : List (List Nat)), 2 ≤ k → KPlayerWarSmallestCycleAndPeriod.IsRotating k s → ∀ (t : Nat) (q : List Nat), q ∈ KPlayerWarSmallestCycleAndPeriod.warIter t s → k ≤ q.length ∧ q.length < 2 * k",
+      "statement_sha256": "4660bfb400e56ee53ee47dbb5ab4b5f6f3ae44feae90a491b3a3e3e17a55fca1"
+    },
+    {
+      "name": "KPlayerWarSmallestCycleAndPeriod.three_player_five_card_example",
+      "statement": "KPlayerWarSmallestCycleAndPeriod.AllActive [[1], [2, 3, 4], [5]] ∧ KPlayerWarSmallestCycleAndPeriod.warIter 1 [[1], [2, 3, 4], [5]] = [[], [3, 4], [5, 2, 1]] ∧ KPlayerWarSmallestCycleAndPeriod.warIter 3 [[1], [2, 3, 4], [5]] = [[], [4, 2], [1, 5, 3]] ∧ KPlayerWarSmallestCycleAndPeriod.warIter 6 [[], [4, 2], [1, 5, 3]] = [[], [4, 2], [1, 5, 3]] ∧ ∀ (p : Nat), 0 < p → p < 6 → KPlayerWarSmallestCycleAndPeriod.warIter p [[], [4, 2], [1, 5, 3]] ≠ [[], [4, 2], [1, 5, 3]]",
+      "statement_sha256": "935034653e4c7eb9d9ffb1ff2c1d5a82f519f692f095f51a268dd94cca1d816f"
+    },
+    {
+      "name": "KPlayerWarSmallestCycleAndPeriod.threshold_cycle_count",
+      "statement": "(∀ (k : Nat), 2 ≤ k → KPlayerWarSmallestCycleAndPeriod.lcmUpTo (2 * k - 1) ∣ KPlayerWarSmallestCycleAndPeriod.rotatingCount k ∧ (∀ (N : Nat), KPlayerWarSmallestCycleAndPeriod.IsClassCount KPlayerWarSmallestCycleAndPeriod.SameCycleUpToSeats (KPlayerWarSmallestCycleAndPeriod.IsThresholdCycleState k) N ↔ N = KPlayerWarSmallestCycleAndPeriod.rotatingCount k / KPlayerWarSmallestCycleAndPeriod.lcmUpTo (2 * k - 1)) ∧ ∀ (N : Nat), KPlayerWarSmallestCycleAndPeriod.IsClassCount KPlayerWarSmallestCycleAndPeriod.SameCycle (KPlayerWarSmallestCycleAndPeriod.IsThresholdCycleState k) N ↔ N = KPlayerWarSmallestCycleAndPeriod.factorial k * (KPlayerWarSmallestCycleAndPeriod.rotatingCount k / KPlayerWarSmallestCycleAndPeriod.lcmUpTo (2 * k - 1))) ∧ ((∀ (N : Nat), KPlayerWarSmallestCycleAndPeriod.IsClassCount KPlayerWarSmallestCycleAndPeriod.SameCycleUpToSeats (KPlayerWarSmallestCycleAndPeriod.IsThresholdCycleState 2) N ↔ N = 2) ∧ (∀ (N : Nat), KPlayerWarSmallestCycleAndPeriod.IsClassCount KPlayerWarSmallestCycleAndPeriod.SameCycle (KPlayerWarSmallestCycleAndPeriod.IsThresholdCycleState 2) N ↔ N = 4) ∧ ∀ (s : List (List Nat)), KPlayerWarSmallestCycleAndPeriod.IsThresholdCycleState 2 s → KPlayerWarSmallestCycleAndPeriod.warIter 6 s = s ∧ ∀ (q : Nat), 0 < q → KPlayerWarSmallestCycleAndPeriod.warIter q s = s → 6 ≤ q) ∧ (∀ (N : Nat), KPlayerWarSmallestCycleAndPeriod.IsClassCount KPlayerWarSmallestCycleAndPeriod.SameCycleUpToSeats (KPlayerWarSmallestCycleAndPeriod.IsThresholdCycleState 3) N ↔ N = 288) ∧ (∀ (N : Nat), KPlayerWarSmallestCycleAndPeriod.IsClassCount KPlayerWarSmallestCycleAndPeriod.SameCycle (KPlayerWarSmallestCycleAndPeriod.IsThresholdCycleState 3) N ↔ N = 1728) ∧ ∀ (s : List (List Nat)), KPlayerWarSmallestCycleAndPeriod.IsThresholdCycleState 3 s → KPlayerWarSmallestCycleAndPeriod.warIter 60 s = s ∧ ∀ (q : Nat), 0 < q → KPlayerWarSmallestCycleAndPeriod.warIter q s = s → 60 ≤ q",
+      "statement_sha256": "892760faa845ed6d4d1a35deaef5ebd19baa59b90d5e6dd4842fe28023c5be65"
+    },
+    {
+      "name": "KPlayerWarSmallestCycleAndPeriod.threshold_cycle_is_rotating",
+      "statement": "∀ (k : Nat) (s : List (List Nat)) (p : Nat), 2 ≤ k → KPlayerWarSmallestCycleAndPeriod.IsWarState k (KPlayerWarSmallestCycleAndPeriod.pentagonal k) s → KPlayerWarSmallestCycleAndPeriod.AllActive s → 0 < p → KPlayerWarSmallestCycleAndPeriod.warIter p s = s → ∃ (s' : List (List Nat)), s'.Perm s ∧ KPlayerWarSmallestCycleAndPeriod.IsRotating k s'",
+      "statement_sha256": "6a3cbe58e82d749d8431c8cf156c91fbe9d5c7a2e4371d6f3d258d0b6c208819"
+    },
+    {
+      "name": "KPlayerWarSmallestCycleAndPeriod.threshold_cycle_minimal_period",
+      "statement": "∀ (k : Nat) (s : List (List Nat)) (p : Nat), 2 ≤ k → KPlayerWarSmallestCycleAndPeriod.IsWarState k (KPlayerWarSmallestCycleAndPeriod.pentagonal k) s → KPlayerWarSmallestCycleAndPeriod.AllActive s → 0 < p → KPlayerWarSmallestCycleAndPeriod.warIter p s = s → KPlayerWarSmallestCycleAndPeriod.warIter (KPlayerWarSmallestCycleAndPeriod.lcmUpTo (2 * k - 1)) s = s ∧ ∀ (q : Nat), 0 < q → KPlayerWarSmallestCycleAndPeriod.warIter q s = s → KPlayerWarSmallestCycleAndPeriod.lcmUpTo (2 * k - 1) ≤ q",
+      "statement_sha256": "2f2fd596024377d29098aff4f01ac4d9b3079693dcdfc7c0b301af7374f509da"
+    }
+  ]
+}

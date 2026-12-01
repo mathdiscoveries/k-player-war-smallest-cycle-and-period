@@ -1,0 +1,23 @@
+'KPlayerWarSmallestCycleAndPeriod.pentagonal_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KPlayerWarSmallestCycleAndPeriod.rotating_on_all_active_cycle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'KPlayerWarSmallestCycleAndPeriod.rotating_pile_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KPlayerWarSmallestCycleAndPeriod.rotating_minimal_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KPlayerWarSmallestCycleAndPeriod.lcm_upTo_eq_lcm_upper_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KPlayerWarSmallestCycleAndPeriod.minimum_deck_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KPlayerWarSmallestCycleAndPeriod.threshold_cycle_is_rotating' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'KPlayerWarSmallestCycleAndPeriod.threshold_cycle_minimal_period' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'KPlayerWarSmallestCycleAndPeriod.threshold_cycle_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KPlayerWarSmallestCycleAndPeriod.pigeonhole_sorted_sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KPlayerWarSmallestCycleAndPeriod.pigeonhole_deck_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KPlayerWarSmallestCycleAndPeriod.five_card_cycle_without_all_active' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'KPlayerWarSmallestCycleAndPeriod.three_player_five_card_example' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
