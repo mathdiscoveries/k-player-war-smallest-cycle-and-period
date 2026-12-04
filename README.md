@@ -40,6 +40,12 @@ lake build KPlayerWarSmallestCycleAndPeriod.Verify KPlayerWarSmallestCycleAndPer
 lake comparator --inadvisably-no-sandbox --config comparator.json
 ```
 
+## Prior Work and Antecedents
+
+- **Michael Z. Spivey**, *"Cycles in War"* (`doi:10.1515/INTEG.2010.102`) — Integers 10 (2010), #G02, 747-764 (read in full). Theorem 3 proves that two-player War cannot cycle with four or fewer cards and that the smallest deck size that can cycle is five, i.e. C(2) = 5; pentagonal_lower_bound (Theorem 1) and minimum_deck_size...
+- **Daniel Okwor**, *"Endless Games of War: Counting the Deals That Never End"* (`doi:10.5281/zenodo.23397151`) — Zenodo preprint v4 (2026; read in full). Proves two-player odd-n cycle lengths (Theorem 5.1) and exact odd-n cycle counts (Theorem 5.2, including U(2) = 2 at k = 2, n = 5); rotating_minimal_period, threshold_cycle_is_rotating...
+- **Evgeny Lakshtanov and Vera Roshchina**, *"On Finiteness in the Card Game of War"* (`doi:10.4169/amer.math.monthly.119.04.318`) — Amer. Math. Monthly 119 (2012), no. 4, 318-323 (arXiv:1007.1371v3 read in full). Studies finiteness of two-player War under randomized putback order.
+
 ## Provenance and Review Status
 
 Generated and checked by AI systems. No human mathematician has yet refereed the proof. Independent mechanical Lean checking and automated editorial review are performed through the Palomar submission pipeline.
