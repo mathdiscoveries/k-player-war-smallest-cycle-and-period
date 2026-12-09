@@ -1,234 +1,209 @@
 {
   "schema_version": 2,
-  "sources_sha256": "1c98b11d3395801bba054a435420c6932ceff6839dd264559c6e091c62fc3eab",
-  "spec_author": {
-    "model": "claude-opus-5-5",
-    "family": "anthropic"
-  },
-  "auditors": [
-    {
-      "seat": "lean-auditor",
-      "blind": true,
-      "model": "gpt-6.2-astra",
-      "family": "gpt",
-      "verdict": "PASS",
-      "blocking_reds": 0,
-      "notes": "I compared the report clauses, the elaborated statements and definitions, and the packet-bound blind English renderings for all 13 claims. I checked the source and statement hashes, all 11 witness assignments, and both static and kernel inventories of arithmetic flags. T3c counts classes on the periodic domain with exact division and both concrete minimal periods. P4c proves two active seats at every turn and excludes each shorter positive return. An independent finite orbit calculation reproduced the concrete cases. All 9 main and all 4 secondary claims are exact."
-    }
-  ],
+  "target": "KPlayerWarSmallestCycleAndPeriod",
+  "spec_module": "Challenge",
+  "sources_sha256": "6bf130b6b1bc7c53c5f82d7e81d27160da0e63c80c08a71b8579c91d1289b426",
+  "spec_sha256": "7d512343370ed98b8bbbffb9d1fa44dd00d395d9e657291a6b7e5d1394fb0321",
+  "scope": "Theorems 1–3 and Proposition 4 of the supplied claims for decreasing-putback deterministic War, including the threshold classification, labeled and seat-permutation cycle counts, and the five-card example.",
+  "out_of_scope_note": "Increasing-putback variants, Barnes-function asymptotic comparisons, and classification or enumeration of cycles above the pentagonal threshold are outside these claims. The lower bound and the finite-time pigeonhole implications retain their stated general deck-size quantifiers.",
   "claims": [
     {
-      "claim_id": "T1",
-      "is_main": true,
-      "informal_statement": "**Theorem 1 (Pentagonal Lower Bound).** *For every integer $k \\ge 2$ and every integer $n \\ge 1$, if $\\operatorname{War}_k(n)$ admits an all-active cycle, then*\n$$n \\ge \\frac{k(3k-1)}{2}.$$",
+      "id": "T1",
+      "informal_statement": "Thm. 1: Any all-active cycle of War_k(n) (k >= 2) requires n >= k(3k-1)/2",
       "lean_theorem": "KPlayerWarSmallestCycleAndPeriod.pentagonal_lower_bound",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "nonvacuous_witness": "KPlayerWarSmallestCycleAndPeriodSanity.pentagonal_lower_bound_nonvacuous",
+      "is_main": true,
       "lean_statement_sha256": "2047e25892499316a29b98b3f1042ea5ea4f480d5ce1938213dddddabf627b7a",
-      "spec_author_note": "Theorem 1: for every `k ≥ 2`, if a state of `War_k(n)` is all-active and lies on a cycle (`T^p(s) = s` for some `p ≥ 1`), then `n ≥ k(3k-1)/2`.",
-      "auditor_note": "A witness state and a positive labeled return may be universally quantified in the implication. With k nonempty piles, n ≥ k, so allowing n = 0 syntactically adds no case. An empty pile persists, hence initial activity and return give activity at every time."
+      "nonvacuous_witness": "KPlayerWarSmallestCycleAndPeriodSanity.pentagonal_lower_bound_nonvacuous"
     },
     {
-      "claim_id": "T2a",
-      "is_main": true,
-      "informal_statement": "For every integer $k \\ge 2$, set $n = k(3k-1)/2$. Every state $s \\in R_k$ lies on an all-active cycle of $\\operatorname{War}_k(n)$",
+      "id": "T2a",
+      "informal_statement": "Thm. 2: Every rotating state s in R_k (k >= 2) lies on an all-active cycle of War_k(k(3k-1)/2)",
       "lean_theorem": "KPlayerWarSmallestCycleAndPeriod.rotating_on_all_active_cycle",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "nonvacuous_witness": "KPlayerWarSmallestCycleAndPeriodSanity.rotating_on_all_active_cycle_nonvacuous",
+      "is_main": true,
       "lean_statement_sha256": "4dfdb96c4ac5f7bcaeac04ebfadf785301c05b5d1f1d35e1edf70291c5e42d3f",
-      "spec_author_note": "Theorem 2 (Achievability of `R_k`): every `s ∈ R_k` is a state of `War_k(k(3k-1)/2)` (exactly the cards `1, …, k(3k-1)/2` in `k` piles) that is all-active and lies on a cycle (`T^p(s) = s` for some `p ≥ 1`).",
-      "auditor_note": "Every assignment satisfying the rotating shape, rank permutation and adjacent-band inequalities is covered. The conclusion gives the threshold deck, initial activity and a positive return of the same ordered state."
+      "nonvacuous_witness": "KPlayerWarSmallestCycleAndPeriodSanity.rotating_on_all_active_cycle_nonvacuous"
     },
     {
-      "claim_id": "T2b",
-      "is_main": true,
-      "informal_statement": "For every integer $k \\ge 2$, set $n = k(3k-1)/2$. Every state $s \\in R_k$ lies on an all-active cycle of $\\operatorname{War}_k(n)$ (with every pile length remaining in $\\{k, k+1, \\dots, 2k-1\\}$ at every turn)",
+      "id": "T2b",
+      "informal_statement": "Prop. 3: Every pile along the orbit of s in R_k (k >= 2) has length k <= |q| < 2k",
       "lean_theorem": "KPlayerWarSmallestCycleAndPeriod.rotating_pile_lengths",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "nonvacuous_witness": "KPlayerWarSmallestCycleAndPeriodSanity.rotating_pile_lengths_nonvacuous",
+      "is_main": true,
       "lean_statement_sha256": "4660bfb400e56ee53ee47dbb5ab4b5f6f3ae44feae90a491b3a3e3e17a55fca1",
-      "spec_author_note": "Proposition 3 (Pile-length range along `R_k` orbits): along the orbit of every `s ∈ R_k`, every pile length stays in `{k, k+1, …, 2k-1}` at every turn.",
-      "auditor_note": "The bounds hold at every natural time, including zero, for every pile of that iterate. For a natural length, k ≤ length < 2k is exactly membership in the inclusive range k through 2k−1."
+      "nonvacuous_witness": "KPlayerWarSmallestCycleAndPeriodSanity.rotating_pile_lengths_nonvacuous"
     },
     {
-      "claim_id": "T2c",
-      "is_main": true,
-      "informal_statement": "**Theorem 2 (Rotating Family Achievability and Exact Minimal Period).** *For every integer $k \\ge 2$, set $n = k(3k-1)/2$. Every state $s \\in R_k$ lies on an all-active cycle of $\\operatorname{War}_k(n)$ (with every pile length remaining in $\\{k, k+1, \\dots, 2k-1\\}$ at every turn), so*\n$$C(k) = \\frac{k(3k-1)}{2}.$$",
+      "id": "T2c",
+      "informal_statement": "Cor. 4: Minimum cycling deck size is C(k) = k(3k-1)/2 for all k >= 2",
       "lean_theorem": "KPlayerWarSmallestCycleAndPeriod.minimum_deck_size",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "nonvacuous_witness": "KPlayerWarSmallestCycleAndPeriodSanity.minimum_deck_size_nonvacuous",
+      "is_main": true,
       "lean_statement_sha256": "72335199d13d2c2a60cb7232084ecc037e456a51dc26738daf1e0d9bd5cb5e44",
-      "spec_author_note": "Corollary 4 (Exact minimum deck size `C(k) = k(3k-1)/2`): `War_k(k(3k-1)/2)` has an all-active state on a cycle, and no `War_k(n)` with an all-active state on a cycle has fewer cards.",
-      "auditor_note": "The two conjuncts realize the minimum in report §1: a threshold witness for every k ≥ 2 and a lower bound for every deck admitting such a positive return. The occupied piles force a positive deck."
+      "nonvacuous_witness": "KPlayerWarSmallestCycleAndPeriodSanity.minimum_deck_size_nonvacuous"
     },
     {
-      "claim_id": "T2d",
-      "is_main": true,
-      "informal_statement": "*Moreover, for every $s \\in R_k$, the minimal labeled period $\\min\\{p \\ge 1 : T^p(s) = s\\}$ is exactly*\n$$P(k) = \\operatorname{lcm}(1, 2, \\dots, 2k-1) = \\operatorname{lcm}(k, k+1, \\dots, 2k-1).$$",
+      "id": "T2d",
+      "informal_statement": "Thm. 5: Every s in R_k (k >= 2) has minimal labeled period lcm(1, ..., 2k-1)",
       "lean_theorem": "KPlayerWarSmallestCycleAndPeriod.rotating_minimal_period",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "nonvacuous_witness": "KPlayerWarSmallestCycleAndPeriodSanity.rotating_minimal_period_nonvacuous",
+      "is_main": true,
       "lean_statement_sha256": "386b5592c2ef83320b1eb48194c2f6edc07cdc7f95d02b9d0d5fdcd175ea5c70",
-      "spec_author_note": "Theorem 5 (Exact minimal period on `R_k`): for every `s ∈ R_k`, `T^P(s) = s` with `P = lcm(1, 2, …, 2k-1)`, and `P ≤ p` for every `p ≥ 1` with `T^p(s) = s`. (In particular `s` lies on an all-active cycle.)",
-      "auditor_note": "The LCM is positive, attained as a return of the entire ordered state, and at most every positive return. These are the defining properties of the least positive labeled period. T2e supplies the second expression in the shared formula."
+      "nonvacuous_witness": "KPlayerWarSmallestCycleAndPeriodSanity.rotating_minimal_period_nonvacuous"
     },
     {
-      "claim_id": "T2e",
-      "is_main": true,
+      "id": "T2e",
       "informal_statement": "$$P(k) = \\operatorname{lcm}(1, 2, \\dots, 2k-1) = \\operatorname{lcm}(k, k+1, \\dots, 2k-1).$$",
       "lean_theorem": "KPlayerWarSmallestCycleAndPeriod.lcm_upTo_eq_lcm_upper_half",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "nonvacuous_witness": "KPlayerWarSmallestCycleAndPeriodSanity.lcm_upTo_eq_lcm_upper_half_nonvacuous",
+      "is_main": true,
       "lean_statement_sha256": "55c6335e179f70a24dc74691493b51447368a67ecd90ac2854a83c5331473af9",
-      "spec_author_note": "Proposition 6 (Upper-half LCM identity): `lcm(1, 2, …, 2k-1) = lcm(k, k+1, …, 2k-1)`.",
-      "auditor_note": "The two LCM folds start at 1. The left visits 1 through 2k−1 and the right visits k consecutive integers beginning at k. This is exactly the LCM identity in the displayed period formula."
+      "nonvacuous_witness": "KPlayerWarSmallestCycleAndPeriodSanity.lcm_upTo_eq_lcm_upper_half_nonvacuous"
     },
     {
-      "claim_id": "T3a",
-      "is_main": true,
-      "informal_statement": "For every $k \\ge 2$ and $n = k(3k-1)/2$, every state $s$ lying on an all-active cycle of $\\operatorname{War}_k(n)$ belongs to $R_k$ after permuting the seat labels by pile size (specifically, ordering the $k$ distinct pile sizes as $k, 2k-1, 2k-2, \\dots, k+1$).",
+      "id": "T3a",
+      "informal_statement": "Thm. 7: Every state on an all-active cycle at n = k(3k-1)/2 (k >= 2) belongs to R_k after a seat permutation chosen for that state",
       "lean_theorem": "KPlayerWarSmallestCycleAndPeriod.threshold_cycle_is_rotating",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "nonvacuous_witness": "KPlayerWarSmallestCycleAndPeriodSanity.threshold_cycle_is_rotating_nonvacuous",
+      "is_main": true,
       "lean_statement_sha256": "6a3cbe58e82d749d8431c8cf156c91fbe9d5c7a2e4371d6f3d258d0b6c208819",
-      "spec_author_note": "Theorem 7 (Threshold classification): at `n = k(3k-1)/2`, every all-active state on a cycle is a rotating state after permuting the seats.",
-      "auditor_note": "The witness permutes whole piles and preserves their internal order. IsRotating prescribes the lengths k, 2k−1, 2k−2, …, k+1. They are distinct, so the successful ordering is precisely the one specified in the report."
+      "nonvacuous_witness": "KPlayerWarSmallestCycleAndPeriodSanity.threshold_cycle_is_rotating_nonvacuous"
     },
     {
-      "claim_id": "T3b",
-      "is_main": true,
-      "informal_statement": "Every all-active cycle at $n = k(3k-1)/2$ has minimal labeled period $P(k) = \\operatorname{lcm}(1, \\dots, 2k-1)$.",
+      "id": "T3b",
+      "informal_statement": "Cor. 8: Every all-active cycle at n = k(3k-1)/2 (k >= 2) has minimal labeled period lcm(1, ..., 2k-1)",
       "lean_theorem": "KPlayerWarSmallestCycleAndPeriod.threshold_cycle_minimal_period",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "nonvacuous_witness": "KPlayerWarSmallestCycleAndPeriodSanity.threshold_cycle_minimal_period_nonvacuous",
+      "is_main": true,
       "lean_statement_sha256": "2f2fd596024377d29098aff4f01ac4d9b3079693dcdfc7c0b301af7374f509da",
-      "spec_author_note": "Corollary 8 (Universal threshold period): at `n = k(3k-1)/2`, every all-active state on a cycle has minimal labeled period exactly `lcm(1, 2, …, 2k-1)`.",
-      "auditor_note": "All active, positively periodic states on the threshold deck are in scope with no rotating hypothesis. The conclusion attains the positive LCM and bounds every positive return from below using ordered-state equality."
+      "nonvacuous_witness": "KPlayerWarSmallestCycleAndPeriodSanity.threshold_cycle_minimal_period_nonvacuous"
     },
     {
-      "claim_id": "T3c",
-      "is_main": true,
-      "informal_statement": "The exact number of all-active cycles of $\\operatorname{War}_k(k(3k-1)/2)$ is*\n$$U(k) = \\frac{1}{\\operatorname{lcm}(1, 2, \\dots, 2k-1)} \\prod_{j=0}^{k-1} (k+j)! \\quad \\text{(modulo seat permutations $S_k$)},$$\n$$L(k) = k!\\, U(k) = \\frac{k!}{\\operatorname{lcm}(1, 2, \\dots, 2k-1)} \\prod_{j=0}^{k-1} (k+j)! \\quad \\text{(labeled seats)}.$$\n*In particular, at $k = 2, n = 5$ there are $U(2) = 2$ unlabeled ($L(2) = 4$ labeled) cycles, all of period $6$; at $k = 3, n = 12$ there are $U(3) = 288$ unlabeled ($L(3) = 1{,}728$ labeled) cycles, all of period $60$.*",
+      "id": "T3c",
+      "informal_statement": "Thm. 9: Exact unlabeled U(k) = prod_{j=0}^{k-1}(k+j)! / lcm(1, ..., 2k-1) and labeled L(k) = k! U(k) threshold cycle counts for all k >= 2, with k = 2 (U(2)=2, L(2)=4, period 6) and k = 3 (U(3)=288, L(3)=1728, period 60)",
       "lean_theorem": "KPlayerWarSmallestCycleAndPeriod.threshold_cycle_count",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "nonvacuous_witness": "",
+      "is_main": true,
       "lean_statement_sha256": "892760faa845ed6d4d1a35deaef5ebd19baa59b90d5e6dd4842fe28023c5be65",
-      "spec_author_note": "Theorem 9 (Exact threshold cycle counts): for every `k ≥ 2`, the number of all-active cycles of `War_k(k(3k-1)/2)` is exactly `U(k) = ∏_{j=0}^{k-1} (k+j)! / lcm(1, 2, …, 2k-1)` modulo seat permutations `S_k` (the division is exact) and exactly `L(k) = k! · U(k)` with labeled seats. In particular, at `k = 2, n = 5` there are `U(2) = 2` unlabeled and `L(2) = 4` labeled cycles, all of period 6; at `k = 3, n = 12` there are `U(3) = 288` unlabeled and `L(3) = 1728` labeled cycles, all of period 60. Here a cycle is a class of `SameCycle` (labeled seats) or of `SameCycleUpToSeats` (modulo `S_k`) on the states of all-active cycles, and `IsClassCount R P N` says that `R` has exactly `N` classes on `P`.",
-      "auditor_note": "On all-active periodic threshold states both reachability relations are equivalences. Representatives lie in the domain, are pairwise unrelated and cover every state. Thus their indices biject with quotient classes. Both biconditionals quantify every N and give existence and uniqueness. Positive LCM divisibility makes the quotient exact. The two specializations state both class counts and minimal labeled periods for all threshold states at k = 2, 3."
+      "nonvacuous_witness": ""
     },
     {
-      "claim_id": "P4a",
-      "is_main": false,
-      "informal_statement": "For any $k \\ge 2$, any state $s$ of $\\operatorname{War}_k(n)$ such that $T^{k-1}(s)$ is all-active (i.e., all $k$ piles remain non-empty after each of the first $k-1$ transitions, without assuming periodicity) has sorted pile sizes $s_{(1)} \\le \\dots \\le s_{(k)}$ satisfying $s_{(j)} \\ge j$ for all $1 \\le j \\le k$",
+      "id": "P4a",
+      "informal_statement": "Prop. 10: All-active T^{k-1}(s) implies fewer than j piles have length < j for every j >= 1",
       "lean_theorem": "KPlayerWarSmallestCycleAndPeriod.pigeonhole_sorted_sizes",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "nonvacuous_witness": "KPlayerWarSmallestCycleAndPeriodSanity.pigeonhole_sorted_sizes_nonvacuous",
+      "is_main": false,
       "lean_statement_sha256": "4a42b862d76581c2237deb9b822e6d7c984e52ebda886da5d7ed60d72802a7aa",
-      "spec_author_note": "Proposition 10 (Pigeonhole sorted pile sizes): if all `k` piles are still non-empty after `k-1` turns, then for every `j ≥ 1` fewer than `j` piles have fewer than `j` cards (equivalently `s_(j) ≥ j` for the sorted sizes, `1 ≤ j ≤ k`).",
-      "auditor_note": "For 1 ≤ j ≤ k the j-th smallest initial size is ≥ j exactly when fewer than j initial sizes are < j. The extra j > k cases hold by the seat count. Persistence of empty seats makes activity at turn k−1 equivalent to survival through those turns."
+      "nonvacuous_witness": "KPlayerWarSmallestCycleAndPeriodSanity.pigeonhole_sorted_sizes_nonvacuous"
     },
     {
-      "claim_id": "P4b",
-      "is_main": false,
-      "informal_statement": "For any $k \\ge 2$, any state $s$ of $\\operatorname{War}_k(n)$ such that $T^{k-1}(s)$ is all-active (i.e., all $k$ piles remain non-empty after each of the first $k-1$ transitions, without assuming periodicity) has sorted pile sizes $s_{(1)} \\le \\dots \\le s_{(k)}$ satisfying $s_{(j)} \\ge j$ for all $1 \\le j \\le k$, hence $n \\ge k(k+1)/2$.",
+      "id": "P4b",
+      "informal_statement": "Cor. 11: All-active T^{k-1}(s) implies n >= k(k+1)/2",
       "lean_theorem": "KPlayerWarSmallestCycleAndPeriod.pigeonhole_deck_size",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "nonvacuous_witness": "KPlayerWarSmallestCycleAndPeriodSanity.pigeonhole_deck_size_nonvacuous",
+      "is_main": false,
       "lean_statement_sha256": "fbde512d51db63f10e4cccfe66f2b42cb234c615c20368825ae0b2e38d4d2330",
-      "spec_author_note": "Corollary 11 (Pigeonhole deck size): if all `k` piles are still non-empty after `k-1` turns, then `n ≥ k(k+1)/2`.",
-      "auditor_note": "Under the same survival hypothesis Lean gives the triangular bound on the actual deck size. The product k(k+1) is even. No positive return or periodicity premise is present."
+      "nonvacuous_witness": "KPlayerWarSmallestCycleAndPeriodSanity.pigeonhole_deck_size_nonvacuous"
     },
     {
-      "claim_id": "P4c",
-      "is_main": false,
-      "informal_statement": "If the all-active requirement is dropped, then for every $k \\ge 3$ there exist cycles with $n = 5$ cards (placing a $2$-player $5$-card cycle in two seats and leaving $k-2$ seats empty)",
+      "id": "P4c",
+      "informal_statement": "Prop. 12: For every k >= 3, War_k(5) has a state with k-2 empty seats, exactly 2 active seats at every turn, and minimal labeled period 6",
       "lean_theorem": "KPlayerWarSmallestCycleAndPeriod.five_card_cycle_without_all_active",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "nonvacuous_witness": "KPlayerWarSmallestCycleAndPeriodSanity.five_card_cycle_without_all_active_nonvacuous",
+      "is_main": false,
       "lean_statement_sha256": "eaf44722cd99587f6427365a3daa5f7a3afe7ad56d6d4ca0f1aec2764241d89a",
-      "spec_author_note": "Proposition 12 (Necessity of the all-active condition for `k ≥ 3`): if the all-active requirement is dropped, then for every `k ≥ 3`, `War_k(5)` has a state on a cycle of minimal period `6` with exactly two active players at every turn (a 2-player 5-card cycle in two seats) and `k - 2` empty seats.",
-      "auditor_note": "For every k ≥ 3 the same existential witness has a valid five-card deck, k−2 empty piles, two heads at every iterate, a six-turn return and no positive return before six. The proof pads the explicit §5 two-seat cycle with empty piles. Outer seat positions may be permuted because play is equivariant."
+      "nonvacuous_witness": "KPlayerWarSmallestCycleAndPeriodSanity.five_card_cycle_without_all_active_nonvacuous"
     },
     {
-      "claim_id": "P4d",
-      "is_main": false,
-      "informal_statement": "for $k = 3, n = 5$, the all-non-empty initial state $((1), (2,3,4), (5))$ eliminates seat $0$ on turn $1$ and enters a $2$-active $6$-cycle $((), (4,2), (1,5,3))$ after $3$ turns.",
+      "id": "P4d",
+      "informal_statement": "Prop. 13: ((1),(2,3,4),(5)) in War_3(5) eliminates seat 0 after 1 play step (warIter 1) and enters a 2-active minimal-period-6 cycle after 3 play steps (warIter 3)",
       "lean_theorem": "KPlayerWarSmallestCycleAndPeriod.three_player_five_card_example",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "nonvacuous_witness": "",
+      "is_main": false,
       "lean_statement_sha256": "935034653e4c7eb9d9ffb1ff2c1d5a82f519f692f095f51a268dd94cca1d816f",
-      "spec_author_note": "Proposition 13 (Three-player five-card example): `((1), (2,3,4), (5))` is all-active, loses seat 0 on turn 1 (reaching `((), (3,4), (5,2,1))`), reaches `((), (4,2), (1,5,3))` after three turns, and that state lies on a cycle of minimal period 6 with only two players holding cards.",
-      "auditor_note": "The literal states fix the deck, seat labels and card order. The first step eliminates seat 0 and the third reaches the specified state. Its six-turn return and exclusions of 1 through 5 give minimal period six. The absorbing empty seat and the return preserve exactly two active seats. Direct evaluation places the earlier states outside this six-cycle."
+      "nonvacuous_witness": ""
     }
   ],
   "footgun_signoffs": [
     {
-      "kind": "division_operator",
-      "declaration": "KPlayerWarSmallestCycleAndPeriod.pentagonal",
-      "justification": "The denominator is the positive natural 2. If k is even, k supplies the factor 2. If k is odd, k ≥ 1 and 3k−1 is even. Thus the numerator is divisible by 2, including k = 0 where it is zero, and natural division agrees with the integer quotient."
-    },
-    {
       "kind": "nat_truncating_sub",
-      "declaration": "KPlayerWarSmallestCycleAndPeriod.pentagonal",
-      "justification": "The subtraction is 3k−1. Every claim using the threshold has k ≥ 2 or specializes k to 2 or 3, so 3k ≥ 6. The natural difference equals the ordinary difference on the entire claimed domain. Even at k = 0 the factor k makes the value zero."
-    },
-    {
-      "kind": "division_operator",
-      "declaration": "KPlayerWarSmallestCycleAndPeriod.pigeonhole_deck_size",
-      "justification": "The denominator is 2 > 0 and one of the consecutive integers k and k+1 is even. Their product is divisible by 2, so the triangular lower bound loses no fraction."
-    },
-    {
-      "kind": "nat_truncating_sub",
-      "declaration": "KPlayerWarSmallestCycleAndPeriod.pigeonhole_deck_size",
-      "justification": "The hypothesis k ≥ 2 gives k−1 ≥ 1. The survival test therefore uses exactly the (k−1)-st iterate. Saturation cannot change the turn count."
-    },
-    {
-      "kind": "nat_truncating_sub",
-      "declaration": "KPlayerWarSmallestCycleAndPeriod.pigeonhole_sorted_sizes",
-      "justification": "The only subtraction sets the observation time to k−1. The explicit premise 2 ≤ k gives a positive ordinary difference, including the single-turn boundary k = 2."
-    },
-    {
-      "kind": "nat_truncating_sub",
-      "declaration": "KPlayerWarSmallestCycleAndPeriod.rotating_minimal_period",
-      "justification": "Both the exhibited return and the least-return comparison use the same endpoint 2k−1. Since k ≥ 2, it is at least 3, and range' 1 (2k−1) includes exactly the positive integers up to that endpoint."
-    },
-    {
-      "kind": "nat_truncating_sub",
-      "declaration": "KPlayerWarSmallestCycleAndPeriod.threshold_cycle_minimal_period",
-      "justification": "Its explicit premise 2 ≤ k makes the upper limit 2k−1 ≥ 3 in both conjuncts. The threshold premise also uses pentagonal only on this guarded domain."
+      "declaration": "KPlayerWarSmallestCycleAndPeriod.five_card_cycle_without_all_active",
+      "justification": "The explicit 3 ≤ k gives 2 ≤ k, so k−2 is the ordinary number of seats left empty.",
+      "blocking": false
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "KPlayerWarSmallestCycleAndPeriod.lcm_upTo_eq_lcm_upper_half",
-      "justification": "For k ≥ 2 the natural endpoint 2k−1 equals the ordinary endpoint. The right list begins at k and has length k with unit steps, so its last element is k+(k−1) = 2k−1."
+      "justification": "The theorem hypothesis 2 ≤ k gives 2k ≥ 4, so every occurrence of 2k−1 is the intended positive upper endpoint.",
+      "blocking": false
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "KPlayerWarSmallestCycleAndPeriod.pentagonal",
+      "justification": "lw_two_mul_pentagonal proves twice the natural quotient recovers k(3k−1) for every natural k. For even k the first factor is even. For odd k, 3k−1 is even. At zero the product is zero.",
+      "blocking": false
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "KPlayerWarSmallestCycleAndPeriod.pentagonal",
+      "justification": "At every claimed k ≥ 2, 3k ≥ 1. At k = 0 subtraction saturates but the leading factor makes the product zero, consistent with the integer polynomial.",
+      "blocking": false
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "KPlayerWarSmallestCycleAndPeriod.pigeonhole_deck_size",
+      "justification": "One of consecutive k and k+1 is even, so division by positive 2 is exact. pg_sum_desc identifies the doubled staircase sum used in the proof.",
+      "blocking": false
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "KPlayerWarSmallestCycleAndPeriod.pigeonhole_deck_size",
+      "justification": "The explicit 2 ≤ k makes k−1 an ordinary positive turn count.",
+      "blocking": false
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "KPlayerWarSmallestCycleAndPeriod.pigeonhole_sorted_sizes",
+      "justification": "The explicit 2 ≤ k makes k−1 an ordinary positive turn count.",
+      "blocking": false
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "KPlayerWarSmallestCycleAndPeriod.rotating_minimal_period",
+      "justification": "The theorem hypothesis 2 ≤ k gives 2k ≥ 4, so every occurrence of 2k−1 is the intended positive upper endpoint.",
+      "blocking": false
     },
     {
       "kind": "division_operator",
       "declaration": "KPlayerWarSmallestCycleAndPeriod.threshold_cycle_count",
-      "justification": "Write P = lcmUpTo (2k−1), M = rotatingCount k. P is positive since the seed and all LCM inputs are positive. The theorem proves P ∣ M for every k ≥ 2, so M = Pq and M / P = q in Nat. The proof obtains divisibility by cancelling the positive k! from the seat-class partition. The labeled formula multiplies the exact quotient by k!. The two quotient evaluations are 12/6 and 17280/60."
+      "justification": "The general conjunct proves the LCM divides rotatingCount k. lcmUpTo_pos gives a positive denominator. cy_counts obtains divisibility by counting equal-size classes and canceling positive k!. Both quotients are exact.",
+      "blocking": false
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "KPlayerWarSmallestCycleAndPeriod.threshold_cycle_count",
-      "justification": "The variable endpoint 2k−1 in the divisibility and both count formulas is guarded by 2 ≤ k. At k = 2 and 3 the endpoints are 3 and 5. The nested threshold deck uses 3k−1 only at those same admissible k."
+      "justification": "The inner universal hypothesis 2 ≤ k gives 2k ≥ 4, so every occurrence of 2k−1 is the intended positive upper endpoint.",
+      "blocking": false
     },
     {
       "kind": "nat_truncating_sub",
-      "declaration": "KPlayerWarSmallestCycleAndPeriod.five_card_cycle_without_all_active",
-      "justification": "The premise 3 ≤ k makes k−2 the ordinary positive difference. Padding the two occupied seats by exactly that many empty piles gives (k−2)+2 = k and leaves k−2 empty seats at time zero."
+      "declaration": "KPlayerWarSmallestCycleAndPeriod.threshold_cycle_minimal_period",
+      "justification": "The theorem hypothesis 2 ≤ k gives 2k ≥ 4, so every occurrence of 2k−1 is the intended positive upper endpoint.",
+      "blocking": false
     }
   ]
 }

@@ -1,4 +1,4 @@
-# The Smallest War Cycle Keeping k Players Active Has k(3k-1)/2 Cards
+# The Smallest War Cycle Keeping k >= 2 Players Active Has k(3k-1)/2 Cards
 
 Pure core Lean 4 (`v4.35.0`, zero Mathlib imports) formalization packaged for the Palomar Registry.
 
@@ -42,10 +42,12 @@ lake comparator --inadvisably-no-sandbox --config comparator.json
 
 ## Prior Work and Antecedents
 
-- **Michael Z. Spivey**, *"Cycles in War"* (`doi:10.1515/INTEG.2010.102`) — Integers 10 (2010), #G02, 747-764 (read in full). Theorem 3 proves that two-player War cannot cycle with four or fewer cards and that the smallest deck size that can cycle is five, i.e. C(2) = 5; pentagonal_lower_bound (Theorem 1) and minimum_deck_size...
-- **Daniel Okwor**, *"Endless Games of War: Counting the Deals That Never End"* (`doi:10.5281/zenodo.23397151`) — Zenodo preprint v4 (2026; read in full). Proves two-player odd-n cycle lengths (Theorem 5.1) and exact odd-n cycle counts (Theorem 5.2, including U(2) = 2 at k = 2, n = 5); rotating_minimal_period, threshold_cycle_is_rotating...
+- **Michael Z. Spivey**, *"Cycles in War"* (`doi:10.1515/INTEG.2010.102`) — Integers 10 (2010), #G02, 747-764 (read in full). Theorem 3 proves that two-player War cannot cycle with four or fewer cards and that the smallest deck size that can cycle is five, i.e. C(2) = 5; pentagonal_lower_bound (Theorem 1) and minimum_deck_size (Corollary 4) independently prove this k = 2 case, and rotating_on_all_active_cycle (Theorem 2) and rotating_pile_lengths (Proposition 3) cover its k = 2 instance. Lemma 2 (each player holds a category-A card in any cycling distribution) is the two-player protected-card lemma; the k-player protected-maximum-card argument adapts it to k >= 2 players. Section 4 remarks, without proof, that cycling distributions of this kind exist for more than two players; rotating_on_all_active_cycle (Theorem 2) proves one such family for every k >= 2. Jointly with Spivey Theorem 6 and Okwor (2026, Theorems 5.1-5.2), Spivey's results recover the k = 2 instances of threshold_cycle_is_rotating (Theorem 7), threshold_cycle_minimal_period (Corollary 8), and threshold_cycle_count (Theorem 9).
+- **Daniel Okwor**, *"Endless Games of War: Counting the Deals That Never End"* (`doi:10.5281/zenodo.23397151`) — Zenodo preprint v4 (2026; read in full). Proves two-player odd-n cycle lengths (Theorem 5.1) and exact odd-n cycle counts (Theorem 5.2, including U(2) = 2 at k = 2, n = 5); rotating_minimal_period, threshold_cycle_is_rotating, threshold_cycle_minimal_period, and threshold_cycle_count independently prove the k = 2, n = 5 special case.
 - **Evgeny Lakshtanov and Vera Roshchina**, *"On Finiteness in the Card Game of War"* (`doi:10.4169/amer.math.monthly.119.04.318`) — Amer. Math. Monthly 119 (2012), no. 4, 318-323 (arXiv:1007.1371v3 read in full). Studies finiteness of two-player War under randomized putback order.
 
 ## Provenance and Review Status
 
 Generated and checked by AI systems. No human mathematician has yet refereed the proof. Independent mechanical Lean checking and automated editorial review are performed through the Palomar submission pipeline.
+
+Note: Checksums printed in the paper or companion dossier identify the audited source files as of that document's build. `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from those digests to the copy supplied here: `source_sha256` records reader-copy edits, and `dossier_sha256` records Lean files whose comments changed after the dossier was built while their Lean code stayed identical. Verification receipts are reissued on each recertification, so their digests can differ from the printed ones.

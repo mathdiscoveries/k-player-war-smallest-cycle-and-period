@@ -1,0 +1,38 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its source digest and exact shipped bytes; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged.",
+  "files": [
+    {
+      "path": "KPlayerWarSmallestCycleAndPeriod/fidelity.json",
+      "source_sha256": "786fa385c8c4444d024338cd6b0a18472ebaf6de40e27cc734a8d5fdcf174a8b",
+      "source_lines": 245,
+      "reader_sha256": "300a3cbffdfae0e0cdba281b5057d5c80f662e6fe64fcd83bfdd8c07d475dee1",
+      "reader_lines": 209,
+      "summary": "standalone reader metadata export; reader prose normalized"
+    },
+    {
+      "path": "KPlayerWarSmallestCycleAndPeriod/receipt.json",
+      "source_sha256": "6b2a9121d79c49daedae815d6cda3722c23bc0816289f70547d034c4fdf367ee",
+      "source_lines": 2899,
+      "reader_sha256": "1e7a15d3379cb7fcd7cf3b4b7cf768a000d17a072a67b344548681472eaba4f6",
+      "reader_lines": 2811,
+      "summary": "standalone reader metadata export; shipped source digests recomputed"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "351daa03c8e7c3b924d8c757e58a6026b7cf8e6ed8909a795913312860c024ec",
+      "source_lines": 51,
+      "reader_sha256": "18db61d3b9f2eb24055a7124773069b57613b28117dc2ae82ba01870590e2c93",
+      "reader_lines": 53,
+      "summary": "reader checksum note added"
+    },
+    {
+      "path": "lake-manifest.json",
+      "source_sha256": "bba5bf67ce7cd51f8bf4450509066fff4c8f9815518eaf96e2ba2b0956e252d2",
+      "source_lines": 4,
+      "reader_sha256": "29ec5f55c3f2bfa3a5387a30ba2d3cfabda7b3d53a65982577c118d191bcf3e1",
+      "reader_lines": 7,
+      "summary": "standalone reader metadata export"
+    }
+  ]
+}

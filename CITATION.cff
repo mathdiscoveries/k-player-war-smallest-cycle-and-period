@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 type: software
 message: "If you use or cite this Lean 4 formalization, please cite it using the metadata below. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
-title: "The Smallest War Cycle Keeping k Players Active Has k(3k-1)/2 Cards (Lean 4 Formalization)"
+title: "The Smallest War Cycle Keeping k >= 2 Players Active Has k(3k-1)/2 Cards (Lean 4 Formalization)"
 abstract: "Pure core Lean 4 (zero Mathlib imports, zero sorry, zero native_decide, standard axioms only) formalization proving that every all-active cycle of deterministic k-player War (k >= 2) requires at least k(3k-1)/2 cards, that every rotating state in R_k lies on an all-active cycle at n = k(3k-1)/2 with minimal labeled period lcm(1, ..., 2k-1), that every state on an all-active cycle at n = k(3k-1)/2 belongs to R_k after a seat permutation, and that the exact threshold cycle counts are U(k) = prod_{j=0}^{k-1}(k+j)! / lcm(1, ..., 2k-1) unlabeled and L(k) = k! U(k) labeled. All 9 of 9 main results and 13 of 13 numbered results are formalized at exact statement fidelity in pure-core Lean 4 (the companion paper's increasing-putback minimum and Barnes-function comparison are written proofs outside this package). Generated and checked by AI systems. No human mathematician has yet refereed the proof."
 authors:
   - family-names: "Hughes"

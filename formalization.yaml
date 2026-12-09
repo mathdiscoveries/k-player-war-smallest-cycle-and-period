@@ -2,7 +2,7 @@
 version: "v0.4"
 
 project:
-  name: "The Smallest War Cycle Keeping k Players Active Has k(3k-1)/2 Cards"
+  name: "The Smallest War Cycle Keeping k >= 2 Players Active Has k(3k-1)/2 Cards"
   description: "In deterministic k-player War on the ranks {1,...,n}, every non-empty pile shows its top card, and the highest card collects the shown cards under its pile in decreasing order. For every k >= 2, a cycle on which all k players keep cards requires n >= C(k) = k(3k-1)/2, a pentagonal number; Spivey proved the case k = 2. At n = C(k) an explicit rotating family R_k attains the bound, its piles always hold between k and 2k-1 cards, and each of its states has minimal labeled period P(k) = lcm(1,...,2k-1) = lcm(k,...,2k-1). Conversely, every state on an all-active cycle at n = C(k) belongs to R_k after a seat permutation, so there are exactly U(k) = k! (k+1)!...(2k-1)!/P(k) cycles up to seat permutation and k! U(k) labeled cycles, all of period P(k). Every one of the 9 of 9 main results and 4 secondary results is proved in pure-core Lean 4 under standard axioms. Companion result page: https://mathdiscoveries.org/results/k-player-war-smallest-cycle-and-period"
   authors:
     - "Tyler B. Hughes"
@@ -23,7 +23,7 @@ sources:
     location: "https://doi.org/10.5281/zenodo.24721386"
     relationship: formalizes
     author_endorsement: participated
-    note: "Companion paper. Main results: 9 of 9 in pure-core Lean 4 (100%); all 13 numbered results: 13 of 13 in pure-core Lean 4 (100%). The paper's increasing-putback minimum and Barnes-function comparison are written proofs outside this package. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/k-player-war-smallest-cycle-and-period."
+    note: "Companion paper (archived under the title above; this package title adds 'k >= 2' to state the lower bound explicitly). Main results: 9 of 9 in pure-core Lean 4 (100%); all 13 numbered results: 13 of 13 in pure-core Lean 4 (100%). The paper's increasing-putback minimum and Barnes-function comparison are written proofs outside this package. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/k-player-war-smallest-cycle-and-period."
   - title: "Cycles in War"
     authors:
       - "Michael Z. Spivey"
@@ -61,27 +61,41 @@ status:
 automation:
   methods:
     - method: agent
-      models:
-        - "claude-opus-5-5"
-        - "gpt-6.2-astra"
-      framework: "Ourotrix statement-first pure-core Lean 4 pipeline (AI systems)"
-      tool_setup: "Statements fixed before their proofs and checked against the companion paper, independent cross-family back-translation and blind statement-fidelity audit (gpt-6.2-astra), pure-core Lean 4.35 kernel verification, and local Comparator check."
+      models: []
+      framework: "AI systems"
+      tool_setup: "Statements fixed before their proofs and checked against the companion paper via an automated statement-fidelity assessment (claim-mapping ledger pinned in KPlayerWarSmallestCycleAndPeriod/fidelity.json), pure-core Lean 4.35 kernel verification, and local Comparator check."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
         hardware: "local machine"
       prompting_notes: "Statement-first pure-core Lean 4 formalization with zero Mathlib dependencies."
   spend_usd: "not tracked"
-  notes: "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  notes: "The human author (Tyler B. Hughes) handled problem selection, workflow operation, and release curation; AI systems carried out mathematical discovery and Lean 4 formalization; mechanical checking was performed by lake build, the Lean 4.35 kernel, KPlayerWarSmallestCycleAndPeriod/Verify.lean, and local Comparator. Specific AI model identities and versions are unrecorded (models: []). No human mathematician has yet refereed the proof."
 
 fidelity:
-  divergences: "None: all 13 of 13 compared theorems (9 of 9 main results and 4 of 4 auxiliary propositions) match the companion paper at exact statement fidelity under blind cross-family back-translation and audit."
+  divergences: "None: all 13 of 13 compared theorems (9 of 9 main results and 4 of 4 auxiliary propositions) match the companion paper at exact statement fidelity per the automated statement-fidelity ledger pinned in KPlayerWarSmallestCycleAndPeriod/fidelity.json."
 
 review:
   status: agent-reviewed
   reviewers:
-    - "AI review systems"
-  notes: "Checked via KPlayerWarSmallestCycleAndPeriod/Verify.lean and KPlayerWarSmallestCycleAndPeriod/Sanity.lean (11 non-vacuity witnesses, 35 positive and 35 negative definition tests; zero sorry, zero native_decide, standard axioms only), with blind cross-family gpt-6.2-astra back-translation and statement-fidelity audit (PASS, 0 blocking reds). Independent mechanical kernel verification is recorded in Palomar's verification report upon submission. No human mathematician has yet refereed the proof."
+    - "AI systems (automated statement-fidelity assessment)"
+  notes: >-
+    Automated statement-fidelity assessment pinned in
+    KPlayerWarSmallestCycleAndPeriod/fidelity.json (internal auditor session
+    entries and raw verdicts are omitted from the public export): all 13
+    compared Challenge.lean theorem statements, their 19 definitions, the 11
+    non-vacuity witnesses and affirmative/negative definition tests in
+    KPlayerWarSmallestCycleAndPeriod/Sanity.lean, and all 11 arithmetic and
+    domain footguns were mapped and compared against the informal mathematical
+    statements of the companion manuscript (13 of 13 claims mapped exact, all
+    11 footgun signoffs recorded non-blocking), alongside local mechanical
+    checking by lake build, the Lean 4.35 kernel,
+    KPlayerWarSmallestCycleAndPeriod/Verify.lean (291 public theorems and
+    lemmas explicitly listed across the library import closure, standard axioms
+    only, zero Mathlib imports), and local Comparator. Registered in the
+    Palomar Registry as PALOMAR-2026-12-03-000100; updates in this snapshot
+    await re-verification through the Palomar submission pipeline. No human
+    mathematician has yet refereed the proof.
 
 alignment:
   namespace: "KPlayerWarSmallestCycleAndPeriod"
@@ -111,4 +125,4 @@ alignment:
     - name: "five_card_cycle_without_all_active"
       informal: "Prop. 12: For every k >= 3, War_k(5) has a state with k-2 empty seats, exactly 2 active seats at every turn, and minimal labeled period 6"
     - name: "three_player_five_card_example"
-      informal: "Prop. 13: ((1),(2,3,4),(5)) in War_3(5) eliminates seat 0 on turn 1 and enters a 2-active minimal-period-6 cycle at turn 3"
+      informal: "Prop. 13: ((1),(2,3,4),(5)) in War_3(5) eliminates seat 0 after 1 play step (warIter 1) and enters a 2-active minimal-period-6 cycle after 3 play steps (warIter 3)"
