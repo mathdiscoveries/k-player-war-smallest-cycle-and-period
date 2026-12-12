@@ -49,6 +49,14 @@ sources:
     location: "https://doi.org/10.4169/amer.math.monthly.119.04.318"
     relationship: background
     note: "Amer. Math. Monthly 119 (2012), no. 4, 318-323 (arXiv:1007.1371v3 read in full). Studies finiteness of two-player War under randomized putback order."
+  - title: "The smallest deck admitting an infinite game of three-player War with three active players"
+    authors:
+      - "Christian Rolando"
+    id: "doi:10.5281/zenodo.24710463"
+    type: paper
+    location: "https://doi.org/10.5281/zenodo.24710463"
+    relationship: independently-proves
+    note: "Zenodo preprint, v2.0.0 (2026-11-29, https://doi.org/10.5281/zenodo.24662282) and v3.0.0 (2026-12-01, https://doi.org/10.5281/zenodo.24710463; concept DOI https://doi.org/10.5281/zenodo.24662281; both versions read in full). Remark 5 (v2) / Remark 6 (v3) gives the same 12-card period-60 ordered-pile example ((12, 9, 5), (8, 4, 11, 7, 3), (2, 10, 6, 1)) as Section 2.3 of our companion paper; Corollary 2 (v3) independently proves that n = 12 is the minimum deck size for an unrestricted all-active three-player War cycle (the k = 3 case of pentagonal_lower_bound and minimum_deck_size), while Theorem 1 proves n = 20 is the minimum under a round-robin deal."
 
 related_formalizations: []
 
