@@ -11,26 +11,27 @@ Pure core Lean 4 (`v4.35.0`, zero Mathlib imports) formalization packaged for th
 
 This package formalizes the deterministic k-player War all-active cycling threshold `C(k) = k(3k-1)/2`, the rotating family `R_k`, the exact minimal labeled period `P(k) = lcm(1, ..., 2k-1)`, the complete threshold classification up to seat permutation, and the exact unlabeled and labeled threshold cycle counts `U(k)` and `L(k)` in pure core Lean 4 (zero Mathlib imports; zero `sorry` and zero `native_decide` in `Solution.lean` and the `KPlayerWarSmallestCycleAndPeriod` library outside `Challenge.lean`, which holds the 13 intentional Palomar Comparator `sorry` placeholders; standard axioms `{propext, Classical.choice, Quot.sound}` only).
 
-- **Main results:** 8 of 8 in pure-core Lean 4 (100%).
+- **Main results (companion paper):** 8 of 8 in pure-core Lean 4 (100%: Thms. 1, 2, 5, 7, 9; Prop. 3; Cors. 4, 8).
 - **Abstract claims:** 8 of 8 in pure-core Lean 4 (100%).
-- **All 13 numbered companion-paper results (8 main + 5 secondary):** 13 of 13 compared at exact statement fidelity in pure-core Lean 4 (100%).
+- **All 13 numbered companion-paper results (8 main + 5 secondary):** 13 of 13 compared at exact statement fidelity in pure-core Lean 4 (100%; secondary results are Props. 6, 10, 12, 13 and Cor. 11).
+- **Fidelity-ledger classification note:** In the sealed pre-paper ledger `KPlayerWarSmallestCycleAndPeriod/fidelity.json`, sub-claim `T2e` (`lcm_upTo_eq_lcm_upper_half`, separated as secondary Proposition 6 in the companion paper) retains `is_main: true` as part of the original `T2` group, so `fidelity.json` carries 9 `is_main: true` entries (`T1`, `T2a`–`T2e`, `T3a`–`T3c`) and 4 `is_main: false` entries (`P4a`–`P4d`) across the exact same 13 compared theorems.
 - **Outside this package:** The companion paper's increasing-putback minimum ($k(k+1)/2$) and Barnes-function comparison are separate written proofs outside the decreasing-putback Lean formalization.
 
 ### Compared Theorems (`comparator.json` / `Challenge.lean` / `Solution.lean`)
 
-1. `pentagonal_lower_bound` (Thm. 1, exact)
-2. `rotating_on_all_active_cycle` (Thm. 2, exact)
-3. `rotating_pile_lengths` (Prop. 3, exact)
-4. `minimum_deck_size` (Cor. 4, exact)
-5. `rotating_minimal_period` (Thm. 5, exact)
-6. `lcm_upTo_eq_lcm_upper_half` (Prop. 6, exact)
-7. `threshold_cycle_is_rotating` (Thm. 7, exact)
-8. `threshold_cycle_minimal_period` (Cor. 8, exact)
-9. `threshold_cycle_count` (Thm. 9, exact)
-10. `pigeonhole_sorted_sizes` (Prop. 10, exact)
-11. `pigeonhole_deck_size` (Cor. 11, exact)
-12. `five_card_cycle_without_all_active` (Prop. 12, exact)
-13. `three_player_five_card_example` (Prop. 13, exact)
+1. `pentagonal_lower_bound` (Thm. 1, exact; main, `fidelity.json` `T1`, `is_main: true`)
+2. `rotating_on_all_active_cycle` (Thm. 2, exact; main, `fidelity.json` `T2a`, `is_main: true`)
+3. `rotating_pile_lengths` (Prop. 3, exact; main, `fidelity.json` `T2b`, `is_main: true`)
+4. `minimum_deck_size` (Cor. 4, exact; main, `fidelity.json` `T2c`, `is_main: true`)
+5. `rotating_minimal_period` (Thm. 5, exact; main, `fidelity.json` `T2d`, `is_main: true`)
+6. `lcm_upTo_eq_lcm_upper_half` (Prop. 6, exact; companion-paper secondary, tagged `T2e` / `is_main: true` in sealed `fidelity.json`)
+7. `threshold_cycle_is_rotating` (Thm. 7, exact; main, `fidelity.json` `T3a`, `is_main: true`)
+8. `threshold_cycle_minimal_period` (Cor. 8, exact; main, `fidelity.json` `T3b`, `is_main: true`)
+9. `threshold_cycle_count` (Thm. 9, exact; main, `fidelity.json` `T3c`, `is_main: true`)
+10. `pigeonhole_sorted_sizes` (Prop. 10, exact; secondary, `fidelity.json` `P4a`, `is_main: false`)
+11. `pigeonhole_deck_size` (Cor. 11, exact; secondary, `fidelity.json` `P4b`, `is_main: false`)
+12. `five_card_cycle_without_all_active` (Prop. 12, exact; secondary, `fidelity.json` `P4c`, `is_main: false`)
+13. `three_player_five_card_example` (Prop. 13, exact; secondary, `fidelity.json` `P4d`, `is_main: false`)
 
 ## Build and Verification
 
