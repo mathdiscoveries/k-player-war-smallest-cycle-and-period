@@ -1,7 +1,730 @@
 {
   "schema": "reader-checksums-v1",
-  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its source digest and exact shipped bytes; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged.",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, the dossier-era `dossier_code_sha256` equals the shipped `per_file_code_signatures[path].code_sha256`.",
   "files": [
+    {
+      "path": "KPlayerWarSmallestCycleAndPeriod/Basic.lean",
+      "source_sha256": "a5af297ced6b9cdbae9d691dc1bc4e00e0773be1d0d0fed3e321520c48c9f8bc",
+      "source_lines": 135,
+      "reader_sha256": "a5af297ced6b9cdbae9d691dc1bc4e00e0773be1d0d0fed3e321520c48c9f8bc",
+      "reader_lines": 135,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "9a0c07755e07f7d9966a6eeeec7087905c5dcf8e8216349c828c7b39504edb0e",
+      "dossier_code_sha256": "e110b87210ee26c9ba3e8100c7f6311792aa22f5584a5d4edd56c15194d5a83c",
+      "dossier_doc_slots": [
+        [
+          1,
+          false,
+          "mod_doc"
+        ],
+        [
+          3,
+          false,
+          "decl_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "KPlayerWarSmallestCycleAndPeriod/Core.lean",
+      "source_sha256": "1567bf8e2fc6a84eae41a19acdece24c85ec44ddd3b0d87c7bfe618102aa5513",
+      "source_lines": 484,
+      "reader_sha256": "1567bf8e2fc6a84eae41a19acdece24c85ec44ddd3b0d87c7bfe618102aa5513",
+      "reader_lines": 484,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "5703edf658ebfc96f931dcc5def3b636969dbad97494f9db3b2752a740283dad",
+      "dossier_code_sha256": "1632d8c7f5655fce90c7e5835bf1f22670406cb9d804c577a990843a6f3dc482",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          25,
+          false,
+          "mod_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "mod_doc"
+        ],
+        [
+          79,
+          false,
+          "decl_doc"
+        ],
+        [
+          94,
+          false,
+          "mod_doc"
+        ],
+        [
+          150,
+          false,
+          "mod_doc"
+        ],
+        [
+          150,
+          false,
+          "decl_doc"
+        ],
+        [
+          174,
+          false,
+          "mod_doc"
+        ],
+        [
+          196,
+          false,
+          "mod_doc"
+        ],
+        [
+          275,
+          false,
+          "mod_doc"
+        ],
+        [
+          327,
+          false,
+          "mod_doc"
+        ],
+        [
+          327,
+          false,
+          "decl_doc"
+        ],
+        [
+          341,
+          false,
+          "decl_doc"
+        ],
+        [
+          354,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "KPlayerWarSmallestCycleAndPeriod/Counting.lean",
+      "source_sha256": "d990f5a3917ce91951ad00f4749f7976c127739f59691ae2c76f4ad2635f4807",
+      "source_lines": 593,
+      "reader_sha256": "d990f5a3917ce91951ad00f4749f7976c127739f59691ae2c76f4ad2635f4807",
+      "reader_lines": 593,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "d920693bafbb1662107d2022706b2a7cfac4f79c990d3482136d32d8fdbea2aa",
+      "dossier_code_sha256": "cff6d34ee574547680d466a365c1314a4def4871cc1f0d384f3947d73b8425c5",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "mod_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          61,
+          false,
+          "decl_doc"
+        ],
+        [
+          86,
+          false,
+          "mod_doc"
+        ],
+        [
+          94,
+          false,
+          "mod_doc"
+        ],
+        [
+          94,
+          false,
+          "decl_doc"
+        ],
+        [
+          96,
+          false,
+          "decl_doc"
+        ],
+        [
+          100,
+          false,
+          "decl_doc"
+        ],
+        [
+          137,
+          false,
+          "decl_doc"
+        ],
+        [
+          270,
+          false,
+          "mod_doc"
+        ],
+        [
+          270,
+          false,
+          "decl_doc"
+        ],
+        [
+          272,
+          false,
+          "decl_doc"
+        ],
+        [
+          331,
+          false,
+          "mod_doc"
+        ],
+        [
+          331,
+          false,
+          "decl_doc"
+        ],
+        [
+          362,
+          false,
+          "mod_doc"
+        ],
+        [
+          362,
+          false,
+          "decl_doc"
+        ],
+        [
+          433,
+          false,
+          "decl_doc"
+        ],
+        [
+          483,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "KPlayerWarSmallestCycleAndPeriod/CycleCount.lean",
+      "source_sha256": "b20ac922f073d40362fe4479172a89051390493612ba03e4291d872861a2d48e",
+      "source_lines": 550,
+      "reader_sha256": "b20ac922f073d40362fe4479172a89051390493612ba03e4291d872861a2d48e",
+      "reader_lines": 550,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "06f92746a8031d02748e8da096ae8fdf0ff32822558178fe2781c7ec83d5791e",
+      "dossier_code_sha256": "122f9fb8bd408d8b3eefa2b163d1ec7bce34efb45f454360ddf414167422c1c8",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "mod_doc"
+        ],
+        [
+          86,
+          false,
+          "mod_doc"
+        ],
+        [
+          102,
+          false,
+          "mod_doc"
+        ],
+        [
+          128,
+          false,
+          "mod_doc"
+        ],
+        [
+          181,
+          false,
+          "mod_doc"
+        ],
+        [
+          280,
+          false,
+          "mod_doc"
+        ],
+        [
+          280,
+          false,
+          "decl_doc"
+        ],
+        [
+          316,
+          false,
+          "mod_doc"
+        ],
+        [
+          363,
+          false,
+          "mod_doc"
+        ],
+        [
+          394,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
+      "path": "KPlayerWarSmallestCycleAndPeriod/Lower.lean",
+      "source_sha256": "66949442c67f8d1d1e87a34431f5125b3b168a522fafaf0d5089f76f30871fbd",
+      "source_lines": 707,
+      "reader_sha256": "66949442c67f8d1d1e87a34431f5125b3b168a522fafaf0d5089f76f30871fbd",
+      "reader_lines": 707,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "5d62f8f5e2769d9e1cf640411e0352574cb138f69aa450d2c568af5aa2340659",
+      "dossier_code_sha256": "7ea47ed42c8212f4d96fbf234bd23e674f001dae51f25247ace2c9ad02a21a88",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "mod_doc"
+        ],
+        [
+          94,
+          false,
+          "mod_doc"
+        ],
+        [
+          111,
+          false,
+          "mod_doc"
+        ],
+        [
+          111,
+          false,
+          "decl_doc"
+        ],
+        [
+          112,
+          false,
+          "decl_doc"
+        ],
+        [
+          216,
+          false,
+          "mod_doc"
+        ],
+        [
+          380,
+          false,
+          "mod_doc"
+        ],
+        [
+          547,
+          false,
+          "mod_doc"
+        ],
+        [
+          577,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
+      "path": "KPlayerWarSmallestCycleAndPeriod/Pigeonhole.lean",
+      "source_sha256": "ee3fb3d951e95f4eddf3fcb006dba080e279ea9019856119771cb15d1e42160c",
+      "source_lines": 266,
+      "reader_sha256": "ee3fb3d951e95f4eddf3fcb006dba080e279ea9019856119771cb15d1e42160c",
+      "reader_lines": 266,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "76640cc72ebef93413ca72becf19aa44a1618243d3699277c4e6aebafc7a22b6",
+      "dossier_code_sha256": "cbaf987c988fdccecb070d94e53a81357991d73b4085ad40e68770cf7d637802",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          19,
+          false,
+          "mod_doc"
+        ],
+        [
+          85,
+          false,
+          "decl_doc"
+        ],
+        [
+          99,
+          false,
+          "mod_doc"
+        ],
+        [
+          125,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
+      "path": "KPlayerWarSmallestCycleAndPeriod/RotCount.lean",
+      "source_sha256": "924ec3088ed6fde53e46cbb3441e2b7c33858dbc11ea2880151c23f9c55683e8",
+      "source_lines": 395,
+      "reader_sha256": "924ec3088ed6fde53e46cbb3441e2b7c33858dbc11ea2880151c23f9c55683e8",
+      "reader_lines": 395,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "0415812e86830d3d3caf0b63ef41712f3cf62965e5d888ba1eb215fe5450f086",
+      "dossier_code_sha256": "687a5848d6db002b43f06743f479c8ff31344af1326ba4c0a868b86c8716134f",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "decl_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          55,
+          false,
+          "decl_doc"
+        ],
+        [
+          84,
+          false,
+          "mod_doc"
+        ],
+        [
+          84,
+          false,
+          "decl_doc"
+        ],
+        [
+          129,
+          false,
+          "mod_doc"
+        ],
+        [
+          143,
+          false,
+          "mod_doc"
+        ],
+        [
+          213,
+          false,
+          "mod_doc"
+        ],
+        [
+          248,
+          false,
+          "decl_doc"
+        ],
+        [
+          281,
+          false,
+          "decl_doc"
+        ],
+        [
+          287,
+          false,
+          "mod_doc"
+        ],
+        [
+          304,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "KPlayerWarSmallestCycleAndPeriod/Rotating.lean",
+      "source_sha256": "c8c3157507f562d984c902c656fd8d7bf86f48e6b84484e6f78479629e0419c9",
+      "source_lines": 930,
+      "reader_sha256": "c8c3157507f562d984c902c656fd8d7bf86f48e6b84484e6f78479629e0419c9",
+      "reader_lines": 930,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "d5d933ae0b1d6c95c385919c82a13468ebc4675e44db2628821654e73b227a44",
+      "dossier_code_sha256": "32fbc120998a1e181da36e3b3f5a85b62bdaf7cc2e390099c097451b72c402ce",
+      "dossier_doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          92,
+          false,
+          "mod_doc"
+        ],
+        [
+          92,
+          false,
+          "decl_doc"
+        ],
+        [
+          144,
+          false,
+          "mod_doc"
+        ],
+        [
+          201,
+          false,
+          "mod_doc"
+        ],
+        [
+          201,
+          false,
+          "decl_doc"
+        ],
+        [
+          203,
+          false,
+          "decl_doc"
+        ],
+        [
+          428,
+          false,
+          "mod_doc"
+        ],
+        [
+          440,
+          false,
+          "mod_doc"
+        ],
+        [
+          645,
+          false,
+          "mod_doc"
+        ],
+        [
+          645,
+          false,
+          "decl_doc"
+        ],
+        [
+          667,
+          false,
+          "decl_doc"
+        ],
+        [
+          669,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "KPlayerWarSmallestCycleAndPeriod/Threshold.lean",
+      "source_sha256": "6f6021266b591cdc3c3e0531138e355e4c02a92c63d0caf75b9fd561ab5b0720",
+      "source_lines": 701,
+      "reader_sha256": "6f6021266b591cdc3c3e0531138e355e4c02a92c63d0caf75b9fd561ab5b0720",
+      "reader_lines": 701,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "8b1d1ac27b1a0f852599e4c2a7a4dee8a78edcdd6aa1fb48bf7bc08526c3b66a",
+      "dossier_code_sha256": "6116f58508dbf2b0b70005530b1fc808a51c3e52524b060f8d4f9dd9c0147a98",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "decl_doc"
+        ],
+        [
+          122,
+          false,
+          "mod_doc"
+        ],
+        [
+          275,
+          false,
+          "mod_doc"
+        ],
+        [
+          320,
+          false,
+          "decl_doc"
+        ],
+        [
+          612,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
     {
       "path": "KPlayerWarSmallestCycleAndPeriod/fidelity.json",
       "source_sha256": "786fa385c8c4444d024338cd6b0a18472ebaf6de40e27cc734a8d5fdcf174a8b",
@@ -20,11 +743,19 @@
     },
     {
       "path": "README.md",
-      "source_sha256": "351daa03c8e7c3b924d8c757e58a6026b7cf8e6ed8909a795913312860c024ec",
-      "source_lines": 51,
-      "reader_sha256": "18db61d3b9f2eb24055a7124773069b57613b28117dc2ae82ba01870590e2c93",
-      "reader_lines": 53,
+      "source_sha256": "c7971d54a022cb88cb6e510a2b5510870f63def61dede7203bad6bcda68ca4fb",
+      "source_lines": 57,
+      "reader_sha256": "ebc956179c995d162bd89d4bb8ba459d3ce5b31ce02e045c70782f2650e777ca",
+      "reader_lines": 59,
       "summary": "reader checksum note added"
+    },
+    {
+      "path": "formalization.yaml",
+      "source_sha256": "e832e4387a4701fba60d31661dc4c969afe143d8b39348bfdad10c65af811bd4",
+      "source_lines": 182,
+      "reader_sha256": "4ef6e0771e63d452fadcae5b1b2332a7befdcfec3d28de1d9580378491a044c9",
+      "reader_lines": 182,
+      "summary": "standalone reader metadata export"
     },
     {
       "path": "lake-manifest.json",

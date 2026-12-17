@@ -6,7 +6,7 @@
     }
   ],
   "title": "The Smallest War Cycle Keeping k >= 2 Players Active Has k(3k-1)/2 Cards",
-  "description": "In deterministic k-player War on the ranks {1,...,n}, every non-empty pile shows its top card, and the highest card collects the shown cards under its pile in decreasing order. For every k >= 2, a cycle on which all k players keep cards requires n >= C(k) = k(3k-1)/2, a pentagonal number; Spivey proved the case k = 2. At n = C(k) an explicit rotating family R_k attains the bound, its piles always hold between k and 2k-1 cards, and each of its states has minimal labeled period P(k) = lcm(1,...,2k-1) = lcm(k,...,2k-1). Conversely, every state on an all-active cycle at n = C(k) belongs to R_k after a seat permutation, so there are exactly U(k) = k! (k+1)!...(2k-1)!/P(k) cycles up to seat permutation and k! U(k) labeled cycles, all of period P(k). Every one of the 9 of 9 main results and 4 secondary results is proved in pure-core Lean 4 (zero Mathlib, zero sorry, zero native_decide) under standard axioms. Companion result page: https://mathdiscoveries.org/results/k-player-war-smallest-cycle-and-period",
+  "description": "In deterministic k-player War on the ranks {1,...,n}, every non-empty pile shows its top card, and the highest card collects the shown cards under its pile in decreasing order. For every k >= 2, a cycle on which all k players keep cards requires n >= C(k) = k(3k-1)/2, a pentagonal number; Spivey proved the case k = 2, and Rolando (2026, doi:10.5281/zenodo.24710463) independently proved k = 3 (n = 12, or n = 20 for round-robin deals, following a 23-card round-robin deal by Davis, 2026). At n = C(k) an explicit rotating family R_k attains the bound, its piles always hold between k and 2k-1 cards, and each of its states has minimal labeled period P(k) = lcm(1,...,2k-1) = lcm(k,...,2k-1). Conversely, every state on an all-active cycle at n = C(k) belongs to R_k after a seat permutation, so there are exactly U(k) = k! (k+1)!...(2k-1)!/P(k) cycles up to seat permutation and k! U(k) labeled cycles, all of period P(k). All 8 of 8 main results and 5 secondary results are proved in pure-core Lean 4 (zero Mathlib, zero sorry, zero native_decide) under standard axioms. Companion result page: https://mathdiscoveries.org/results/k-player-war-smallest-cycle-and-period",
   "upload_type": "software",
   "access_right": "open",
   "license": "apache-2.0",
@@ -41,9 +41,39 @@
       "scheme": "doi"
     },
     {
+      "identifier": "10.5281/zenodo.24710463",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
       "identifier": "10.4169/amer.math.monthly.119.04.318",
       "relation": "references",
       "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/1337isnot1337/solved-conjectures/blob/main/results/spivey-multiplayer-war/PROOF.md",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "arXiv:2409.05201",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2202.00473",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1080/00029890.2025.2572283",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:1503.00141",
+      "relation": "references",
+      "scheme": "arxiv"
     }
   ],
   "notes": "Unrefereed. Generated and checked by AI systems. No human mathematician has yet refereed the proof."

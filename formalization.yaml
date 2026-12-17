@@ -3,7 +3,7 @@ version: "v0.4"
 
 project:
   name: "The Smallest War Cycle Keeping k >= 2 Players Active Has k(3k-1)/2 Cards"
-  description: "In deterministic k-player War on the ranks {1,...,n}, every non-empty pile shows its top card, and the highest card collects the shown cards under its pile in decreasing order. For every k >= 2, a cycle on which all k players keep cards requires n >= C(k) = k(3k-1)/2, a pentagonal number; Spivey proved the case k = 2. At n = C(k) an explicit rotating family R_k attains the bound, its piles always hold between k and 2k-1 cards, and each of its states has minimal labeled period P(k) = lcm(1,...,2k-1) = lcm(k,...,2k-1). Conversely, every state on an all-active cycle at n = C(k) belongs to R_k after a seat permutation, so there are exactly U(k) = k! (k+1)!...(2k-1)!/P(k) cycles up to seat permutation and k! U(k) labeled cycles, all of period P(k). Every one of the 9 of 9 main results and 4 secondary results is proved in pure-core Lean 4 under standard axioms. Companion result page: https://mathdiscoveries.org/results/k-player-war-smallest-cycle-and-period"
+  description: "In deterministic k-player War with distinct ranks {1,...,n}, each turn every non-empty pile plays its top card, and the highest card's seat collects them under its pile in decreasing order. For every k >= 2, a cycle keeping all k players active needs n >= C(k) = k(3k-1)/2, a pentagonal number; Spivey settled k = 2, and Rolando independently k = 3 (n = 12, or n = 20 for round-robin deals). The bound is sharp: every state of an explicit rotating family R_k lies on an all-active cycle at n = C(k), at every turn its piles hold between k and 2k-1 cards, and its minimal labeled period is P(k) = lcm(1,...,2k-1). Conversely, at n = C(k) every state on an all-active cycle lies in R_k up to seat permutation, giving exactly U(k) = k! (k+1)!...(2k-1)!/P(k) unlabeled cycles and k! U(k) labeled cycles, all of period P(k). All 8 of 8 main results and 5 secondary results are proved in pure-core Lean 4 under standard axioms. Companion result page: https://mathdiscoveries.org/results/k-player-war-smallest-cycle-and-period"
   authors:
     - "Tyler B. Hughes"
   license: "Apache-2.0"
@@ -23,7 +23,7 @@ sources:
     location: "https://doi.org/10.5281/zenodo.24721386"
     relationship: formalizes
     author_endorsement: participated
-    note: "Companion paper (archived under the title above; this package title adds 'k >= 2' to state the lower bound explicitly). Main results: 9 of 9 in pure-core Lean 4 (100%); all 13 numbered results: 13 of 13 in pure-core Lean 4 (100%). The paper's increasing-putback minimum and Barnes-function comparison are written proofs outside this package. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/k-player-war-smallest-cycle-and-period."
+    note: "Companion paper (archived under the title above; this package title adds 'k >= 2' to state the lower bound explicitly). Main results: 8 of 8 in pure-core Lean 4 (100%); all 13 numbered results (8 main + 5 secondary): 13 of 13 in pure-core Lean 4 (100%). The paper's increasing-putback minimum and Barnes-function comparison are written proofs outside this package. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/k-player-war-smallest-cycle-and-period."
   - title: "Cycles in War"
     authors:
       - "Michael Z. Spivey"
@@ -57,11 +57,57 @@ sources:
     location: "https://doi.org/10.5281/zenodo.24710463"
     relationship: independently-proves
     note: "Zenodo preprint, v2.0.0 (2026-11-29, https://doi.org/10.5281/zenodo.24662282) and v3.0.0 (2026-12-01, https://doi.org/10.5281/zenodo.24710463; concept DOI https://doi.org/10.5281/zenodo.24662281; both versions read in full). Remark 5 (v2) / Remark 6 (v3) gives the same 12-card period-60 ordered-pile example ((12, 9, 5), (8, 4, 11, 7, 3), (2, 10, 6, 1)) as Section 2.3 of our companion paper; Corollary 2 (v3) independently proves that n = 12 is the minimum deck size for an unrestricted all-active three-player War cycle (the k = 3 case of pentagonal_lower_bound and minimum_deck_size), while Theorem 1 proves n = 20 is the minimum under a round-robin deal."
+  - title: "Standard three-player War deals that cycle"
+    authors:
+      - "C. Davis"
+    id: "https://github.com/1337isnot1337/solved-conjectures/blob/main/results/spivey-multiplayer-war/PROOF.md"
+    type: other
+    location: "https://github.com/1337isnot1337/solved-conjectures/blob/main/results/spivey-multiplayer-war/PROOF.md"
+    relationship: background
+    note: "Unrefereed note in repository solved-conjectures (November 2026; read in full). Gives a 23-card round-robin three-player deal (pile sizes 8, 8, 7) under decreasing-rank pickup that cycles with period 90, addressing Spivey's Question 5 for k = 3; this formalization does not treat round-robin deals."
+  - title: "Multiplayer Games of War"
+    authors:
+      - "A. Adjei"
+      - "N. Krishnan"
+      - "E. Mossel"
+    id: "arXiv:2409.05201"
+    type: paper
+    location: "https://arxiv.org/abs/2409.05201"
+    relationship: background
+    note: "Preprint (2026; arXiv:2409.05201v4 read in full). Studies randomized multiplayer War models equivalent to sticky random walks on the (m-1)-simplex; does not treat deterministic fixed-order cycles."
+  - title: "Combinatorial Aspects of the Card Game War"
+    authors:
+      - "Tanya Khovanova"
+      - "A. Pathak"
+    id: "arXiv:2202.00473"
+    type: paper
+    location: "https://arxiv.org/abs/2202.00473"
+    relationship: background
+    note: "Australas. J. Combin. 91 (2025), no. 2, 301-325 (arXiv:2202.00473 read in full). Analyzes terminating two-player single-use War games and their win-loss posets."
+  - title: "When Will (Game) Wars End?"
+    authors:
+      - "M. Bhatia"
+      - "B. Chin"
+      - "N. Mani"
+      - "E. Mossel"
+    id: "doi:10.1080/00029890.2025.2572283"
+    type: paper
+    location: "https://doi.org/10.1080/00029890.2025.2572283"
+    relationship: background
+    note: "Amer. Math. Monthly 133 (2026), no. 1, 35-46 (arXiv:2302.03535v2 read in full; published journal PDF not compared). Shows expected termination time of order n^2 for several randomized two-player War variants and lists multiplayer extensions as open."
+  - title: "Multinational War is Hard"
+    authors:
+      - "Jonathan Weed"
+    id: "arXiv:1503.00141"
+    type: paper
+    location: "https://arxiv.org/abs/1503.00141"
+    relationship: background
+    note: "Preprint (2015; arXiv:1503.00141v3 read in full). Studies strategic perfect-information m-player War with chosen putback orders and proves PSPACE-hardness for forcing a win (Theorem 1) and PSPACE-completeness for bounded survival (Corollary 1)."
 
 related_formalizations: []
 
 status:
-  scope: "Pure core Lean 4.35.0 (zero Mathlib imports, zero sorry, zero native_decide, standard axioms {propext, Quot.sound, Classical.choice} only). Main results: 9 of 9 in Lean (100%); abstract claims: 9 of 9 in Lean (100%); all 13 numbered companion-paper results (9 main + 4 auxiliary): 13 of 13 compared at exact statement fidelity in Lean. The paper's increasing-putback minimum and Barnes-function comparison are separate written proofs outside this package."
+  scope: "Pure core Lean 4.35.0 (zero Mathlib imports; zero sorry and zero native_decide in Solution.lean and the KPlayerWarSmallestCycleAndPeriod library outside Challenge.lean, which holds the 13 intentional Palomar Comparator sorry placeholders; standard axioms {propext, Quot.sound, Classical.choice} only). Main results: 8 of 8 in Lean (100%); abstract claims: 8 of 8 in Lean (100%); all 13 numbered companion-paper results (8 main + 5 secondary): 13 of 13 compared at exact statement fidelity in Lean. The paper's increasing-putback minimum and Barnes-function comparison are separate written proofs outside this package."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Quot.sound", "Classical.choice"]
@@ -78,10 +124,10 @@ automation:
         hardware: "local machine"
       prompting_notes: "Statement-first pure-core Lean 4 formalization with zero Mathlib dependencies."
   spend_usd: "not tracked"
-  notes: "The human author (Tyler B. Hughes) handled problem selection, workflow operation, and release curation; AI systems carried out mathematical discovery and Lean 4 formalization; mechanical checking was performed by lake build, the Lean 4.35 kernel, KPlayerWarSmallestCycleAndPeriod/Verify.lean, and local Comparator. Specific AI model identities and versions are unrecorded (models: []). No human mathematician has yet refereed the proof."
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are unrecorded in this repository (models: []). No human mathematician has yet refereed the proof."
 
 fidelity:
-  divergences: "None: all 13 of 13 compared theorems (9 of 9 main results and 4 of 4 auxiliary propositions) match the companion paper at exact statement fidelity per the automated statement-fidelity ledger pinned in KPlayerWarSmallestCycleAndPeriod/fidelity.json."
+  divergences: "None: all 13 of 13 compared theorems (8 of 8 main results and 5 of 5 secondary propositions and corollaries) match the companion paper at exact statement fidelity per the automated statement-fidelity ledger pinned in KPlayerWarSmallestCycleAndPeriod/fidelity.json."
 
 review:
   status: agent-reviewed
@@ -92,7 +138,7 @@ review:
     KPlayerWarSmallestCycleAndPeriod/fidelity.json (internal auditor session
     entries and raw verdicts are omitted from the public export): all 13
     compared Challenge.lean theorem statements, their 19 definitions, the 11
-    non-vacuity witnesses and affirmative/negative definition tests in
+    hypothesis-satisfiability witnesses and affirmative/negative definition tests in
     KPlayerWarSmallestCycleAndPeriod/Sanity.lean, and all 11 arithmetic and
     domain footguns were mapped and compared against the informal mathematical
     statements of the companion manuscript (13 of 13 claims mapped exact, all
