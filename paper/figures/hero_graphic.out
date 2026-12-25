@@ -1,0 +1,6 @@
+figure: hero_graphic.png
+canvas_in: 5.96 x 1.44 (aspect 4.14:1) at 300 DPI (placed 1:1 at 0.88\linewidth)
+min_font_pt: 8.5 (titles 8.6pt)
+panel_a: k=3 n=12 s0=((12, 9, 5), (8, 4, 11, 7, 3), (2, 10, 6, 1)) s1=((9, 5, 12, 8, 2), (4, 11, 7, 3), (10, 6, 1))
+panel_b: k=4 C(4)=22 pile_sizes=[4, 5, 6, 7]
+panel_c: k=2..12 P(7)=P(8)=360360 P(12)=5354228880 C(12)=210

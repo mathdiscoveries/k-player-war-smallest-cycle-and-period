@@ -1,0 +1,4 @@
+figure: block_permutation.png
+canvas_in: 6.90 x 3.45 at 300 DPI
+k=3 n=12 lengths=[1, 4, 5] period=60
+k=4 n=22 lengths=[1, 3, 5, 7] period=420

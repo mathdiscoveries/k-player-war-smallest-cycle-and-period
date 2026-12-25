@@ -1,0 +1,8 @@
+figure: k2_census.png
+canvas_in: 7.14 x 2.55 at 300 DPI (2142 x 765 px)
+k=2 n=2 total_all_active=2 cycle_states=0 periods=[]
+k=2 n=3 total_all_active=12 cycle_states=0 periods=[]
+k=2 n=4 total_all_active=72 cycle_states=0 periods=[]
+k=2 n=5 total_all_active=480 cycle_states=24 periods=[6]
+k=2 n=6 total_all_active=3600 cycle_states=0 periods=[]
+k=2 n=7 total_all_active=30240 cycle_states=832 periods=[8]

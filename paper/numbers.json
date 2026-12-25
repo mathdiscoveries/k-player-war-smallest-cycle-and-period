@@ -1,0 +1,1176 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "lcm_upper_half_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lcm_upper_half_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lcm_upper_half_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lcm_upper_half_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lcm_upper_half_6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lcm_upper_half_7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lcm_upper_half_8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lcm_upper_half_9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lcm_upper_half_10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lcm_upper_half_11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lcm_upper_half_12",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "plateaus",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "plateau_divides",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "plateau_factors",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rotating_count_factorials_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rotating_count_factorials_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "labeled_states_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "barnes_match_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "barnes_match_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "barnes_match_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "barnes_half_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "barnes_half_only_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "barnes_q_identity",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "barnes_q_small",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "barnes_ratio_factor",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "barnes_q_decreasing",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "box_matches_game",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "box_first_return_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "box_first_return_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "box_first_return_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "k3_winners",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "k3_return",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "k2_none_below",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "k2_none_6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "k2_n5_period",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "k2_n5_rotating",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "k2_n5_counts",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "k2_n7_period",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "k2_n5_n7_exist",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "below_ck_none_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "below_ck_none_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "below_ck_none_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "below_ck_none_6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "inc_k2_min",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "inc_k3_min",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "inc_witnesses",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "inc_below_ck",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "inc_band_witnesses",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "inc_band_family",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "inc_min_triangular",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "first_return_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "first_return_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "first_return_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "first_return_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "first_return_6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "first_return_7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "phi_sweep",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "phi_fig_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "phi_fig_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r3_orbits",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "prop12_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "prop12_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "prop12_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "prop12_6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "prop13",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lean_digests",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lean_axioms",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lean_decls",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lean_sanity",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lean_sanity_parsed",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lean_witness_targets",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lean_toolchain",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lean_blind",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lean_footguns",
+      "ok": true
+    }
+  ],
+  "input_params": [
+    {
+      "key": "inc_k_max",
+      "note": "input_param: largest k for the increasing-putback family",
+      "raw": "12"
+    },
+    {
+      "key": "k_big_table_max",
+      "note": "input_param: largest k in the count table",
+      "raw": "5"
+    },
+    {
+      "key": "k_first_return_max",
+      "note": "input_param: largest k simulated to first return",
+      "raw": "7"
+    },
+    {
+      "key": "k_table_max",
+      "note": "input_param: largest k in the period table",
+      "raw": "12"
+    },
+    {
+      "key": "n_census_max",
+      "note": "input_param: largest deck in the below-C(k) census",
+      "raw": "7"
+    },
+    {
+      "key": "phi_k_lo",
+      "note": "input_param: smallest k in the Phi sweep",
+      "raw": "2"
+    },
+    {
+      "key": "phi_k_max",
+      "note": "input_param: largest k in the Phi sweep",
+      "raw": "40"
+    }
+  ],
+  "schema": "paper-numbers-v1",
+  "tables": {
+    "census_k2": "$2$ & $2$ & $0$ & --- \\\\\n$3$ & $12$ & $0$ & --- \\\\\n$4$ & $72$ & $0$ & --- \\\\\n$5$ & $480$ & $24$ & $6$ \\\\\n$6$ & $3{,}600$ & $0$ & --- \\\\\n$7$ & $30{,}240$ & $832$ & $8$ \\\\",
+    "hand_k2": "$0$ & $(5, 3)$ & $(2, 4, 1)$ & $5, 2$ & $0$ \\\\\n$1$ & $(3, 5, 2)$ & $(4, 1)$ & $3, 4$ & $1$ \\\\\n$2$ & $(5, 2)$ & $(1, 4, 3)$ & $5, 1$ & $0$ \\\\\n$3$ & $(2, 5, 1)$ & $(4, 3)$ & $2, 4$ & $1$ \\\\\n$4$ & $(5, 1)$ & $(3, 4, 2)$ & $5, 3$ & $0$ \\\\\n$5$ & $(1, 5, 3)$ & $(4, 2)$ & $1, 4$ & $1$ \\\\\n$6$ & $(5, 3)$ & $(2, 4, 1)$ & \\multicolumn{2}{l}{returned to $t=0$} \\\\",
+    "values_big": "$2$ & $5$ & $6$ & $12$ & $2$ & $4$ \\\\\n$3$ & $12$ & $60$ & $17{,}280$ & $288$ & $1{,}728$ \\\\\n$4$ & $22$ & $420$ & $10{,}450{,}944{,}000$ & $24{,}883{,}200$ & $597{,}196{,}800$ \\\\\n$5$ & $35$ & $2{,}520$ & $6{,}371{,}296{,}778{,}649{,}600{,}000$ & $2{,}528{,}292{,}372{,}480{,}000$ & $303{,}395{,}084{,}697{,}600{,}000$ \\\\",
+    "values_period": "$2$ & $5$ & $6$ & --- \\\\\n$3$ & $12$ & $60$ & $10$ \\\\\n$4$ & $22$ & $420$ & $7$ \\\\\n$5$ & $35$ & $2{,}520$ & $6$ \\\\\n$6$ & $51$ & $27{,}720$ & $11$ \\\\\n$7$ & $70$ & $360{,}360$ & $13$ \\\\\n$8$ & $92$ & $360{,}360$ & $1$ \\\\\n$9$ & $117$ & $12{,}252{,}240$ & $34$ \\\\\n$10$ & $145$ & $232{,}792{,}560$ & $19$ \\\\\n$11$ & $176$ & $232{,}792{,}560$ & $1$ \\\\\n$12$ & $210$ & $5{,}354{,}228{,}880$ & $23$ \\\\"
+  },
+  "values": {
+    "C10": {
+      "auxiliary": false,
+      "key": "C10",
+      "note": "C(10) = k(3k-1)/2",
+      "ratio": null,
+      "raw": "145",
+      "tex": "145",
+      "word": "one hundred forty-five"
+    },
+    "C11": {
+      "auxiliary": false,
+      "key": "C11",
+      "note": "C(11) = k(3k-1)/2",
+      "ratio": null,
+      "raw": "176",
+      "tex": "176",
+      "word": "one hundred seventy-six"
+    },
+    "C12": {
+      "auxiliary": false,
+      "key": "C12",
+      "note": "C(12) = k(3k-1)/2",
+      "ratio": null,
+      "raw": "210",
+      "tex": "210",
+      "word": "two hundred ten"
+    },
+    "C2": {
+      "auxiliary": false,
+      "key": "C2",
+      "note": "C(2) = k(3k-1)/2",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "C3": {
+      "auxiliary": false,
+      "key": "C3",
+      "note": "C(3) = k(3k-1)/2",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "C4": {
+      "auxiliary": false,
+      "key": "C4",
+      "note": "C(4) = k(3k-1)/2",
+      "ratio": null,
+      "raw": "22",
+      "tex": "22",
+      "word": "twenty-two"
+    },
+    "C5": {
+      "auxiliary": false,
+      "key": "C5",
+      "note": "C(5) = k(3k-1)/2",
+      "ratio": null,
+      "raw": "35",
+      "tex": "35",
+      "word": "thirty-five"
+    },
+    "C6": {
+      "auxiliary": false,
+      "key": "C6",
+      "note": "C(6) = k(3k-1)/2",
+      "ratio": null,
+      "raw": "51",
+      "tex": "51",
+      "word": "fifty-one"
+    },
+    "C7": {
+      "auxiliary": false,
+      "key": "C7",
+      "note": "C(7) = k(3k-1)/2",
+      "ratio": null,
+      "raw": "70",
+      "tex": "70",
+      "word": "seventy"
+    },
+    "C8": {
+      "auxiliary": false,
+      "key": "C8",
+      "note": "C(8) = k(3k-1)/2",
+      "ratio": null,
+      "raw": "92",
+      "tex": "92",
+      "word": "ninety-two"
+    },
+    "C9": {
+      "auxiliary": false,
+      "key": "C9",
+      "note": "C(9) = k(3k-1)/2",
+      "ratio": null,
+      "raw": "117",
+      "tex": "117",
+      "word": "one hundred seventeen"
+    },
+    "L2": {
+      "auxiliary": false,
+      "key": "L2",
+      "note": "L(2)",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "L3": {
+      "auxiliary": false,
+      "key": "L3",
+      "note": "L(3)",
+      "ratio": null,
+      "raw": "1728",
+      "tex": "1728",
+      "word": "one thousand seven hundred twenty-eight"
+    },
+    "L4": {
+      "auxiliary": false,
+      "key": "L4",
+      "note": "L(4)",
+      "ratio": null,
+      "raw": "597196800",
+      "tex": "597{,}196{,}800",
+      "word": null
+    },
+    "L5": {
+      "auxiliary": false,
+      "key": "L5",
+      "note": "L(5)",
+      "ratio": null,
+      "raw": "303395084697600000",
+      "tex": "303{,}395{,}084{,}697{,}600{,}000",
+      "word": null
+    },
+    "P10": {
+      "auxiliary": false,
+      "key": "P10",
+      "note": "P(10) = lcm(1..19)",
+      "ratio": null,
+      "raw": "232792560",
+      "tex": "232{,}792{,}560",
+      "word": null
+    },
+    "P11": {
+      "auxiliary": false,
+      "key": "P11",
+      "note": "P(11) = lcm(1..21)",
+      "ratio": null,
+      "raw": "232792560",
+      "tex": "232{,}792{,}560",
+      "word": null
+    },
+    "P12": {
+      "auxiliary": false,
+      "key": "P12",
+      "note": "P(12) = lcm(1..23)",
+      "ratio": null,
+      "raw": "5354228880",
+      "tex": "5{,}354{,}228{,}880",
+      "word": null
+    },
+    "P2": {
+      "auxiliary": false,
+      "key": "P2",
+      "note": "P(2) = lcm(1..3)",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "P3": {
+      "auxiliary": false,
+      "key": "P3",
+      "note": "P(3) = lcm(1..5)",
+      "ratio": null,
+      "raw": "60",
+      "tex": "60",
+      "word": "sixty"
+    },
+    "P4": {
+      "auxiliary": false,
+      "key": "P4",
+      "note": "P(4) = lcm(1..7)",
+      "ratio": null,
+      "raw": "420",
+      "tex": "420",
+      "word": "four hundred twenty"
+    },
+    "P5": {
+      "auxiliary": false,
+      "key": "P5",
+      "note": "P(5) = lcm(1..9)",
+      "ratio": null,
+      "raw": "2520",
+      "tex": "2520",
+      "word": "two thousand five hundred twenty"
+    },
+    "P6": {
+      "auxiliary": false,
+      "key": "P6",
+      "note": "P(6) = lcm(1..11)",
+      "ratio": null,
+      "raw": "27720",
+      "tex": "27{,}720",
+      "word": "twenty-seven thousand seven hundred twenty"
+    },
+    "P7": {
+      "auxiliary": false,
+      "key": "P7",
+      "note": "P(7) = lcm(1..13)",
+      "ratio": null,
+      "raw": "360360",
+      "tex": "360{,}360",
+      "word": "three hundred sixty thousand three hundred sixty"
+    },
+    "P8": {
+      "auxiliary": false,
+      "key": "P8",
+      "note": "P(8) = lcm(1..15)",
+      "ratio": null,
+      "raw": "360360",
+      "tex": "360{,}360",
+      "word": "three hundred sixty thousand three hundred sixty"
+    },
+    "P9": {
+      "auxiliary": false,
+      "key": "P9",
+      "note": "P(9) = lcm(1..17)",
+      "ratio": null,
+      "raw": "12252240",
+      "tex": "12{,}252{,}240",
+      "word": null
+    },
+    "R2": {
+      "auxiliary": false,
+      "key": "R2",
+      "note": "|R_2|",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "R3": {
+      "auxiliary": false,
+      "key": "R3",
+      "note": "|R_3|",
+      "ratio": null,
+      "raw": "17280",
+      "tex": "17{,}280",
+      "word": "seventeen thousand two hundred eighty"
+    },
+    "R4": {
+      "auxiliary": false,
+      "key": "R4",
+      "note": "|R_4|",
+      "ratio": null,
+      "raw": "10450944000",
+      "tex": "10{,}450{,}944{,}000",
+      "word": null
+    },
+    "R5": {
+      "auxiliary": false,
+      "key": "R5",
+      "note": "|R_5|",
+      "ratio": null,
+      "raw": "6371296778649600000",
+      "tex": "6{,}371{,}296{,}778{,}649{,}600{,}000",
+      "word": null
+    },
+    "U2": {
+      "auxiliary": false,
+      "key": "U2",
+      "note": "U(2)",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "U3": {
+      "auxiliary": false,
+      "key": "U3",
+      "note": "U(3)",
+      "ratio": null,
+      "raw": "288",
+      "tex": "288",
+      "word": "two hundred eighty-eight"
+    },
+    "U4": {
+      "auxiliary": false,
+      "key": "U4",
+      "note": "U(4)",
+      "ratio": null,
+      "raw": "24883200",
+      "tex": "24{,}883{,}200",
+      "word": null
+    },
+    "U5": {
+      "auxiliary": false,
+      "key": "U5",
+      "note": "U(5)",
+      "ratio": null,
+      "raw": "2528292372480000",
+      "tex": "2{,}528{,}292{,}372{,}480{,}000",
+      "word": null
+    },
+    "all_lean": {
+      "auxiliary": false,
+      "key": "all_lean",
+      "note": "all proved claims exact in Lean",
+      "ratio": "13 of 13",
+      "raw": "13/13",
+      "tex": "13 of 13",
+      "word": null
+    },
+    "band3_0": {
+      "auxiliary": false,
+      "key": "band3_0",
+      "note": "place-0 band of R_3",
+      "ratio": null,
+      "raw": "[12, 11, 10]",
+      "tex": "\\{12,11,10\\}",
+      "word": null
+    },
+    "band3_1": {
+      "auxiliary": false,
+      "key": "band3_1",
+      "note": "place-1 band of R_3",
+      "ratio": null,
+      "raw": "[9, 8, 7, 6]",
+      "tex": "\\{9,8,7,6\\}",
+      "word": null
+    },
+    "band3_2": {
+      "auxiliary": false,
+      "key": "band3_2",
+      "note": "place-2 band of R_3",
+      "ratio": null,
+      "raw": "[5, 4, 3, 2, 1]",
+      "tex": "\\{5,4,3,2,1\\}",
+      "word": null
+    },
+    "barnes_arg_5": {
+      "auxiliary": false,
+      "key": "barnes_arg_5",
+      "note": "argument 2k of the Barnes value G(2k) at k = 5",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "below_total": {
+      "auxiliary": false,
+      "key": "below_total",
+      "note": "all-active states, k=3..6",
+      "ratio": null,
+      "raw": "302382",
+      "tex": "302{,}382",
+      "word": "three hundred two thousand three hundred eighty-two"
+    },
+    "below_total_3": {
+      "auxiliary": false,
+      "key": "below_total_3",
+      "note": "all-active states, k=3, n=3 to 7",
+      "ratio": null,
+      "raw": "83598",
+      "tex": "83{,}598",
+      "word": "eighty-three thousand five hundred ninety-eight"
+    },
+    "below_total_4": {
+      "auxiliary": false,
+      "key": "below_total_4",
+      "note": "all-active states, k=4, n=4 to 7",
+      "ratio": null,
+      "raw": "108504",
+      "tex": "108{,}504",
+      "word": "one hundred eight thousand five hundred four"
+    },
+    "below_total_5": {
+      "auxiliary": false,
+      "key": "below_total_5",
+      "note": "all-active states, k=5, n=5 to 7",
+      "ratio": null,
+      "raw": "79320",
+      "tex": "79{,}320",
+      "word": "seventy-nine thousand three hundred twenty"
+    },
+    "below_total_6": {
+      "auxiliary": false,
+      "key": "below_total_6",
+      "note": "all-active states, k=6, n=6 to 7",
+      "ratio": null,
+      "raw": "30960",
+      "tex": "30{,}960",
+      "word": "thirty thousand nine hundred sixty"
+    },
+    "inc_k_max": {
+      "auxiliary": false,
+      "key": "inc_k_max",
+      "note": "input_param: largest k for the increasing-putback family",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "k2_canon_5": {
+      "auxiliary": false,
+      "key": "k2_canon_5",
+      "note": "canonical states at k=2, n=5",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "k2_cyc_2": {
+      "auxiliary": false,
+      "key": "k2_cyc_2",
+      "note": "cycle states, k=2, n=2",
+      "ratio": null,
+      "raw": "0",
+      "tex": "0",
+      "word": "zero"
+    },
+    "k2_cyc_3": {
+      "auxiliary": false,
+      "key": "k2_cyc_3",
+      "note": "cycle states, k=2, n=3",
+      "ratio": null,
+      "raw": "0",
+      "tex": "0",
+      "word": "zero"
+    },
+    "k2_cyc_4": {
+      "auxiliary": false,
+      "key": "k2_cyc_4",
+      "note": "cycle states, k=2, n=4",
+      "ratio": null,
+      "raw": "0",
+      "tex": "0",
+      "word": "zero"
+    },
+    "k2_cyc_5": {
+      "auxiliary": false,
+      "key": "k2_cyc_5",
+      "note": "cycle states, k=2, n=5",
+      "ratio": null,
+      "raw": "24",
+      "tex": "24",
+      "word": "twenty-four"
+    },
+    "k2_cyc_6": {
+      "auxiliary": false,
+      "key": "k2_cyc_6",
+      "note": "cycle states, k=2, n=6",
+      "ratio": null,
+      "raw": "0",
+      "tex": "0",
+      "word": "zero"
+    },
+    "k2_cyc_7": {
+      "auxiliary": false,
+      "key": "k2_cyc_7",
+      "note": "cycle states, k=2, n=7",
+      "ratio": null,
+      "raw": "832",
+      "tex": "832",
+      "word": "eight hundred thirty-two"
+    },
+    "k2_per_7": {
+      "auxiliary": false,
+      "key": "k2_per_7",
+      "note": "common period at k=2, n=7",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "k2_total_2": {
+      "auxiliary": false,
+      "key": "k2_total_2",
+      "note": "all-active states, k=2, n=2",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "k2_total_3": {
+      "auxiliary": false,
+      "key": "k2_total_3",
+      "note": "all-active states, k=2, n=3",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "k2_total_4": {
+      "auxiliary": false,
+      "key": "k2_total_4",
+      "note": "all-active states, k=2, n=4",
+      "ratio": null,
+      "raw": "72",
+      "tex": "72",
+      "word": "seventy-two"
+    },
+    "k2_total_5": {
+      "auxiliary": false,
+      "key": "k2_total_5",
+      "note": "all-active states, k=2, n=5",
+      "ratio": null,
+      "raw": "480",
+      "tex": "480",
+      "word": "four hundred eighty"
+    },
+    "k2_total_6": {
+      "auxiliary": false,
+      "key": "k2_total_6",
+      "note": "all-active states, k=2, n=6",
+      "ratio": null,
+      "raw": "3600",
+      "tex": "3600",
+      "word": "three thousand six hundred"
+    },
+    "k2_total_7": {
+      "auxiliary": false,
+      "key": "k2_total_7",
+      "note": "all-active states, k=2, n=7",
+      "ratio": null,
+      "raw": "30240",
+      "tex": "30{,}240",
+      "word": "thirty thousand two hundred forty"
+    },
+    "k_big_table_max": {
+      "auxiliary": true,
+      "key": "k_big_table_max",
+      "note": "input_param: largest k in the count table",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "k_first_return_max": {
+      "auxiliary": false,
+      "key": "k_first_return_max",
+      "note": "input_param: largest k simulated to first return",
+      "ratio": null,
+      "raw": "7",
+      "tex": "7",
+      "word": "seven"
+    },
+    "k_plateau2_hi": {
+      "auxiliary": false,
+      "key": "k_plateau2_hi",
+      "note": "second plateau upper k",
+      "ratio": null,
+      "raw": "11",
+      "tex": "11",
+      "word": "eleven"
+    },
+    "k_plateau2_lo": {
+      "auxiliary": false,
+      "key": "k_plateau2_lo",
+      "note": "second plateau P(k) = P(k + 1)",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "k_table_max": {
+      "auxiliary": true,
+      "key": "k_table_max",
+      "note": "input_param: largest k in the period table",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "labeled_states_k3": {
+      "auxiliary": false,
+      "key": "labeled_states_k3",
+      "note": "3! |R_3| labeled threshold cycle states",
+      "ratio": null,
+      "raw": "103680",
+      "tex": "103{,}680",
+      "word": "one hundred three thousand six hundred eighty"
+    },
+    "lcm_hi_7": {
+      "auxiliary": false,
+      "key": "lcm_hi_7",
+      "note": "upper end 2k - 1 of lcm(1, ..., 2k - 1) at the first plateau k = 7",
+      "ratio": null,
+      "raw": "13",
+      "tex": "13",
+      "word": "thirteen"
+    },
+    "lean_claims": {
+      "auxiliary": false,
+      "key": "lean_claims",
+      "note": "proved claims",
+      "ratio": null,
+      "raw": "13",
+      "tex": "13",
+      "word": "thirteen"
+    },
+    "lean_decls": {
+      "auxiliary": false,
+      "key": "lean_decls",
+      "note": "audited public declarations in Verify",
+      "ratio": null,
+      "raw": "291",
+      "tex": "291",
+      "word": "two hundred ninety-one"
+    },
+    "lean_footguns": {
+      "auxiliary": false,
+      "key": "lean_footguns",
+      "note": "arithmetic sign-offs",
+      "ratio": null,
+      "raw": "11",
+      "tex": "11",
+      "word": "eleven"
+    },
+    "lean_main": {
+      "auxiliary": false,
+      "key": "lean_main",
+      "note": "main results",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "lean_negative": {
+      "auxiliary": false,
+      "key": "lean_negative",
+      "note": "negative mutant tests",
+      "ratio": null,
+      "raw": "35",
+      "tex": "35",
+      "word": "thirty-five"
+    },
+    "lean_nonvacuous": {
+      "auxiliary": false,
+      "key": "lean_nonvacuous",
+      "note": "hypothesis-satisfiability witnesses",
+      "ratio": null,
+      "raw": "11",
+      "tex": "11",
+      "word": "eleven"
+    },
+    "lean_positive": {
+      "auxiliary": false,
+      "key": "lean_positive",
+      "note": "positive sanity tests",
+      "ratio": null,
+      "raw": "35",
+      "tex": "35",
+      "word": "thirty-five"
+    },
+    "lean_secondary": {
+      "auxiliary": false,
+      "key": "lean_secondary",
+      "note": "secondary results",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "lean_source_files": {
+      "auxiliary": false,
+      "key": "lean_source_files",
+      "note": "Lean source files",
+      "ratio": null,
+      "raw": "14",
+      "tex": "14",
+      "word": "fourteen"
+    },
+    "main_lean": {
+      "auxiliary": false,
+      "key": "main_lean",
+      "note": "main results exact in Lean",
+      "ratio": "8 of 8",
+      "raw": "8/8",
+      "tex": "8 of 8",
+      "word": null
+    },
+    "n_census_max": {
+      "auxiliary": false,
+      "key": "n_census_max",
+      "note": "input_param: largest deck in the below-C(k) census",
+      "ratio": null,
+      "raw": "7",
+      "tex": "7",
+      "word": "seven"
+    },
+    "n_k3_below": {
+      "auxiliary": false,
+      "key": "n_k3_below",
+      "note": "n = 11 = C(3) - 1",
+      "ratio": null,
+      "raw": "11",
+      "tex": "11",
+      "word": "eleven"
+    },
+    "phi_k_lo": {
+      "auxiliary": true,
+      "key": "phi_k_lo",
+      "note": "input_param: smallest k in the Phi sweep",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "phi_k_max": {
+      "auxiliary": false,
+      "key": "phi_k_max",
+      "note": "input_param: largest k in the Phi sweep",
+      "ratio": null,
+      "raw": "40",
+      "tex": "40",
+      "word": "forty"
+    },
+    "s3_state": {
+      "auxiliary": false,
+      "key": "s3_state",
+      "note": "canonical rotating state of R_3",
+      "ratio": null,
+      "raw": "((12, 9, 5), (8, 4, 11, 7, 3), (2, 10, 6, 1))",
+      "tex": "((12,9,5),\\allowbreak (8,4,11,7,3),\\allowbreak (2,10,6,1))",
+      "word": null
+    },
+    "states_k3_n11": {
+      "auxiliary": false,
+      "key": "states_k3_n11",
+      "note": "all-active states of War_3(11)",
+      "ratio": null,
+      "raw": "1796256000",
+      "tex": "1{,}796{,}256{,}000",
+      "word": null
+    },
+    "two_k_7": {
+      "auxiliary": false,
+      "key": "two_k_7",
+      "note": "2k at the first plateau k = 7",
+      "ratio": null,
+      "raw": "14",
+      "tex": "14",
+      "word": "fourteen"
+    },
+    "two_k_8_minus_1": {
+      "auxiliary": false,
+      "key": "two_k_8_minus_1",
+      "note": "2k - 1 at k = 8",
+      "ratio": null,
+      "raw": "15",
+      "tex": "15",
+      "word": "fifteen"
+    }
+  }
+}

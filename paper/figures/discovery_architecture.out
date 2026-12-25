@@ -1,0 +1,7 @@
+figure: discovery_architecture.png
+canvas_in: 7.14 x 3.60 at 300 DPI (1:1 print scale, min_font_pt=8.0)
+main_results: 8 of 8 in pure-core Lean 4 kernel (exact)
+all_claims: 13 of 13 in pure-core Lean 4 kernel (exact)
+unsettled_row: flat borderless Unsettled tag (no outlined Open button)
+row2_lean_route: place-time recurrence (rot_shown_periodic_step, rot_shown_inj, rot_return_iff)
+row3_domain: Theta_k canonicalized to R_k by sorting seats
