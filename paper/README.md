@@ -4,11 +4,11 @@ These are the programs of the paper, with the files they read and write. The Lea
 
 | Program | What it does | Named in | Time |
 | --- | --- | --- | --- |
-| `paper/compute.py` | Hermetic exact replay for Draft 4 of the k-player War manuscript. | Sections 1, 7 | 5 s |
+| `paper/compute.py` | Hermetic exact replay for Draft 4 of the k-player War manuscript. | Sections 1, 7 | 4 s |
 | `paper/figures/make_block_permutation.py` | Generate block permutation Phi figure for k=3 and k=4 (figures/block_permutation.png). | not named in the text | 2 s |
-| `paper/figures/make_discovery_architecture.py` | Generate Section 1 Discovery & Proof Architecture schematic (figures/discovery_architecture.png). | not named in the text | 2 s |
+| `paper/figures/make_discovery_architecture.py` | Generate Section 1 Discovery & Proof Architecture schematic (figures/discovery_architecture.png). | not named in the text | 1 s |
 | `paper/figures/make_hero_graphic.py` | Generate 1:1 print-scale Page-1 hero graphic (figures/hero_graphic.png). | not named in the text | 2 s |
-| `paper/figures/make_k2_census.py` | Generate full-width exhaustive k=2 census figure for n=2..7 (figures/k2_census.png). | not named in the text | 2 s |
+| `paper/figures/make_k2_census.py` | Generate full-width exhaustive k=2 census figure for n=2..7 (figures/k2_census.png). | not named in the text | 1 s |
 | `paper/ouropen_emit.py` | Zero-dependency value emitter for hermetic `compute.py` scripts. | not named in the text | used by `compute.py` |
 
 ## What rests on a program
@@ -28,7 +28,7 @@ Programs of which more than a comment is changed:
 
 - `compute.py`: a copy; the checksums that it expects are those of the copies here. SHA-256 of the original: `e381ac179e71514d3bebb01bb7aa7989872baaee877910c0420131fdbd47ca75`; of this copy: `658d550f2cc1ae70b8ab539535a3b172a05345507efabf484ad208743dadaf1c`.
 
-These files belong to the edition 2026-12-21-v5 of the paper.
+These files belong to the edition 2026-12-27-v6 of the paper.
 
 ## Checksums
 
