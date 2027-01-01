@@ -1,7 +1,12 @@
 """Hermetic exact replay for Draft 4 of the k-player War manuscript.
 
-Every number the manuscript prints is computed here from the game rule and
-emitted through the structured emitter module. The script reads no manuscript file
+This script emits selected values and table rows from closed-form formulas
+and game simulations. It derives the Lean counts from `lean-inputs/`.
+It checks the increasing-putback witness periods and the cycle lengths in
+the block permutation figure without emitting them as values. It does not
+rerun the archived C searches.
+
+The script reads no manuscript file
 and makes no network request; its only inputs are the copied Lean receipt
 files under `lean-inputs/` beside this script (found from any working
 directory), whose digests it checks against the receipt.
@@ -278,7 +283,7 @@ def phi_ok(k):
 
 
 def band_state(k):
-    """Increasing-putback witness at n = k(k+1)/2 (Remark in Section 4).
+    """Increasing-putback witness at n = k(k+1)/2 (Increasing putback paragraph in Section 4.1).
 
     Bands B_0 < ... < B_{k-1} of consecutive ranks with |B_j| = j + 1; seat i
     starts with one card of each of B_i, ..., B_{k-1}, in that order.

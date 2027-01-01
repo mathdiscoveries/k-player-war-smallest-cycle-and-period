@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Generate block permutation Phi figure for k=3 and k=4 (figures/block_permutation.png).
 
-Canvas: 6.90in x 3.40in at 300 DPI, placed full-width in figure*.
+Canvas: 6.90in x 3.45in at 300 DPI, placed full-width in figure*.
 All cycles computed directly by simulating T^k on the rotating state.
 """
 
